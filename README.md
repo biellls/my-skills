@@ -122,7 +122,7 @@ Runnable prototypes and experiments not yet promoted to a daily bucket.
 
 | Skill | Use it to |
 | --- | --- |
-| [`sketchpad`](./skills/in-progress/sketchpad/SKILL.md) | Explore an idea in a local browser workspace with anchored human/agent comments and a durable CLI wait/reply loop. |
+| [`diagram`](./skills/in-progress/diagram/SKILL.md) | Draw Excalidraw diagrams you and the agent co-edit live in the browser, saved as `.excalidraw` files in the repo. |
 
 ### Engineering ([`skills/engineering`](./skills/engineering/README.md))
 

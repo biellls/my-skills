@@ -4,4 +4,4 @@ Experiments that are runnable but have not yet been promoted to a daily bucket.
 
 ## Model-invoked
 
-- **[sketchpad](./sketchpad/SKILL.md)** — Use a local HTML and Excalidraw-compatible workspace to align a human and the active agent through anchored comments and a durable CLI queue.
+- **[diagram](./diagram/SKILL.md)** — Draw Excalidraw diagrams the user and agent co-edit live in the browser, saved as `.excalidraw` files; drawing is delegated to a subagent.

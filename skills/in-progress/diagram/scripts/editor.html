@@ -1,0 +1,142 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>diagram</title>
+<link rel="stylesheet" href="https://unpkg.com/@excalidraw/excalidraw@0.18.0/dist/prod/index.css">
+<script>window.EXCALIDRAW_ASSET_PATH = "https://unpkg.com/@excalidraw/excalidraw@0.18.0/dist/prod/";</script>
+<style>html, body, #root { height: 100%; margin: 0; }</style>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+import React from "https://esm.sh/react@18.3.1";
+import { createRoot } from "https://esm.sh/react-dom@18.3.1/client";
+import {
+  Excalidraw, restoreElements, convertToExcalidrawElements, exportToBlob, CaptureUpdateAction,
+} from "https://esm.sh/@excalidraw/excalidraw@0.18.0?deps=react@18.3.1,react-dom@18.3.1";
+import { mergeElements, signature } from "/merge.mjs";
+
+const file = new URLSearchParams(location.search).get("file");
+const q = "?file=" + encodeURIComponent(file);
+document.title = file.split("/").pop();
+
+let api;
+let synced = "";      // signature of what the server last told us it has
+let previewed = "";   // signature of the last exported preview
+let first = true;
+let saveTimer, previewTimer;
+
+// Elements the agent wrote in Excalidraw's simplified ("skeleton") form have no
+// versionNonce yet. Expand them into full elements, together with any existing
+// shapes they bind to or frame, and keep only the binding/frame fields of those.
+function expand(elements, local) {
+  const isSkeleton = (e) => !("versionNonce" in e);
+  const expandedHere = new Set(local.filter((e) => !isSkeleton(e)).map((e) => e.id));
+  const skeletons = elements.filter((e) => isSkeleton(e) && !e.isDeleted && !expandedHere.has(e.id));
+  if (!skeletons.length) return { elements, expanded: false };
+  const pool = new Map([...local, ...elements.filter((e) => !isSkeleton(e))].map((e) => [e.id, e]));
+  const skeletonIds = new Set(skeletons.map((s) => s.id));
+  const refs = new Set();
+  for (const s of skeletons) {
+    for (const id of [s.start?.id, s.end?.id, ...(s.children ?? [])]) if (id && !skeletonIds.has(id) && pool.has(id)) refs.add(id);
+  }
+  for (const id of [...refs]) for (const b of pool.get(id).boundElements ?? []) if (pool.has(b.id)) refs.add(b.id);
+  const extras = [...refs].map((id) => {
+    const e = pool.get(id);
+    return { ...e, boundElements: (e.boundElements ?? []).filter((b) => refs.has(b.id) || skeletonIds.has(b.id)) };
+  });
+  const converted = convertToExcalidrawElements([...skeletons, ...extras], { regenerateIds: false });
+  const out = new Map(elements.map((e) => [e.id, e]));
+  for (const c of converted) {
+    if (refs.has(c.id)) {
+      const orig = pool.get(c.id);
+      const boundElements = [...(orig.boundElements ?? []).filter((b) => !(c.boundElements ?? []).some((x) => x.id === b.id)), ...(c.boundElements ?? [])];
+      out.set(c.id, { ...orig, boundElements, frameId: c.frameId, version: (orig.version ?? 1) + 1 });
+    } else {
+      out.set(c.id, { ...c, version: (out.get(c.id)?.version ?? 1) + 1 });
+    }
+  }
+  return { elements: [...out.values()], expanded: true };
+}
+
+// Text is measured in its font, so the fonts a scene uses must load first;
+// otherwise widths come from a fallback font and labels get clipped.
+const FONTS = { 1: "Virgil", 2: "Helvetica", 3: "Cascadia", 5: "Excalifont", 6: "Nunito", 7: "Lilita One", 8: "Comic Shanns", 9: "Liberation Sans" };
+async function loadFonts(elements) {
+  const families = new Set([5, ...elements.filter((e) => e.fontFamily || e.label).map((e) => e.fontFamily ?? 5)]);
+  await Promise.all([...families].map((f) => FONTS[f] && document.fonts.load(`20px "${FONTS[f]}"`).catch(() => {})));
+}
+
+let queue = Promise.resolve();
+const enqueue = (scene) => { queue = queue.then(() => loadFonts(scene.elements)).then(() => apply(scene)).catch(console.error); };
+
+function apply(scene) {
+  const local = api.getSceneElementsIncludingDeleted();
+  let incoming = scene.elements, expanded = false;
+  try { ({ elements: incoming, expanded } = expand(scene.elements, local)); }
+  catch (err) { console.error("could not expand simplified elements", err); }
+  // Re-measure text; where the stored size was wrong, bump the version so the fix is saved.
+  const stored = new Map(incoming.map((e) => [e.id, e]));
+  let remeasured = false;
+  const remote = restoreElements(incoming, null, { refreshDimensions: true, repairBindings: true }).map((e) => {
+    const s = stored.get(e.id);
+    if (e.type !== "text" || e.isDeleted || s?.width == null || Math.abs(s.width - e.width) < 0.5) return e;
+    remeasured = true;
+    return { ...e, version: e.version + 1 };
+  });
+  synced = expanded || remeasured ? "" : signature(remote);
+  const st = api.getAppState();
+  const busy = new Set([st.editingTextElement?.id, st.newElement?.id, st.resizingElement?.id].filter(Boolean));
+  const localById = new Map(local.map((e) => [e.id, e]));
+  const merged = mergeElements(local, remote).map((e) => (busy.has(e.id) ? localById.get(e.id) : e));
+  if (signature(merged) !== signature(local)) {
+    api.updateScene({ elements: merged, captureUpdate: CaptureUpdateAction.NEVER });
+  }
+  if (scene.files) api.addFiles(Object.values(scene.files));
+  if (first) { first = false; api.scrollToContent(undefined, { fitToContent: true }); }
+  schedule();
+}
+
+function schedule() {
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(save, 600);
+  clearTimeout(previewTimer);
+  previewTimer = setTimeout(preview, 900);
+}
+
+async function save() {
+  const elements = api.getSceneElementsIncludingDeleted();
+  if (signature(elements) === synced) return;
+  await fetch("/api/scene" + q, {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ elements, files: api.getFiles() }),
+  });
+}
+
+async function preview() {
+  const elements = api.getSceneElements();
+  const sig = signature(elements);
+  if (sig === previewed) return;
+  previewed = sig;
+  const blob = await exportToBlob({
+    elements, files: api.getFiles(), mimeType: "image/png", exportPadding: 24,
+    appState: { ...api.getAppState(), exportBackground: true, viewBackgroundColor: "#ffffff" },
+  });
+  await fetch("/api/preview" + q, { method: "POST", body: blob });
+}
+
+function connect() {
+  new EventSource("/api/events" + q).onmessage = (ev) => enqueue(JSON.parse(ev.data));
+}
+
+createRoot(document.getElementById("root")).render(
+  React.createElement(Excalidraw, {
+    excalidrawAPI: (a) => { if (!api) { api = window.excalidrawAPI = a; connect(); } },
+    onChange: () => api && schedule(),
+  }),
+);
+</script>
+</body>
+</html>
