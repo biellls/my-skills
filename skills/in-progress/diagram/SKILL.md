@@ -20,3 +20,5 @@ The diagram stays open in the browser; the user and the subagent can both edit i
 ## When the user writes
 
 While a diagram is in play, run `node SCRIPTS/diagram.mjs changes FILE` before replying: the user may have edited it. When it reports changes, it prints an outline of the diagram with them marked and the path of a render; look at the render.
+
+It also lists the user's notes: comments on the diagram, each saying what it points at or sits beside. Once you've addressed a note, remove it: `node SCRIPTS/diagram.mjs resolve FILE NOTE_ID`.
