@@ -18,4 +18,5 @@ Reachable only when you type them (Claude Code: `disable-model-invocation: true`
 
 Model- or user-reachable (rich trigger phrasing so the model can reach for them).
 
+- **[diagram](./diagram/SKILL.md)** — Draw Excalidraw diagrams the user and agent co-edit live in the browser, saved as `.excalidraw` files; a subagent draws to a shared standard, a fresh one reviews, and the user leaves notes on the canvas.
 - **[grilling](./grilling/SKILL.md)** — Interview the user relentlessly about a plan, decision, or idea until every branch of the decision tree is resolved.
