@@ -15,6 +15,10 @@ Read `docs/agents/diagrams.md`. If it doesn't exist, ask the user where diagrams
 
 Delegate each drawing or redraw to a subagent, so the drawing work stays out of this conversation. Brief it like a plan: the idea to illustrate, who it's for, what they should grasp at a glance, and the file path. Describe the concept, not the shapes or layout. Tell it to read `drawing.md` in this skill's folder (give the absolute path) and follow it.
 
+Continue the same drawing subagent for every revision of a diagram, restructures included. Start a fresh one for a new diagram, or when it starts working from stale assumptions (misreading the current layout, redoing what the user rejected); give a fresh one the brief, the user's standing preferences, and `node SCRIPTS/diagram.mjs outline FILE` to get its bearings.
+
+After a new diagram or a substantial revision, have a fresh subagent review it: give it the brief and the file path, and tell it to read `reviewing.md` in this skill's folder and follow it. Pass its issues to the drawing subagent once, then hand over to the user.
+
 The diagram stays open in the browser; the user and the subagent can both edit it at any time.
 
 ## When the user writes

@@ -293,8 +293,27 @@ async function reloadWhenIdle() {
   location.reload();
 }
 
+// The server asks for one frame rendered at full size (agents can't read a huge canvas at once).
+async function renderFrame({ id, frame }) {
+  const reply = (body, headers) => fetch(`/api/frame-rendered${q}&id=${id}`, { method: "POST", body, headers });
+  const frames = api.getSceneElements().filter((e) => e.type === "frame");
+  const want = frame.toLowerCase();
+  const match = frames.find((f) => (f.name ?? "").toLowerCase() === want)
+    ?? frames.find((f) => (f.name ?? "").toLowerCase().startsWith(want + " "));
+  if (!match) {
+    return reply("", { "x-error": encodeURIComponent(`no frame "${frame}"; frames: ${frames.map((f) => f.name).join(", ")}`) });
+  }
+  const blob = await exportToBlob({
+    elements: api.getSceneElements(), files: api.getFiles(), mimeType: "image/png", exportPadding: 24,
+    exportingFrame: match,
+    appState: { ...api.getAppState(), exportBackground: true, viewBackgroundColor: "#ffffff" },
+  });
+  return reply(blob, { "x-frame": encodeURIComponent(match.name ?? "frame") });
+}
+
 function connect() {
   const events = new EventSource("/api/events" + q);
+  events.addEventListener("render-frame", (ev) => renderFrame(JSON.parse(ev.data)));
   events.addEventListener("version", (ev) => { if (JSON.parse(ev.data) !== VERSION) reloadWhenIdle(); });
   events.onmessage = (ev) => enqueue(JSON.parse(ev.data));
   events.addEventListener("library", (ev) => receiveLibrary(JSON.parse(ev.data)));

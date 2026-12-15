@@ -89,6 +89,8 @@ const readLibrary = (file) => {
 };
 const libraryText = new Map(); // library path -> last text we read or wrote
 const previewSignature = new Map(); // file -> signature of what its latest render shows
+const frameRequests = new Map(); // request id -> { res, timer } waiting for a tab to render one frame
+const framePath = (file, name) => path.join(PREVIEWS, `${key(file)}-${name.replace(/[^a-z0-9]+/gi, '-').toLowerCase()}.png`);
 
 function sendLibrary(res, text) {
   const items = text ? JSON.parse(text).libraryItems ?? [] : [];
@@ -104,9 +106,27 @@ function broadcast(entry) {
 
 // Bring in a scene from disk: merge it with what we last knew, so a write based on a
 // stale read can't undo the user's newer edits, and move any notes out of the file.
+// An element the agent edited without raising its version still has the version we
+// know, but different content: only the agent writes the file, so it's an edit, and we
+// raise the version for it. A stale copy has a lower version and still loses.
+const VOLATILE = new Set(['version', 'versionNonce', 'updated']);
+function sameContent(a, b) {
+  const keys = new Set([...Object.keys(a), ...Object.keys(b)]);
+  for (const k of keys) if (!VOLATILE.has(k) && JSON.stringify(a[k]) !== JSON.stringify(b[k])) return false;
+  return true;
+}
+function bumpUnversionedEdits(entry, elements) {
+  const known = new Map(entry.scene.elements.map((e) => [e.id, e]));
+  return elements.map((e) => {
+    const k = known.get(e.id);
+    if (!k || !('versionNonce' in e) || (e.version ?? 1) !== (k.version ?? 1) || sameContent(e, k)) return e;
+    return { ...e, version: (k.version ?? 1) + 1, versionNonce: Math.floor(Math.random() * 2 ** 31) };
+  });
+}
+
 function takeDisk(entry, file, disk) {
   const [diskAll, diskNotes] = splitNotes(disk.scene.elements);
-  const diskDiagram = unpruned(entry, diskAll);
+  const diskDiagram = bumpUnversionedEdits(entry, unpruned(entry, diskAll));
   if (diskNotes.length) saveNotes(entry, file, mergeElements(entry.notes, diskNotes));
   const elements = mergeElements(diskDiagram, entry.scene.elements);
   const scene = { ...disk.scene, elements, files: { ...entry.scene.files, ...disk.scene.files } };
@@ -247,6 +267,32 @@ const server = http.createServer(async (req, res) => {
     saveNotes(entry, file, notes);
     broadcast(entry);
     return send(res, 200, { resolved: [...found] });
+  }
+
+  // Render one frame at full size: ask an open tab, wait for its PNG.
+  if (req.method === 'POST' && url.pathname === '/api/render-frame') {
+    const entry = open.get(file);
+    const tab = entry && [...entry.clients][0];
+    if (!tab) return send(res, 409, { error: 'no browser tab shows this diagram; run `open` first' });
+    const id = Math.random().toString(36).slice(2);
+    const timer = setTimeout(() => { frameRequests.delete(id); send(res, 504, { error: 'the tab did not render the frame' }); }, 20000);
+    frameRequests.set(id, { res, timer });
+    tab.write(`event: render-frame\ndata: ${JSON.stringify({ id, frame: url.searchParams.get('frame') ?? '' })}\n\n`);
+    return;
+  }
+
+  if (req.method === 'POST' && url.pathname === '/api/frame-rendered') {
+    const pending = frameRequests.get(url.searchParams.get('id'));
+    const data = await body(req);
+    send(res, 200, { ok: true });
+    if (!pending) return;
+    clearTimeout(pending.timer);
+    frameRequests.delete(url.searchParams.get('id'));
+    const error = req.headers['x-error'];
+    if (error) return send(pending.res, 404, { error: decodeURIComponent(error) });
+    const target = framePath(file, decodeURIComponent(req.headers['x-frame'] ?? 'frame'));
+    fs.writeFileSync(target, data);
+    return send(pending.res, 200, { path: target });
   }
 
   if (req.method === 'POST' && url.pathname === '/api/preview') {

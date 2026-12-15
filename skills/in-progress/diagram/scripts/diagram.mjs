@@ -1,7 +1,9 @@
 #!/usr/bin/env node
 // diagram.mjs open <file>     show the diagram live in the browser (opens a tab only if none shows it)
 // diagram.mjs changes <file>  outline with what changed since the agent last looked, plus a render
-// diagram.mjs preview <file>  print the path of an up-to-date PNG render
+// diagram.mjs outline <file>  the whole diagram as an outline: frames and what's in them
+// diagram.mjs preview <file> [--frame NAME]  print the path of an up-to-date PNG render,
+//                                            of the whole diagram or one frame at full size
 // diagram.mjs resolve <file> <note-id>...  remove notes the agent has addressed
 // diagram.mjs icons <file>                 list the pictures in the library next to the diagram
 // diagram.mjs save-icon <file> <name> <element-id>...  save drawn elements as a named picture
@@ -22,7 +24,7 @@ const STATE = path.join(os.tmpdir(), 'excalidraw-diagram');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const [cmd, arg, ...rest] = process.argv.slice(2);
-const COMMANDS = ['open', 'changes', 'preview', 'resolve', 'icons', 'save-icon', 'place-icon'];
+const COMMANDS = ['open', 'changes', 'outline', 'preview', 'resolve', 'icons', 'save-icon', 'place-icon'];
 if (!COMMANDS.includes(cmd) || !arg) {
   console.error(`usage: diagram.mjs ${COMMANDS.join('|')} <file.excalidraw> [...]  (see the top of this file)`);
   process.exit(2);
@@ -121,7 +123,7 @@ const centre = (e) => [(e.x ?? 0) + (e.width ?? 0) / 2, (e.y ?? 0) + (e.height ?
 
 // The whole diagram as an outline (frames, then what's in them, in reading order),
 // with new (+) and changed (~) elements marked in place and removed ones listed after.
-function outline(before, after) {
+function outline(before, after, { all = false } = {}) {
   const was = new Map(before.filter((e) => !e.isDeleted).map((e) => [e.id, e]));
   const now = new Map(after.filter((e) => !e.isDeleted).map((e) => [e.id, e]));
   const oldLabel = labeller(before), label = labeller(after);
@@ -153,7 +155,7 @@ function outline(before, after) {
     if (restyled(a, b)) note(id, 'restyled');
     if ((a.frameId ?? null) !== (b.frameId ?? null)) note(id, `moved ${b.frameId ? 'into' : 'out of'} a frame`);
   }
-  if (!added.size && !notes.size && !removed.length) return null;
+  if (!all && !added.size && !notes.size && !removed.length) return null;
 
   // Unlabelled things (a scribble, a bare arrow) are described by what they sit near.
   const items = [...now.values()].filter((e) => !isBoundText(e));
@@ -171,22 +173,27 @@ function outline(before, after) {
     return best ? ` near ${label(best)}` : '';
   };
   const describeItem = (e) => {
-    const mark = added.has(e.id) ? '+' : notes.has(e.id) ? '~' : ' ';
+    const mark = all ? ' ' : added.has(e.id) ? '+' : notes.has(e.id) ? '~' : ' ';
     const bare = e.type === 'text' ? mark !== ' ' : e.type !== 'frame' && !labelled(e) && !e.startBinding && !e.endBinding;
     const extra = notes.has(e.id) ? `  (${notes.get(e.id).join(', ')})` : '';
     return `${mark} ${label(e)}${bare ? near(e) : ''}${extra}`;
   };
   const readingOrder = (a, b) => Math.round((a.y ?? 0) / 40) - Math.round((b.y ?? 0) / 40) || (a.x ?? 0) - (b.x ?? 0);
 
-  const marked = (e) => added.has(e.id) || notes.has(e.id);
+  const marked = (e) => all || added.has(e.id) || notes.has(e.id);
   const frames = items.filter((e) => e.type === 'frame').sort(readingOrder);
   const frameIds = new Set(frames.map((f) => f.id));
   const lines = [];
+  // In a whole-diagram outline, list what's labelled and count the rest (picture parts).
+  const tick = (e) => e.type === 'text' && /^[\d\s.,%+\-−]{1,6}$/.test(textOf(e));
+  const listed = (e) => !all || ((labelled(e) || e.startBinding || e.endBinding) && !tick(e));
   for (const f of frames) {
-    const changed = items.filter((c) => c.frameId === f.id && marked(c)).sort(readingOrder);
-    if (!marked(f) && !changed.length) continue;
+    const inFrame = items.filter((c) => c.frameId === f.id && marked(c)).sort(readingOrder);
+    if (!marked(f) && !inFrame.length) continue;
     lines.push(describeItem(f));
-    for (const e of changed) lines.push(`  ${describeItem(e)}`);
+    for (const e of inFrame.filter(listed)) lines.push(`  ${describeItem(e)}`);
+    const unlabelled = inFrame.length - inFrame.filter(listed).length;
+    if (all && unlabelled) lines.push(`  (+ ${unlabelled} unlabelled: picture parts, axes, ticks, marks)`);
   }
   for (const e of items.filter((c) => c.type !== 'frame' && !frameIds.has(c.frameId) && marked(c)).sort(readingOrder)) lines.push(describeItem(e));
   if (removed.length) lines.push('Removed:', ...removed.map((r) => `- ${r}`));
@@ -261,6 +268,11 @@ if (cmd === 'open') {
   if (pending()) console.error('The editor has not picked up the latest edit yet; is the tab open?');
   markSeen([...readElements(), ...readNotes()]);
   console.log(url);
+}
+
+if (cmd === 'outline') {
+  const [diagram] = splitNotes(readElements());
+  console.log(outline(diagram, diagram, { all: true }).join('\n'));
 }
 
 if (cmd === 'changes') {
@@ -380,7 +392,14 @@ if (cmd === 'place-icon') {
   console.log(`Placed "${name}" at ${xs},${ys}, ${Math.round(box.width * k)}×${Math.round(box.height * k)}, grouped. Element ids: ${placed.map((e) => e.id).join(' ')}`);
 }
 
-if (cmd === 'preview') {
+if (cmd === 'preview' && rest[0] === '--frame') {
+  const frame = rest.slice(1).join(' ');
+  const r = await render(); // make sure the tab has the latest edit first
+  if (!r.path) { console.error(`No render: ${r.error}.`); process.exit(1); }
+  const res = await fetch(`${BASE}/api/render-frame${q}&frame=${encodeURIComponent(frame)}`, { method: 'POST' }).then((x) => x.json());
+  if (!res.path) { console.error(`No render: ${res.error}.`); process.exit(1); }
+  console.log(res.path);
+} else if (cmd === 'preview') {
   const r = await render();
   if (!r.path) { console.error(`No render: ${r.error}.`); process.exit(1); }
   if (r.warning) console.error(`Warning: render ${r.warning}.`);

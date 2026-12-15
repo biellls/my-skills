@@ -2,32 +2,17 @@
 
 You've been briefed on an idea to illustrate, who it's for, and a file path. How to show it is your call.
 
-## Show the idea
-
-- **Overview first, then zoom.** Where the eye lands first, show the whole idea at its highest level. Further frames each expand one named part of the frame above (same name, same colour), in a clear reading order. Go deeper only until the idea is fully shown: this explains, it doesn't describe everything.
-- **Layout follows the numbering.** Each new step gets the next number and goes below the previous one, so reading straight down gives the whole story. A frame that deepens a step gets a letter of the same number (2a, 2b) and goes to its right, all in one row. Deciding whether something is a new step or more depth on the current one is the real choice; the layout follows from it.
-- **One point per frame**, with a title that states the point. One level of abstraction per frame.
-- **Show, don't tell.** Shapes, position, grouping and arrows carry the meaning. Words are short, precise labels right next to what they name. Every arrow says what flows or happens. No paragraphs in boxes.
-- **Draw things as pictures.** A germ, a person, a key, a shield: simple, recognisable drawings built from shapes, so a glance tells what each thing is and how they relate (a key that visibly fits its lock). Labels name pictures; they don't replace them. A box with a word in it is the last resort.
-- **The same thing looks the same everywhere.** Once a thing has a picture and a colour, reuse them in every frame.
-- **Each frame stands on its own**, understandable without anyone narrating it and without a legend.
-- **Leave out what doesn't serve the point.**
-- **Make the structure easy to find.** Steps, stages and headings are signposts: give them clear markers (e.g. numbers in circles, underlined names) and repeat the same marker on the frame that expands them. Keep signposts neutral, so they guide the eye without competing with the frame's point.
-- **Text has a clear hierarchy.** The diagram's title is the largest text, then frame titles and signposts, then labels, so the eye reads the headline first. Keep the steps modest: the title leads without dwarfing the rest.
-- **Point the eye at the frame's point.** Emphasise the one thing that carries what the frame's title states (usually the answer or the contrast), not its hardest step; the reader should see the result first, then follow how it comes about. Make it stand out with an accent, a highlight stroke under it, or more size or weight. Everything else stays plain. If everything is emphasised, nothing is.
-- **Visual variables mean something or stay plain.** Colour, shape, size and line style carry one consistent meaning each, or aren't varied.
-- **Compare by repetition.** For options or before/after, repeat the same frame and change only the difference.
-
-Before finishing, look at the preview and fix: mixed levels in one frame, unlabelled arrows, meaning that needs a legend, text-heavy boxes, a wall of equal-weight boxes, overlaps or unreadable text.
+Read `principles.md` next to this file first: it's the standard the diagram must meet, and what it will be reviewed against.
 
 ## The file
 
-The user may be editing the same file live; the editor merges edits shape by shape by `version`. So:
+The user may be editing the same file live; the editor merges edits shape by shape. So:
 
 - Read the file right before writing, and leave elements you don't change exactly as they are.
-- **New elements** go in the simplified form below, each with a new unique `id` and no `version`. The editor expands them into full elements.
-- **To change an existing element**, edit its fields in place and increase its `version` by 1. To relabel a shape, edit its bound text element (`containerId` = the shape's id): `text` and `originalText`.
-- **To remove an element**, set `"isDeleted": true` and increase its `version`, along with its bound text and any arrows attached to it. Never drop elements from the array: the merge brings them back.
+- **Revise in place; never rebuild the diagram from scratch.** The user edits it too, and a rebuild discards their edits.
+- **New elements** go in the simplified form below, each with a new unique `id`. The editor expands them into full elements.
+- **To change an existing element**, edit its fields in place. To relabel a shape, edit its bound text element (`containerId` = the shape's id): `text` and `originalText`.
+- **To remove an element**, set `"isDeleted": true` on it, its bound text and any arrows attached to it. Never drop elements from the array: the merge brings them back.
 
 Simplified form (Excalidraw's element skeleton):
 
@@ -50,7 +35,8 @@ Simplified form (Excalidraw's element skeleton):
 `SCRIPTS` is the `scripts/` folder next to this file.
 
 1. After each write, run `node SCRIPTS/diagram.mjs open FILE`. It opens the diagram in the browser only if no tab shows it yet, and waits for the editor to pick up your edit.
-2. Run `node SCRIPTS/diagram.mjs preview FILE`. It prints the path of a PNG render; look at it, and fix what reads poorly.
+2. Run `node SCRIPTS/diagram.mjs preview FILE` for the layout as a whole, and `node SCRIPTS/diagram.mjs preview FILE --frame NAME` for each frame you changed (by name or number, e.g. `2b`), which renders it at full size so labels are readable. Check them against `principles.md`, and fix what falls short.
+3. To get your bearings in an existing diagram, `node SCRIPTS/diagram.mjs outline FILE` prints its frames and what's in them.
 
 ## Picture library
 
