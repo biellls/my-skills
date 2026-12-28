@@ -1,6 +1,6 @@
 ---
 name: tdd
-description: Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions "red-green-refactor", or wants integration tests.
+description: Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions "red-green-refactor", or wants unit or integration tests.
 ---
 
 # Test-Driven Development
@@ -21,9 +21,13 @@ See [tests.md](tests.md) for examples and [mocking.md](mocking.md) for mocking g
 
 A **seam** is the public boundary you test at: the interface where you observe behavior without reaching inside. Tests live at seams, never against internals.
 
-**Test only at pre-agreed seams.** Before writing any test, write down the seams under test and confirm them with the user. No test is written at an unconfirmed seam. You can't test everything — agreeing the seams up front is how testing effort lands on the critical paths and complex logic instead of every edge case.
+**Unit tests show that a module does its job.** Test each module thoroughly through its public interface.
 
-Ask: "What's the public interface, and which seams should we test?"
+**Integration tests show that the modules work together to deliver the feature.** Test what only appears when they are combined, and don't re-test each module's logic through them.
+
+Derive the tests from the spec; don't ask the user to confirm them. When behavior changes, update its tests instead of adding new ones beside them.
+
+Tests must not have real-world effects, such as charging a card or printing a receipt. Run a local version of an external system where there is one, and a fake otherwise.
 
 ## Anti-patterns
 

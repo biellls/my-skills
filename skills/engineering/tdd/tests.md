@@ -2,7 +2,7 @@
 
 ## Good Tests
 
-**Integration-style**: Test through real interfaces, not mocks of internal parts.
+**Through the interface**: Test through real interfaces, not mocks of internal parts.
 
 ```python
 # GOOD: Tests observable behavior

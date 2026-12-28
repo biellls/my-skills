@@ -45,7 +45,7 @@ NFR-1. Performance, reliability, observability, compatibility, migration, or reg
 
 ## Seams
 
-The seam(s) the feature is tested at. Prefer existing seams to new ones, and the highest seam possible. The fewer seams across the codebase, the better — the ideal is one. If a new seam is needed, propose it at the highest point you can.
+The seams the feature is tested at. Test each module at its public interface, and the feature where its caller enters. Prefer existing seams to new ones.
 
 ## Implementation Decisions
 
@@ -60,7 +60,6 @@ The decisions a builder needs to satisfy the Requirements, e.g.:
 
 ## Testing Decisions
 
-- The highest useful test seam and why
 - Which requirement IDs are covered at which seam
 - What makes a good test here (test external behaviour, not implementation details)
 - Prior art — similar test styles or behaviours already in the codebase
@@ -78,7 +77,7 @@ Anything else a builder should know, including the current Complexity / Uncertai
 
 - **Hold technical altitude.** Capture how it's built and tested; the what/why already lives at the functional altitude — don't restate it, assume it. The **Requirements** here are the testable technical contract (`FR`/`AR`/`TR`/`IR`/`NFR`), not user stories with technical actors.
 - **Requirements are testable and traceable.** Each requirement must be checkable by one or more acceptance/TDD tests, carry a stable ID, and cite the `US-*`/`AC-*` it derives from when it flows from the functional layer. Group by kind; omit empty groups. Vague prose that can't back a test isn't a requirement.
-- **Fewest seams, highest seams.** Prefer existing seams; propose new ones only at the highest point, as few as possible.
+- **Test modules and the feature.** Test each module at its public interface, and the feature where its caller enters. Prefer existing seams to new ones.
 - **No file paths or code snippets.** They go stale fast. Exception: a `/prototype` snippet that encodes a decision more precisely than prose can (state machine, reducer, schema, type shape) — inline it, trimmed to the decision-rich part, noting it came from a prototype.
 - **Write in `CONTEXT.md` terms.** Use the canonical glossary (in a multi-context repo, the `CONTEXT.md` of the context the work belongs to); a missing concept is a signal for `/domain-modeling`.
 - **Respect ADRs.** Cross-check relevant ADRs; don't echo a pattern a later ADR replaced. If a decision contradicts an ADR, surface it.

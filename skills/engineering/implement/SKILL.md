@@ -26,7 +26,7 @@ If the tickets reference a pushed shaping branch containing changes to domain do
 
 If implementing multiple tickets, orchestrate sub-agents in the background to preserve your context window. When briefing the agents do not duplicate content already captured in other artifacts (specs, plans, ADRs, issues, commits, diffs). Reference them by path or URL instead.
 
-Load the `tdd` skill and use it where possible, at pre-agreed seams.
+Load the `tdd` skill and use it where possible.
 
 When a step needs something only the user can do (sign-ups, dashboards, credentials), load the `walkthrough` skill instead of listing the steps, and tell the sub-agents you brief to do the same. Close a walkthrough Sub-issue only once its checks pass.
 
