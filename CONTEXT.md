@@ -72,10 +72,6 @@ _Avoid_: task, slice, issue.
 The functional framing of an **Issue**, with a _real_ actor: "As a `<real user>`, I want `<goal>`, so that `<benefit>`." Lives in the **Functional description** only — never at **Spec** or **Sub-issue** level, where the "user" degrades into a technical component.
 _Avoid_: using it for technical-actor requirements — those are just technical decisions.
 
-**Interface checkpoint**:
-A pause, before a material new or changed **Module** interface hardens, to make that interface visible as a design artifact — what callers must know, the obligations they take on, which adjacent modules are affected, and which implementation details stay hidden — and get the human's agreement. Offered during technical-altitude shaping; the plain-text formats live in the `/codebase-design` skill.
-_Avoid_: API review, code review (it happens before implementation, not after).
-
 **State**:
 The single lifecycle label an **Issue** carries at a time — one of `needs-triage`, `needs-info`, `needs-functional-definition`, `needs-technical-definition`, `ready-for-agent`, `ready-for-human`, `wontfix`. `ready-for-agent` means definition is complete and AFK work can proceed, either directly or through implementation **Sub-issues**. Applies to **Issues**, not **Sub-issues**.
 _Avoid_: triage role, state role, status.
@@ -138,7 +134,7 @@ _Avoid_: Issue, Sub-issue, task; bare "ticket" outside wayfinding.
 - An **Issue** is usually born from a **Candidate Issue** as an **Intent statement** with provisional **Complexity** / **Uncertainty**, defined by a **Functional description**, then (only if technical) a **Spec**, and finally broken into many **Sub-issues** at implementation time.
 - If functional definition or the **Spec** reveals that an **Issue** is really multiple functional outcomes, create replacement sibling **Issues** and close/archive the original with trace links; do not use **Sub-issues** for functional decomposition.
 - A **User story** lives on an **Issue**, authored in its **Functional description**.
-- A **Spec** captures the **Requirements** and technical decisions for an **Issue**; an **Interface checkpoint** aligns any material **Module** interface the Spec introduces before implementation hardens around it.
+- A **Spec** captures the **Requirements** and technical decisions for an **Issue**, including the public interfaces agreed while shaping.
 - A **Requirement** lives in a **Spec**, derives from the **Issue**'s **User stories** / acceptance criteria where applicable, and maps to one or more tests or implementation constraints.
 - **Issue dependencies** link **Issues** to **Issues**; **Sub-issue dependencies** link **Sub-issues** within one **Issue**. The two never cross levels.
 - The **Issue tracker** stores **Issues** and **Sub-issues**; the mapping is representation owned by `/setup-skills`.

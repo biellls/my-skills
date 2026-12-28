@@ -30,7 +30,7 @@ Most agent workflows jump too quickly to implementation artifacts. This repo pus
 - **Start with the outcome, not the document.** A goal, idea pile, roadmap area, or bug cluster can become shaped Candidate Issues before anyone writes a spec.
 - **Keep altitude clean.** Work lives at one of four altitudes — **intent** (Candidate Issues), **functional** (the Issue's functional description), **technical** (the spec), and **implementation slices** (Sub-issues). Deepen work in place; don't smear one altitude's concerns onto another. A missing lower altitude is fine — not every Issue needs a spec.
 - **Separate alignment from publishing.** `/shape-work` interviews you and aligns the work at whatever altitude; `/to-tickets` is the thin publisher that writes it to the tracker. The split keeps goal-gradient pressure from corrupting the thinking.
-- **Prefer durable vocabulary.** The skills share terms like Intent, Functional description, Spec, Acceptance criteria, Complexity, Uncertainty, Module, Interface, Seam, Depth, Leverage, and Locality — and pause for an **Interface checkpoint** before a material interface hardens.
+- **Prefer durable vocabulary.** The skills share terms like Intent, Functional description, Spec, Acceptance criteria, Complexity, Uncertainty, Module, Interface, Seam, Depth, Leverage, and Locality.
 - **Treat skills as process, not magic.** A good skill makes the agent take the same *kind* of path every run, even if the answer changes.
 
 ## Delivery workflow
@@ -141,7 +141,7 @@ Model- or user-reachable when the situation calls for them.
 | Skill | Use it to |
 | --- | --- |
 | [`code-review`](./skills/engineering/code-review/SKILL.md) | Review a diff along separate axes: standards, spec fidelity, and, for UI changes, design, run as parallel sub-agents. |
-| [`codebase-design`](./skills/engineering/codebase-design/SKILL.md) | Apply the shared deep-module vocabulary (Module, Interface, Seam, Depth, Leverage, Locality) and run Interface checkpoints before an interface hardens. |
+| [`codebase-design`](./skills/engineering/codebase-design/SKILL.md) | Apply the shared deep-module vocabulary (Module, Interface, Seam, Depth, Leverage, Locality). |
 | [`delegate`](./skills/engineering/delegate/SKILL.md) | Orchestrate worthwhile background agents through the Herdr-backed Delegate extension, with status UI and isolated writer worktrees. |
 | [`diagnosing-bugs`](./skills/engineering/diagnosing-bugs/SKILL.md) | Build a tight reproduce → minimise → hypothesise → fix loop for hard bugs and performance regressions. |
 | [`domain-modeling`](./skills/engineering/domain-modeling/SKILL.md) | Sharpen project terminology, stress-test domain concepts, and update `CONTEXT.md` / ADRs inline. |

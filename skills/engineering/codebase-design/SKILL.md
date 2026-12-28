@@ -66,12 +66,6 @@ When designing an interface, ask:
 - **The interface is the test surface.** Callers and tests cross the same seam. If you want to test *past* the interface, the module is probably the wrong shape.
 - **One adapter means a hypothetical seam. Two adapters means a real one.** Don't introduce a seam unless something actually varies across it.
 
-## Interface checkpoints
-
-Before implementing a material new or changed Module interface, show an **Interface checkpoint** when the human is reachable. Make the Interface visible as a design artifact: what callers know, what obligations they take on, which adjacent modules are affected, and which implementation details stay hidden.
-
-Use [INTERFACE-CHECKPOINTS.md](INTERFACE-CHECKPOINTS.md) for the plain-text checkpoint formats. For new interfaces, orient with the Module neighborhood first. For updates to existing interfaces, lead with **Change at a glance** before showing compact signature/result diffs and caller impact.
-
 ## Designing for testability
 
 Good interfaces make testing natural:
@@ -132,6 +126,5 @@ For Python examples, use `Protocol` for Module interfaces, seams, dependency con
 
 ## Going deeper
 
-- **Interface checkpoints** — see [INTERFACE-CHECKPOINTS.md](INTERFACE-CHECKPOINTS.md): plain-text formats for aligning new interfaces and existing-interface updates before implementation.
 - **Deepening a cluster given its dependencies** — see [DEEPENING.md](DEEPENING.md): dependency categories, seam discipline, and replace-don't-layer testing.
 - **Exploring alternative interfaces** — see [DESIGN-IT-TWICE.md](DESIGN-IT-TWICE.md): spin up parallel sub-agents to design the interface several radically different ways, then compare on depth, locality, and seam placement.

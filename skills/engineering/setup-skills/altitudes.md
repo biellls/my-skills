@@ -28,8 +28,8 @@ See [functional-issues.md](./functional-issues.md) (`docs/agents/functional-issu
 
 The implementation decisions a competent agent needs before writing code. The artifact is the **spec**.
 
-- **Belongs here:** the seams the feature is tested at (each module at its public interface, and the feature where its caller enters; prefer existing seams), modules and interfaces touched, schema changes, API contracts, and the testing strategy (what makes a good test here, which modules get tested, prior art).
-- **Does _not_ belong here:** specific file paths or code snippets — they go stale fast. (Exception: a snippet from a `/prototype` that encodes a decision more precisely than prose — a state machine, reducer, schema, or type shape — trimmed to the decision-rich part.)
+- **Belongs here:** the seams the feature is tested at (each module at its public interface, and the feature where its caller enters; prefer existing seams), modules and interfaces touched, schema changes, API contracts, libraries, and the testing strategy (what makes a good test here, which modules get tested, prior art).
+- **Does _not_ belong here:** specific file paths or implementation code — they go stale fast. (Code that states a decision more precisely than prose is fine: an agreed public interface, or a `/prototype` snippet trimmed to the decision-rich part.)
 
 See [technical.md](./technical.md) (`docs/agents/technical.md` once scaffolded) for the spec house shape.
 
