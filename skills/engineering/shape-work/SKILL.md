@@ -43,6 +43,10 @@ Before the first questions, describe clearly the goal of what we're shaping, wit
 
 The user is a senior software engineer. Bring them the decisions a senior engineer would want a say in before the code is written, implementation decisions such as libraries included, rather than settling them silently or leaving them to the implementer.
 
+### Explain with the detail the question needs
+
+Altitude limits what goes in the written issue, not what you explain to the user. If a technical detail makes a question clearer, include it, even if it won't be settled until the technical altitude.
+
 ### Show what was just aligned
 
 After each round of answers, start your reply by showing what those answers settled, before any new questions, so the user can check you understood each other. Leave out what is still open.
