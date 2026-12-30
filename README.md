@@ -41,6 +41,7 @@ Then run `/setup-skills` once in each repo where you use the skills. It writes t
 
 | File | What it holds |
 | --- | --- |
+| `docs/agents/diagrams.md` | Which diagrams are kept as living docs, and where they go. |
 | `docs/agents/domain.md` | Where the glossary and ADRs live, and how to use and update them. |
 | `docs/agents/feature-design.md` | What a feature's design has to account for in this repo. |
 | `docs/agents/managing-complexity.md` | When complexity is worth its cost. |

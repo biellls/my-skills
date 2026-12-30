@@ -15,6 +15,7 @@ Read what exists; don't assume:
 - `CLAUDE.md` and `AGENTS.md` at the repo root, and any `## Agent skills` section in them.
 - `docs/agents/`: earlier output of this skill, which the user may have edited.
 - `CONTEXT.md`, `CONTEXT-MAP.md` and `docs/adr/`, at the root and in any subfolder, and whether the repo holds several products or domains.
+- Diagrams already in the repo, and where they're kept.
 - The repo's architecture overview, layers, chosen technologies, data models and modelling conventions.
 
 ## 2. Draft and confirm
@@ -23,6 +24,7 @@ Draft each doc from its seed in this skill's folder:
 
 - [managing-complexity.md](./managing-complexity.md): when complexity is worth its cost. Use as-is.
 - [showing-ideas.md](./showing-ideas.md): how to show an idea in text, and how it will render. Use as-is.
+- [diagrams.md](./diagrams.md): which diagrams are kept, and where they go. Fill in its exceptions, or drop them if there are none.
 - [feature-design.md](./feature-design.md): what a feature's design has to account for. Fill its placeholders from exploration, and drop any the repo has nothing for.
 - [domain.md](./domain.md): the project's glossary and decisions, and how to keep them current. Keep the layout the repo uses: one context unless it already has a `CONTEXT-MAP.md` or holds several products or domains. If it has several and no map, confirm them with the user and draft a root `CONTEXT-MAP.md` from [context-map.md](./context-map.md).
 
@@ -30,13 +32,14 @@ Show the user the drafts and the `## Agent skills` block, and let them edit befo
 
 ## 3. Write
 
-Write the docs to `docs/agents/`, any drafted `CONTEXT-MAP.md` to the repo root, and add the block to `CLAUDE.md` if it exists, else `AGENTS.md`. If neither exists, ask the user which to create. Update an existing block in place, leaving the surrounding sections alone.
+Write the docs to `docs/agents/`, any drafted `CONTEXT-MAP.md` to the repo root, and add the block to `CLAUDE.md` if it exists, else `AGENTS.md`. If neither exists, ask the user which to create. Update an existing block in place, leaving the surrounding sections alone. Add the throwaway diagrams folder, `docs/diagrams/scratch/`, to `.gitignore`.
 
 ```markdown
 ## Agent skills
 
 - Managing complexity: when complexity is worth its cost. See `docs/agents/managing-complexity.md`.
 - Showing ideas: how to show an idea in text. Follow when explaining something to the user. See `docs/agents/showing-ideas.md`.
+- Diagrams: which diagrams are kept, and where they go. Read before creating or looking for one. See `docs/agents/diagrams.md`.
 - Feature design: what a feature's design has to account for. See `docs/agents/feature-design.md`.
 - Domain: the project's glossary and decisions. Read before exploring; follow when a term or decision is being settled. See `docs/agents/domain.md`.
 ```

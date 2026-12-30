@@ -2,6 +2,7 @@
 node_modules
 
 .scratch/
+docs/diagrams/scratch/
 
 projects.local.md
 
