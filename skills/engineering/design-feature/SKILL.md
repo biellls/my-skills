@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 Think a problem and its design through with the user, one **step** at a time: a single idea, in whatever detail it takes to judge it, agreed before you move to the next.
 
-Before the first step, read `docs/agents/feature-design.md`, which says what a design has to account for in this repo, and load the `domain-modeling` skill to use throughout. Make any file changes on a branch in a worktree from the latest `origin/main`.
+Before the first step, read `docs/agents/feature-design.md`, which says what a design has to account for in this repo, and `docs/agents/domain.md`, which you follow throughout: challenge terms, and record terms and decisions as they're settled. Make any file changes on a branch in a worktree from the latest `origin/main`.
 
 ## The problem
 

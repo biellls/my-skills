@@ -16,7 +16,3 @@ When a skill needs another skill, tell the agent to **load** it: "Load the `gril
 A user-invoked skill can't be loaded by another skill. Tell the user to run it instead: "recommend the user run `/improve-codebase-architecture`". Mentions that just name another skill without asking the agent to run it (hand-off notes, READMEs) keep `/name` as a plain label.
 
 Don't use deep `../other-skill/FILE.md` cross-references either. Shared reference docs live inside the skill that owns them; other skills reach that material by loading the skill, not by linking across folders.
-
-## Passive vs active domain work
-
-Merely _reading_ `CONTEXT.md` for vocabulary is a one-line prose pointer, not the `domain-modeling` skill. Only the active build/sharpen discipline (challenge terms, edge-case scenarios, write ADRs, update `CONTEXT.md` inline) is `domain-modeling`.
