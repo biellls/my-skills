@@ -1,0 +1,5 @@
+interface:
+  display_name: "To Tickets"
+  short_description: "Publish the work we've agreed to the issue tracker"
+policy:
+  allow_implicit_invocation: false

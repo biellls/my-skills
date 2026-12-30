@@ -4,7 +4,7 @@ description: Turn what we've agreed in this conversation into a spec an agent ca
 disable-model-invocation: true
 ---
 
-Turn what was agreed in this conversation into a spec: a functional description, a technical spec and implementation slices. The reader is an implementation agent that hasn't seen the conversation.
+Turn what was agreed in this conversation into a spec: a functional description, a technical spec and, when the work needs splitting, implementation slices. The reader is an implementation agent that hasn't seen the conversation.
 
 ## Read first
 
@@ -14,10 +14,10 @@ Turn what was agreed in this conversation into a spec: a functional description,
 
 ## Settle what's open
 
-Draft all three parts from what was agreed, checking the code as you go. Drafting shows what was never settled, often details nobody has brought up yet.
+Draft the spec from what was agreed, checking the code as you go. Leave out the implementation slices when there would be only one. Drafting shows what was never settled, often details nobody has brought up yet.
 
 Grill the user on those before presenting anything. They'll rarely review the spec, so the questions are where they get their say: never bury a decision they'd want to make in the spec. If nothing is open, ask nothing.
 
 ## Present the spec
 
-Once nothing is open, present all three parts in the conversation. Don't save or publish them. Point out anything that departs from what was agreed.
+Once nothing is open, present the whole spec in the conversation. Don't save or publish it. Point out anything that departs from what was agreed.

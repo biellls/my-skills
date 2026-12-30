@@ -8,3 +8,10 @@ Reachable only when you type them (Claude Code: `disable-model-invocation: true`
 
 - **[setup-skills](./setup-skills/SKILL.md)** — Write the agent docs the skills read into a repo. Run once per repo.
 - **[to-spec](./to-spec/SKILL.md)** — Turn what we've agreed in a conversation into a spec an agent can implement from, asking about any detail still open.
+- **[to-tickets](./to-tickets/SKILL.md)** — Publish the work we've agreed in a conversation to the issue tracker.
+
+## Model-invoked
+
+Reachable by the model or by you.
+
+- **[github-tools](./github-tools/SKILL.md)** — Portable helpers for GitHub Issue types, native Priority, lifecycle labels, and Project single-select fields.
