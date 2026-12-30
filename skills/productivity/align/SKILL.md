@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 Reach a shared understanding with the user, one **step** at a time: a single idea, in whatever detail it takes to judge it, agreed before you move to the next.
 
-Make any file changes on a branch in a worktree from the latest `origin/main`.
+The checkout you start in is often far behind. Before reading any code or docs, fetch `origin` and move into a worktree at the latest `origin/main`, or at the branch the topic is about. Read everything from there, and make any file changes there on a branch.
 
 ## What to read
 
