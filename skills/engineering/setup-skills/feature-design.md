@@ -5,6 +5,8 @@ What a feature's design has to account for in this repo. Only the points the fea
 ## Read first
 
 - [`domain.md`](./domain.md): which glossaries and ADRs apply.
+- [`codebase-design.md`](./codebase-design.md): what makes a design good.
+- [`python.md`](./python.md): how that applies in Python. _(Drop if the repo has no Python.)_
 - _(Link the repo's architecture overview, chosen technologies, data models and modelling conventions, where they exist.)_
 
 ## What a design answers

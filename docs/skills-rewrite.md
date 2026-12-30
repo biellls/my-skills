@@ -34,14 +34,16 @@ Take one old skill or doc at a time, with `/align`:
 - `issue-tracker.md` came back as one seed, written for GitHub, with the two labels `to-tickets` applies. Its sections for `triage` and `wayfinder` return with those skills, if they do.
 - `github-tools` came back unchanged.
 - `grilling` became an agent doc, `grilling.md`, almost word for word. If `to-spec` asks too much, add a line to the skill rather than relaxing the doc.
+- `codebase-design` and `tdd` became agent docs, `codebase-design.md` and `testing.md`, mostly word for word, so designing, building and reviewing all work from the same guidance. The smells from `code-review` are in `codebase-design.md`. Whichever skills build and review should read both docs.
+- `python.md` is a new agent doc with the Python guidance from `codebase-design`, only for repos with Python code.
 
 ## Still to decide
 
-**Engineering skills:** `code-review`, `codebase-design`, `delegate`, `diagnosing-bugs`, `implement`, `improve-codebase-architecture`, `prototype`, `research`, `resolving-merge-conflicts`, `retro`, `shape-work` (what's left after `align` and `to-spec`, such as breadth), `tdd`, `triage`, `uat`, `walkthrough`, `wayfinder`
+**Engineering skills:** `code-review` (its smells are already in `codebase-design.md`), `delegate`, `diagnosing-bugs`, `implement`, `improve-codebase-architecture` (with `DESIGN-IT-TWICE.md` from `codebase-design`), `prototype`, `research`, `resolving-merge-conflicts`, `retro`, `shape-work` (what's left after `align` and `to-spec`, such as breadth), `triage`, `uat`, `walkthrough`, `wayfinder`
 
 **Productivity skills:** `file-this`, `grill-me`, `handoff`, `learn-from-first-principles`, `teach`, `writing-great-skills`
 
-**Agent doc seeds** (in `skills/engineering/setup-skills/` on `main`): `filing`, `frontend-design`, `intent`, `project-lifecycle`, `triage-labels` (the roles `to-tickets` doesn't use)
+**Agent doc seeds** (in `skills/engineering/setup-skills/` on `main`): `filing`, `frontend-design`, `intent`, `project-lifecycle` (`codebase-design` and `tdd` used to point to it), `triage-labels` (the roles `to-tickets` doesn't use)
 
 **Current docs to revisit:** `feature-design` (what context does an agent designing a feature need?)
 

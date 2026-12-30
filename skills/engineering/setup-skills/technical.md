@@ -4,6 +4,12 @@ How this repo shapes work at the **technical** altitude — the implementation d
 
 The technical altitude's artifact is the **spec**. Functional value already lives on the Issue (see [functional-issues.md](./functional-issues.md)); the spec adds the technical layer on top — a testable **Requirements** contract plus the seams, decisions, and test strategy that satisfy it. It is requirements and decisions in prose, plus the agreed public interfaces as abridged code. Those guide the implementer, who may deviate when the code shows a better way and says so. Aim for the depth a competent builder could implement and test against without reopening the design; a spec that is only seams and a couple of bullets is under-shaped.
 
+## Read first
+
+- [`codebase-design.md`](./codebase-design.md): what makes a design good.
+- [`testing.md`](./testing.md): what makes a good test, and where tests go.
+- [`python.md`](./python.md): how the design principles apply in Python. _(Drop if the repo has no Python.)_
+
 ## Storage
 
 Where the spec lives.
