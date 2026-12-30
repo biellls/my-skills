@@ -1,0 +1,39 @@
+# The skills rewrite
+
+_Temporary. When the rewrite is done, delete this file and the line in `CLAUDE.md` that points to it._
+
+## Goal
+
+Rebuild this collection from a small core, keeping only what earns its place. The `rethinking-skills` branch started over from `diagram`, `design-feature` and `setup-skills`. Everything else was removed, and comes back only once we've decided what to keep of it.
+
+The old collection is still on `main`: read a skill there with `git show main:skills/<bucket>/<name>/SKILL.md`.
+
+## The shape we're moving to
+
+- **Skills are short instructions** that point to agent docs.
+- **Agent docs hold the guidance**, in `docs/agents/`, where each repo can adapt it. `/setup-skills` writes them from its seeds.
+- **Each thing is said in one place.**
+
+## How we decide
+
+Take one old skill or doc at a time, with `/design-feature`:
+
+1. What did it do well, and what went unused or didn't hold up in the projects that use it?
+2. Should what's worth keeping be a skill, an agent doc, part of one we already have, or nothing?
+3. Write only that, update whatever pointed to the old version, and take it off the list below.
+
+## Decided
+
+- `domain-modeling` became an agent doc, `domain.md`.
+
+## Still to decide
+
+**Engineering skills:** `code-review`, `codebase-design`, `delegate`, `diagnosing-bugs`, `github-tools`, `implement`, `improve-codebase-architecture`, `prototype`, `research`, `resolving-merge-conflicts`, `retro`, `shape-work`, `tdd`, `to-tickets`, `triage`, `uat`, `walkthrough`, `wayfinder`
+
+**Productivity skills:** `file-this`, `grill-me`, `grilling`, `handoff`, `learn-from-first-principles`, `step-by-step`, `teach`, `writing-great-skills`
+
+**Agent doc seeds** (in `skills/engineering/setup-skills/` on `main`): `altitudes`, `filing`, `frontend-design`, `functional-issues`, `implementation-slices`, `intent`, `issue-tracker-*`, `project-lifecycle`, `technical`, `triage-labels`
+
+## Done when
+
+Nothing is left to decide, nothing points to a skill or doc that no longer exists, and the branch is merged into `main`.

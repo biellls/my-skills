@@ -1,5 +1,7 @@
 This repo is a personal collection of agent skills (slash commands and behaviours) loaded by Claude Code and other Agent-Skills-standard harnesses.
 
+We're rewriting the skills from a small core: read [docs/skills-rewrite.md](./docs/skills-rewrite.md) for the goal before working on them. When the rewrite is done, delete that file and this line.
+
 ## Organisation
 
 Skills live in bucket folders under `skills/`:
