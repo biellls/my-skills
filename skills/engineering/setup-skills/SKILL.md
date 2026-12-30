@@ -22,6 +22,7 @@ Read what exists; don't assume:
 Draft each doc from its seed in this skill's folder:
 
 - [managing-complexity.md](./managing-complexity.md): when complexity is worth its cost. Use as-is.
+- [showing-ideas.md](./showing-ideas.md): how to show an idea in text, and how it will render. Use as-is.
 - [feature-design.md](./feature-design.md): what a feature's design has to account for. Fill its placeholders from exploration, and drop any the repo has nothing for.
 - [domain.md](./domain.md): the project's glossary and decisions, and how to keep them current. Keep the layout the repo uses: one context unless it already has a `CONTEXT-MAP.md` or holds several products or domains. If it has several and no map, confirm them with the user and draft a root `CONTEXT-MAP.md` from [context-map.md](./context-map.md).
 
@@ -35,6 +36,7 @@ Write the docs to `docs/agents/`, any drafted `CONTEXT-MAP.md` to the repo root,
 ## Agent skills
 
 - Managing complexity: when complexity is worth its cost. See `docs/agents/managing-complexity.md`.
+- Showing ideas: how to show an idea in text. Follow when explaining something to the user. See `docs/agents/showing-ideas.md`.
 - Feature design: what a feature's design has to account for. See `docs/agents/feature-design.md`.
 - Domain: the project's glossary and decisions. Read before exploring; follow when a term or decision is being settled. See `docs/agents/domain.md`.
 ```

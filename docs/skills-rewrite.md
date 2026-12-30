@@ -26,6 +26,7 @@ Take one old skill or doc at a time, with `/align`:
 
 - `domain-modeling` became an agent doc, `domain.md`.
 - `design-feature` became `align`, for reaching agreement on any topic. It replaces `step-by-step`.
+- `showing-ideas.md` is a new agent doc on showing ideas in text. It stays minimal: add a line only when real replies turn out unclear, or to state how something renders.
 
 ## Still to decide
 
