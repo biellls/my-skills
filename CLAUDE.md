@@ -18,6 +18,13 @@ Each skill is a folder containing a `SKILL.md` plus any reference docs, scripts,
 - Every `SKILL.md` is either **user-invoked** (`disable-model-invocation: true`, reachable only by the human) or **model-invoked** (model- or user-reachable). See [.agents/invocation.md](./.agents/invocation.md) for how this shapes the `description` field and cross-skill dependencies.
 - Cross-skill dependencies are expressed as an instruction to load the skill ("Load the `grilling` skill"), at every step that needs it, not a passing `/grilling` mention or a deep `../other-skill/FILE.md` link. Shared reference material lives inside the skill that owns it.
 
+## Using the skills in this repo
+
+This repo runs its own skills from source, so what we use is always what we're editing:
+
+- `.claude/skills/<name>` is a symlink to the skill's folder under `skills/`. Add one for each new skill.
+- `docs/agents/<doc>.md` is a symlink to its seed in `skills/engineering/setup-skills/`. Add one for each new seed. Don't run `/setup-skills` here: it would write through the symlinks and overwrite the seeds.
+
 ## Installing into the harness
 
 Skills install from GitHub via the [`skills`](https://skills.sh) CLI: `npx skills@latest add biellls/my-skills` (whole collection) or `npx skills@latest add biellls/my-skills/skills/engineering/<name>` (one skill). Add `--agent claude-code` to target an agent or `-g` for a global install; `npx skills update` pulls later changes. `scripts/list-skills.sh` prints every `SKILL.md` path locally. The projects that use these skills are listed in `projects.local.md` (gitignored); when asked to update the skills in our projects, apply the update to each one listed there.
