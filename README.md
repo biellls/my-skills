@@ -64,6 +64,7 @@ Then run `/setup-skills` once in each repo where you use the skills. It writes t
 | Skill | Use it to |
 | --- | --- |
 | [`align`](./skills/productivity/align/SKILL.md) | Reach a shared understanding of any topic with you, one step at a time, from the simplest answer that could work. |
+| [`guardian`](./skills/productivity/guardian/SKILL.md) | Have a second agent watch the conversation from its own [herdr](https://herdr.dev) tab, and step in to protect its quality and scope. |
 
 #### Model-invoked
 
