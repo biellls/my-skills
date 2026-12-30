@@ -1,0 +1,5 @@
+interface:
+  display_name: "To Spec"
+  short_description: "Turn what we've agreed into a spec an agent can implement from"
+policy:
+  allow_implicit_invocation: false

@@ -29,14 +29,16 @@ Take one old skill or doc at a time, with `/align`:
 - `showing-ideas.md` is a new agent doc on showing ideas in text. It stays minimal: add a line only when real replies turn out unclear, or to state how something renders.
 - `diagrams.md` is a new agent doc on which diagrams are living docs, and where they go. The workflow for creating them and keeping them true is still to decide.
 - `guardian` is a new skill: a second Claude session in its own herdr tab that watches the conversation and steps in to protect its quality and scope. It's separate from `align`, so it can work alongside any skill.
+- `to-spec` is a new skill that turns an aligned conversation into a spec: `functional-issues.md`, `technical.md` and `implementation-slices.md`, kept as they were. It presents the spec without persisting it, which is left to whatever replaces `to-tickets`.
+- `grilling` became an agent doc, `grilling.md`, almost word for word. If `to-spec` asks too much, add a line to the skill rather than relaxing the doc.
 
 ## Still to decide
 
-**Engineering skills:** `code-review`, `codebase-design`, `delegate`, `diagnosing-bugs`, `github-tools`, `implement`, `improve-codebase-architecture`, `prototype`, `research`, `resolving-merge-conflicts`, `retro`, `shape-work`, `tdd`, `to-tickets`, `triage`, `uat`, `walkthrough`, `wayfinder`
+**Engineering skills:** `code-review`, `codebase-design`, `delegate`, `diagnosing-bugs`, `github-tools`, `implement`, `improve-codebase-architecture`, `prototype`, `research`, `resolving-merge-conflicts`, `retro`, `shape-work` (what's left after `align` and `to-spec`, such as breadth), `tdd`, `to-tickets`, `triage`, `uat`, `walkthrough`, `wayfinder`
 
-**Productivity skills:** `file-this`, `grill-me`, `grilling`, `handoff`, `learn-from-first-principles`, `teach`, `writing-great-skills`
+**Productivity skills:** `file-this`, `grill-me`, `handoff`, `learn-from-first-principles`, `teach`, `writing-great-skills`
 
-**Agent doc seeds** (in `skills/engineering/setup-skills/` on `main`): `altitudes`, `filing`, `frontend-design`, `functional-issues`, `implementation-slices`, `intent`, `issue-tracker-*`, `project-lifecycle`, `technical`, `triage-labels`
+**Agent doc seeds** (in `skills/engineering/setup-skills/` on `main`): `altitudes`, `filing`, `frontend-design`, `intent`, `issue-tracker-*`, `project-lifecycle`, `triage-labels`
 
 **Current docs to revisit:** `feature-design` (what context does an agent designing a feature need?)
 

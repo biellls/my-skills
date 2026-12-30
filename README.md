@@ -44,8 +44,12 @@ Then run `/setup-skills` once in each repo where you use the skills. It writes t
 | `docs/agents/diagrams.md` | Which diagrams are kept as living docs, and where they go. |
 | `docs/agents/domain.md` | Where the glossary and ADRs live, and how to use and update them. |
 | `docs/agents/feature-design.md` | What a feature's design has to account for in this repo. |
+| `docs/agents/functional-issues.md` | What a functional description holds. |
+| `docs/agents/grilling.md` | How to ask you about open decisions, in rounds. |
+| `docs/agents/implementation-slices.md` | How a spec is split into independently buildable slices. |
 | `docs/agents/managing-complexity.md` | When complexity is worth its cost. |
 | `docs/agents/showing-ideas.md` | How to show an idea in text, and how it will render. |
+| `docs/agents/technical.md` | What a technical spec holds. |
 
 ## Skill index
 
@@ -56,6 +60,7 @@ Then run `/setup-skills` once in each repo where you use the skills. It writes t
 | Skill | Use it to |
 | --- | --- |
 | [`setup-skills`](./skills/engineering/setup-skills/SKILL.md) | Write the agent docs the skills read into a repo. Run once per repo. |
+| [`to-spec`](./skills/engineering/to-spec/SKILL.md) | Turn what you've agreed in a conversation into a spec an agent can implement from, asking about any detail still open. |
 
 ### Productivity ([`skills/productivity`](./skills/productivity/README.md))
 
