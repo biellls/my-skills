@@ -68,6 +68,8 @@ Offer **multi-context** — a root `CONTEXT-MAP.md` pointing to per-context `CON
 
 **Section D — Altitudes.** No question. The four planning altitudes are universal, so write `docs/agents/altitudes.md` and its per-altitude house shapes `docs/agents/intent.md`, `docs/agents/functional-issues.md`, `docs/agents/technical.md`, and `docs/agents/implementation-slices.md` from the seeds as-is. Mention them in passing so the user knows they're there and can edit them later.
 
+Also write `docs/agents/managing-complexity.md` from its seed as-is, and `docs/agents/feature-design.md` with its placeholders filled from exploration. Drop a placeholder the repo has nothing for.
+
 **Section E — Project lifecycle.**
 
 > Explainer: A **Project development stage** is the repo's current stage in the **Project lifecycle**. Engineering skills use it as context for surfacing trade-offs — not as a decision rule. For example, beta makes future tech debt and explicit invariants more salient; stable makes compatibility, error handling, and regression protection more salient.
@@ -96,7 +98,7 @@ Fill the [frontend-design.md](./frontend-design.md) seed's **Project context**: 
 Show the user a draft of:
 
 - The `## Agent skills` block to add to whichever of `CLAUDE.md` / `AGENTS.md` is being edited (see step 4 for selection rules)
-- The contents of `docs/agents/issue-tracker.md`, `docs/agents/project-lifecycle.md`, `docs/agents/domain.md`, `docs/agents/altitudes.md`, `docs/agents/intent.md`, `docs/agents/functional-issues.md`, `docs/agents/technical.md`, `docs/agents/implementation-slices.md`, `docs/agents/triage-labels.md` (only when `triage` is installed), `docs/agents/frontend-design.md` (only when Section G found or confirmed a UI), and `docs/agents/filing.md` (only when Section F was answered **yes**)
+- The contents of `docs/agents/issue-tracker.md`, `docs/agents/project-lifecycle.md`, `docs/agents/domain.md`, `docs/agents/altitudes.md`, `docs/agents/intent.md`, `docs/agents/functional-issues.md`, `docs/agents/technical.md`, `docs/agents/implementation-slices.md`, `docs/agents/feature-design.md`, `docs/agents/managing-complexity.md`, `docs/agents/triage-labels.md` (only when `triage` is installed), `docs/agents/frontend-design.md` (only when Section G found or confirmed a UI), and `docs/agents/filing.md` (only when Section F was answered **yes**)
 
 Let them edit before writing.
 
@@ -161,6 +163,8 @@ Then write the docs files using the seed templates in this skill folder as a sta
 - [functional-issues.md](./functional-issues.md) — the functional-altitude house shape and rules
 - [technical.md](./technical.md) — the technical-altitude house shape (the spec) and rules
 - [implementation-slices.md](./implementation-slices.md) — the slice-altitude house shape (Sub-issues) and rules
+- [feature-design.md](./feature-design.md) — what a feature's design has to account for
+- [managing-complexity.md](./managing-complexity.md) — when complexity is worth its cost
 - [frontend-design.md](./frontend-design.md) — UI rules and project context (only if Section G found or confirmed a UI)
 - [filing.md](./filing.md) — where the information map is (only if Section F was answered yes)
 

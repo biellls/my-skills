@@ -109,6 +109,8 @@ It interviews you, then writes the config under `docs/agents/` and adds an `## A
 | `docs/agents/frontend-design.md` | When the project has a UI: the primary user, density, design system, and the UI rules builders read and the Design review checks. |
 | `docs/agents/filing.md` | Optional: where the repo's information map is, for `/file-this` (and for `wayfinder` and `research` to know filing is set up). |
 | `docs/agents/altitudes.md` | The four planning altitudes and which artifact carries each, plus per-altitude house shapes (`intent.md`, `functional-issues.md`, `technical.md`, `implementation-slices.md`). |
+| `docs/agents/feature-design.md` | What a feature's design has to account for in this repo. |
+| `docs/agents/managing-complexity.md` | When complexity is worth its cost. |
 
 Everything is plain markdown — edit `docs/agents/*.md` directly afterwards. Re-running the skill is only needed to switch trackers, change the project stage, or start over.
 
@@ -125,6 +127,7 @@ Reachable only when explicitly requested.
 | Skill | Use it to |
 | --- | --- |
 | [`shape-work`](./skills/engineering/shape-work/SKILL.md) | Shape work by breadth (Candidate Issues at intent altitude) or by depth (grill the functional and technical altitudes one at a time, then derive implementation slices from the aligned descriptions). Aligns only. |
+| [`design-feature`](./skills/engineering/design-feature/SKILL.md) | Think a problem and its design through with you, one step at a time, from the simplest design that could work. |
 | [`to-tickets`](./skills/engineering/to-tickets/SKILL.md) | Publish what `/shape-work` aligned to the tracker at whatever altitude it reached — Issues, a functional Issue, an Issue + spec, or an Issue + spec + Sub-issue slices. |
 | [`implement`](./skills/engineering/implement/SKILL.md) | Build the work described by a spec or set of tickets, driving `/tdd` at agreed seams and closing out with `/code-review`. |
 | [`wayfinder`](./skills/engineering/wayfinder/SKILL.md) | Plan a huge, foggy effort as a shared map of decision tickets, resolved one at a time until the way to the destination is clear. |

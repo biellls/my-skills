@@ -7,6 +7,7 @@ Skills I use daily for code work.
 Reachable only when you type them (Claude Code: `disable-model-invocation: true`; Codex: `policy.allow_implicit_invocation: false` in `agents/openai.yaml`).
 
 - **[shape-work](./shape-work/SKILL.md)** — Shape work by breadth (a set of Candidate Issues at intent altitude) or by depth (grill functional and technical work one altitude at a time, then derive implementation slices from the aligned descriptions, building `CONTEXT.md` and ADRs as decisions land). Aligns only — publishing is `/to-tickets`.
+- **[design-feature](./design-feature/SKILL.md)** — Think a problem and its design through with you, one step at a time, from the simplest design that could work.
 - **[triage](./triage/SKILL.md)** — Move issues through a state machine of triage roles.
 - **[improve-codebase-architecture](./improve-codebase-architecture/SKILL.md)** — Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.
 - **[setup-skills](./setup-skills/SKILL.md)** — Configure this repo for the engineering skills (issue tracker, triage labels, domain doc layout, frontend design rules when it has a UI, optionally filing). Run once per repo.
