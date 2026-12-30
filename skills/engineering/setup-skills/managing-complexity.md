@@ -1,6 +1,6 @@
 # Managing complexity
 
-Complexity is an ongoing cost. It's worth paying when the benefits outweigh the extra effort to understand, maintain and change the system.
+Complexity is an ongoing cost. It's worth paying when the benefits outweigh the extra effort to understand, maintain and change the system. This applies to anything we have to live with: code, a process, a document, a skill.
 
 As the system grows, a small change should still require understanding only a small part of it.
 

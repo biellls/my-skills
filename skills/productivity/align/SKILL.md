@@ -6,17 +6,29 @@ disable-model-invocation: true
 
 Reach a shared understanding with the user, one **step** at a time: a single idea, in whatever detail it takes to judge it, agreed before you move to the next.
 
-Where the repo has them, follow `docs/agents/domain.md` throughout, recording terms and decisions as they're settled, and when the topic is a feature, cover what `docs/agents/feature-design.md` asks. Make any file changes on a branch in a worktree from the latest `origin/main`.
+Make any file changes on a branch in a worktree from the latest `origin/main`.
 
-## The problem
+## What to read
 
-Agree what happens today and what must change before discussing solutions. If framing the problem is all the user wanted, stop there.
+Before the first step, read the docs that fit the topic, where the repo has them. If the topic turns into another kind, read that kind's docs then.
+
+| Aligning on | Read | For |
+| --- | --- | --- |
+| Anything | `docs/agents/domain.md` | The project's terms and decisions. Follow it throughout, recording new ones as they're settled. |
+| Anything | `docs/agents/managing-complexity.md` | Whether an addition is worth its cost. |
+| A feature | `docs/agents/feature-design.md` | What the design has to cover. |
+
+## The root
+
+Start from the root: the idea everything else follows from. If it changed, the rest would have to be rethought. Find it from first principles: what has to be true here, whatever we do today? When something needs to change, the root is usually the problem: what happens today, and why that isn't good enough.
+
+Agree the root before discussing solutions. If that's all the user wanted, stop there.
 
 ## The answer
 
-Start from the simplest answer that could work and walk real examples through it. Add to it only when an example breaks it. For something we'll build, weigh each addition by `docs/agents/managing-complexity.md`.
+Start from the simplest answer that could work and walk real examples through it. Add to it only when an example breaks it.
 
-Spend steps on **load-bearing** decisions, where a different choice would change the answer. Work down from the root: the decision the others depend on. Set the other details aside.
+Spend steps on **load-bearing** decisions, where a different choice would change the answer. Work down from the root, each step building only on what's already agreed. Set the other details aside.
 
 ## In every step
 
