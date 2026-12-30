@@ -2,6 +2,12 @@
 
 General workflow tools, not code-specific.
 
+## User-invoked
+
+Reachable only when you type them (Claude Code: `disable-model-invocation: true`; Codex: `policy.allow_implicit_invocation: false` in `agents/openai.yaml`).
+
+- **[align](./align/SKILL.md)** — Reach a shared understanding of any topic with you, one step at a time, from the simplest answer that could work.
+
 ## Model-invoked
 
 Model- or user-reachable (rich trigger phrasing so the model can reach for them).

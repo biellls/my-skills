@@ -1,12 +1,12 @@
 ---
 name: setup-skills
-description: Write the agent docs the engineering skills read into this repo. Run once per repo.
+description: Write the agent docs the skills read into this repo. Run once per repo.
 disable-model-invocation: true
 ---
 
 # Setup skills
 
-Write the agent docs that the engineering skills point to into this repo's `docs/agents/`.
+Write the agent docs that the skills point to into this repo's `docs/agents/`.
 
 ## 1. Explore
 

@@ -1,6 +1,6 @@
 # Feature design
 
-What a feature's design has to account for in this repo. Only the points the feature raises need discussing. How the agreed design is written up is in [functional-issues.md](./functional-issues.md) and [technical.md](./technical.md).
+What a feature's design has to account for in this repo. Only the points the feature raises need discussing.
 
 ## Read first
 

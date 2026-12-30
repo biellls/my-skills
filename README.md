@@ -37,7 +37,7 @@ npx skills@latest add biellls/my-skills -g
 
 `npx skills list` shows what's installed; `npx skills update` pulls the latest.
 
-Then run `/setup-skills` once in each repo where you use the engineering skills. It writes the agent docs they read:
+Then run `/setup-skills` once in each repo where you use the skills. It writes the agent docs they read:
 
 | File | What it holds |
 | --- | --- |
@@ -53,10 +53,15 @@ Then run `/setup-skills` once in each repo where you use the engineering skills.
 
 | Skill | Use it to |
 | --- | --- |
-| [`design-feature`](./skills/engineering/design-feature/SKILL.md) | Think a problem and its design through with you, one step at a time, from the simplest design that could work. |
-| [`setup-skills`](./skills/engineering/setup-skills/SKILL.md) | Write the agent docs the engineering skills read into a repo. Run once per repo. |
+| [`setup-skills`](./skills/engineering/setup-skills/SKILL.md) | Write the agent docs the skills read into a repo. Run once per repo. |
 
 ### Productivity ([`skills/productivity`](./skills/productivity/README.md))
+
+#### User-invoked
+
+| Skill | Use it to |
+| --- | --- |
+| [`align`](./skills/productivity/align/SKILL.md) | Reach a shared understanding of any topic with you, one step at a time, from the simplest answer that could work. |
 
 #### Model-invoked
 

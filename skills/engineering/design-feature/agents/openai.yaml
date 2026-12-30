@@ -1,5 +1,0 @@
-interface:
-  display_name: "Design Feature"
-  short_description: "Think a problem and its design through together"
-policy:
-  allow_implicit_invocation: false

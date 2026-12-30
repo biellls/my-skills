@@ -1,0 +1,5 @@
+interface:
+  display_name: "Align"
+  short_description: "Reach a shared understanding, one step at a time"
+policy:
+  allow_implicit_invocation: false

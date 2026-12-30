@@ -16,7 +16,7 @@ The old collection is still on `main`: read a skill there with `git show main:sk
 
 ## How we decide
 
-Take one old skill or doc at a time, with `/design-feature`:
+Take one old skill or doc at a time, with `/align`:
 
 1. What did it do well, and what went unused or didn't hold up in the projects that use it?
 2. Should what's worth keeping be a skill, an agent doc, part of one we already have, or nothing?
@@ -25,14 +25,17 @@ Take one old skill or doc at a time, with `/design-feature`:
 ## Decided
 
 - `domain-modeling` became an agent doc, `domain.md`.
+- `design-feature` became `align`, for reaching agreement on any topic. It replaces `step-by-step`.
 
 ## Still to decide
 
 **Engineering skills:** `code-review`, `codebase-design`, `delegate`, `diagnosing-bugs`, `github-tools`, `implement`, `improve-codebase-architecture`, `prototype`, `research`, `resolving-merge-conflicts`, `retro`, `shape-work`, `tdd`, `to-tickets`, `triage`, `uat`, `walkthrough`, `wayfinder`
 
-**Productivity skills:** `file-this`, `grill-me`, `grilling`, `handoff`, `learn-from-first-principles`, `step-by-step`, `teach`, `writing-great-skills`
+**Productivity skills:** `file-this`, `grill-me`, `grilling`, `handoff`, `learn-from-first-principles`, `teach`, `writing-great-skills`
 
 **Agent doc seeds** (in `skills/engineering/setup-skills/` on `main`): `altitudes`, `filing`, `frontend-design`, `functional-issues`, `implementation-slices`, `intent`, `issue-tracker-*`, `project-lifecycle`, `technical`, `triage-labels`
+
+**Current docs to revisit:** `feature-design` (what context does an agent designing a feature need?)
 
 ## Done when
 
