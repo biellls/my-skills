@@ -7,6 +7,7 @@ We're rewriting the skills from a small core: read [docs/skills-rewrite.md](./do
 Until then, `rethinking-skills` takes the place of `main`, including where a skill says to start from `origin/main`:
 
 - **Start** each worktree's branch from the local `rethinking-skills`, which may be ahead of origin.
+- **Show the changes** by opening the worktree in VS Code after your first edit, so the user can follow along: `open -a "Visual Studio Code" <worktree> <edited file>`. Once per session is enough.
 - **Finish** by merging back into it once the user agrees the work is done. Rebase your branch onto it first if it has moved, then run `git merge --ff-only <branch>` in the main checkout (the first entry in `git worktree list`), so its files are current for the next session.
 - **Keep the main checkout on `rethinking-skills`.** New sessions load their skills and agent docs from it. If uncommitted changes there block the merge, leave them alone and tell the user.
 
