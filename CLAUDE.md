@@ -1,6 +1,14 @@
 This repo is a personal collection of agent skills (slash commands and behaviours) loaded by Claude Code and other Agent-Skills-standard harnesses.
 
-We're rewriting the skills from a small core: read [docs/skills-rewrite.md](./docs/skills-rewrite.md) for the goal before working on them. When the rewrite is done, delete that file and this line.
+## The skills rewrite (temporary)
+
+We're rewriting the skills from a small core: read [docs/skills-rewrite.md](./docs/skills-rewrite.md) for the goal before working on them. When the rewrite is done, delete that file and this section.
+
+Until then, `rethinking-skills` takes the place of `main`, including where a skill says to start from `origin/main`:
+
+- **Start** each worktree's branch from the local `rethinking-skills`, which may be ahead of origin.
+- **Finish** by merging back into it once the user agrees the work is done. Rebase your branch onto it first if it has moved, then run `git merge --ff-only <branch>` in the main checkout (the first entry in `git worktree list`), so its files are current for the next session.
+- **Keep the main checkout on `rethinking-skills`.** New sessions load their skills and agent docs from it. If uncommitted changes there block the merge, leave them alone and tell the user.
 
 ## Organisation
 

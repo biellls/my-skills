@@ -1,6 +1,6 @@
 # The skills rewrite
 
-_Temporary. When the rewrite is done, delete this file and the line in `CLAUDE.md` that points to it._
+_Temporary. When the rewrite is done, delete this file and the "skills rewrite" section of `CLAUDE.md`._
 
 ## Goal
 
