@@ -11,6 +11,7 @@
 </p>
 
 <p align="center">
+  <a href="#how-it-works"><strong>How it works</strong></a> ·
   <a href="#install"><strong>Install</strong></a> ·
   <a href="#skill-index"><strong>Skill index</strong></a>
 </p>
@@ -19,23 +20,48 @@
 
 This is my personal collection of agent skills — slash commands and model-invoked behaviours used by Claude Code and other Agent-Skills-standard harnesses.
 
+> **v2 is in alpha.** It's a rewrite from a small core: short skills that point to guidance each repo can adapt. Some skills from v1 are gone, and things may still change. v1 stays on `main` for now.
+
+## How it works
+
+You run a skill for each step, and each builds on what the last one left. Between them, you and the agent agree what to build, write it down, build it and try it.
+
+![The main route from an idea to tested work, the skills that help along the way, and what they all read and write](./assets/diagrams/overview.png)
+
+### Which skills to run
+
+It depends on what you start with. Start with `/align` for most things, `/to-tickets` for a list of ideas, and `/wayfinder` when it's too big and unclear for one session.
+
+![Which skills to run, in order, for a small fix, one piece of work, several pieces, a list of ideas, and something too big and unclear for one session](./assets/diagrams/routes.png)
+
+### What they read and write
+
+Skills are short. How to work in a repo is in its **agent docs**, in `docs/agents/`, which `/setup-skills` writes and you can edit. The rest is in places you already use: the conversation, the issue tracker, the glossary and ADRs, and the code.
+
+![Which skills write to and read from the conversation, issue tracker, glossary and ADRs, code, and agent docs](./assets/diagrams/reads-and-writes.png)
+
+The full diagram, including which skill reads which agent doc, is [`docs/diagrams/architecture.excalidraw`](./docs/diagrams/architecture.excalidraw). Open it at [excalidraw.com](https://excalidraw.com).
+
 ## Install
 
 Install straight from GitHub with the [`skills`](https://skills.sh) CLI:
 
 ```bash
-# the whole collection
+# the whole collection, v2 alpha
+npx skills@latest add biellls/my-skills@v2.0.0-alpha.1
+
+# the whole collection, v1
 npx skills@latest add biellls/my-skills
 
-# a single skill by its path
-npx skills@latest add biellls/my-skills/skills/productivity/diagram
+# a single v2 skill
+npx skills@latest add biellls/my-skills@v2.0.0-alpha.1 --skill diagram
 
 # target specific agents, or install globally
-npx skills@latest add biellls/my-skills --agent claude-code cursor
-npx skills@latest add biellls/my-skills -g
+npx skills@latest add biellls/my-skills@v2.0.0-alpha.1 --agent claude-code cursor
+npx skills@latest add biellls/my-skills@v2.0.0-alpha.1 -g
 ```
 
-`npx skills list` shows what's installed; `npx skills update` pulls the latest.
+`npx skills list` shows what's installed. An install from a tag stays on that version, so to move to a newer one, run `add` again with its tag.
 
 Then run `/setup-skills` once in each repo where you use the skills. It writes the agent docs they read:
 
@@ -101,4 +127,4 @@ Then run `/setup-skills` once in each repo where you use the skills. It writes t
 
 ## Maintainer notes
 
-Each skill lives in a bucket folder under `skills/` and contains a `SKILL.md` plus any files it owns. When adding, removing, or renaming skills, update the bucket README and this README. The language for this repo lives in [`CONTEXT.md`](./CONTEXT.md).
+Each skill lives in a bucket folder under `skills/` and contains a `SKILL.md` plus any files it owns. When adding, removing, or renaming skills, update the bucket README, this README and the diagram, and replace its images in `assets/diagrams/`. The language for this repo lives in [`CONTEXT.md`](./CONTEXT.md).
