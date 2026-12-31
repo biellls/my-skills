@@ -40,10 +40,11 @@ Take one old skill or doc at a time, with `/align`:
 - `walkthrough` came back almost as it was. It now says to do every step the agent can itself, and to say what to put in each field.
 - `frontend-design.md` came back almost word for word, for the builders and the browser check. The rules for prototypes return with `prototype`, if it does.
 - `project-lifecycle.md` is cut: it rarely decided anything, and `managing-complexity.md` covers most of it. Whether an app is in use, or has to stay compatible, is a line in the project's own `CLAUDE.md`. When updating these projects, move what they added to the file before deleting it: reformas-base's security re-review goes to `docs/agents/standards.md`, and hospedia-suite's note on having one developer goes to its `CLAUDE.md`.
+- `uat` came back almost as it was. Its test plan now has only what needs the user's eye, with every link checked and every credential given, and its seeded values could be real.
 
 ## Still to decide
 
-**Engineering skills:** `delegate`, `diagnosing-bugs`, `improve-codebase-architecture` (with `DESIGN-IT-TWICE.md` from `codebase-design`), `prototype`, `research`, `resolving-merge-conflicts`, `retro`, `shape-work` (what's left after `align` and `to-spec`, such as breadth), `triage`, `uat`, `wayfinder`
+**Engineering skills:** `delegate`, `diagnosing-bugs`, `improve-codebase-architecture` (with `DESIGN-IT-TWICE.md` from `codebase-design`), `prototype`, `research`, `resolving-merge-conflicts`, `retro`, `shape-work` (what's left after `align` and `to-spec`, such as breadth), `triage`, `wayfinder`
 
 **Productivity skills:** `file-this`, `grill-me`, `handoff`, `learn-from-first-principles`, `teach`, `writing-great-skills`
 

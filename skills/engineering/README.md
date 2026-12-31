@@ -10,6 +10,7 @@ Reachable only when you type them (Claude Code: `disable-model-invocation: true`
 - **[setup-skills](./setup-skills/SKILL.md)** — Write the agent docs the skills read into a repo. Run once per repo.
 - **[to-spec](./to-spec/SKILL.md)** — Turn what we've agreed in a conversation into a spec an agent can implement from, asking about any detail still open.
 - **[to-tickets](./to-tickets/SKILL.md)** — Publish the work we've agreed in a conversation to the issue tracker.
+- **[uat](./uat/SKILL.md)** — Bring the app up with the feature just built, ready for you to test by hand.
 
 ## Model-invoked
 

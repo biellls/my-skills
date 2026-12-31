@@ -68,6 +68,7 @@ Then run `/setup-skills` once in each repo where you use the skills. It writes t
 | [`setup-skills`](./skills/engineering/setup-skills/SKILL.md) | Write the agent docs the skills read into a repo. Run once per repo. |
 | [`to-spec`](./skills/engineering/to-spec/SKILL.md) | Turn what you've agreed in a conversation into a spec an agent can implement from, asking about any detail still open. |
 | [`to-tickets`](./skills/engineering/to-tickets/SKILL.md) | Publish the work you've agreed in a conversation to the issue tracker. |
+| [`uat`](./skills/engineering/uat/SKILL.md) | Bring the app up with the feature just built, ready for you to test by hand. |
 
 #### Model-invoked
 
