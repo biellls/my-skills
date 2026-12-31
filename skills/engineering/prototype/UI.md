@@ -45,9 +45,9 @@ This works whether the user is here to push back or not.
 
 ### 2. Generate radically different variants
 
-Read `docs/agents/frontend-design.md` if present. Draft each variant. Hold each one to:
+Draft each variant. Hold each one to:
 
-- The rules in `docs/agents/frontend-design.md`, at the **Prototype** stage.
+- The rules in `docs/agents/engineering/frontend-design.md`, if the repo has it. Loading, empty and error states, accessibility, form validation and narrow screens can wait for the real version, unless they're part of the question.
 - The page's purpose and the data it has access to.
 - The project's component library / styling system (TailwindCSS, shadcn, MUI, plain CSS, whatever).
 - A clear exported component name, e.g. `VariantA`, `VariantB`, `VariantC`.
@@ -98,9 +98,12 @@ Put the switcher in a single shared component so both sub-shapes can reuse it. L
 
 ### 5. Review
 
-Skip this step if the user said to skip review, or if `docs/agents/frontend-design.md` doesn't exist.
+Skip this step if the user said to skip review.
 
-Run a sub-agent that loads the `code-review` skill and runs only its Design axis against the route and the variant keys, at the **Prototype** stage.
+Start a fresh sub-agent with the URL, the variant keys, the branch's diff, what the user will want to do there, and which rules can wait (step 2). It only reports, and does two things:
+
+- **Reviews the design** against `docs/agents/engineering/frontend-design.md`, if the repo has it: the screens, and the code where a rule needs it.
+- **Tries each variant** as the user would, with Playwright, taking screenshots and looking at them. It reports what's broken and where they'd get stuck.
 
 A finding is a claim to evaluate, not an instruction. Fix the findings you agree with; for the rest, keep your reasoning for the hand-over.
 

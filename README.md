@@ -75,6 +75,7 @@ Then run `/setup-skills` once in each repo where you use the skills. It writes t
 | Skill | Use it to |
 | --- | --- |
 | [`github-tools`](./skills/engineering/github-tools/SKILL.md) | Inspect and update GitHub Issue types, native Priority, lifecycle labels, and Project single-select fields using bundled helpers. |
+| [`prototype`](./skills/engineering/prototype/SKILL.md) | Build a throwaway prototype to answer a design question about logic or UI. |
 | [`walkthrough`](./skills/engineering/walkthrough/SKILL.md) | Be guided live through steps only you can do, such as dashboards and credentials, with each one checked. |
 
 ### Productivity ([`skills/productivity`](./skills/productivity/README.md))
