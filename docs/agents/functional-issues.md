@@ -1,1 +1,0 @@
-../../skills/engineering/setup-skills/functional-issues.md

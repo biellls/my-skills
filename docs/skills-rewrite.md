@@ -39,8 +39,9 @@ Take one old skill or doc at a time, with `/align`:
 - `implement` came back with the review inside it: a Spec and a Standards reviewer, briefed by the skill and working from the agent docs, so `code-review` is gone. It never asks about the number of rounds. It now tries UI changes in the browser after the review, and ends by saying whether the work is ready for a PR, which the user opens or asks for.
 - `walkthrough` came back almost as it was. It now says to do every step the agent can itself, and to say what to put in each field.
 - `frontend-design.md` came back almost word for word, for the builders and the browser check. The rules for prototypes return with `prototype`, if it does.
-- `project-lifecycle.md` is cut: it rarely decided anything, and `managing-complexity.md` covers most of it. Whether an app is in use, or has to stay compatible, is a line in the project's own `CLAUDE.md`. When updating these projects, move what they added to the file before deleting it: reformas-base's security re-review goes to `docs/agents/standards.md`, and hospedia-suite's note on having one developer goes to its `CLAUDE.md`.
+- `project-lifecycle.md` is cut: it rarely decided anything, and `managing-complexity.md` covers most of it. Whether an app is in use, or has to stay compatible, is a line in the project's own `CLAUDE.md`. When updating these projects, move what they added to the file before deleting it: reformas-base's security re-review goes to `docs/agents/engineering/standards.md`, and hospedia-suite's note on having one developer goes to its `CLAUDE.md`.
 - `uat` came back almost as it was. Its test plan now has only what needs the user's eye, with every link checked and every credential given, and its seeded values could be real.
+- The agent docs are grouped by when they're read: `communication/`, `specs/` and `engineering/`, with `domain.md` and `managing-complexity.md` at the top because every kind of work needs them.
 
 ## Still to decide
 

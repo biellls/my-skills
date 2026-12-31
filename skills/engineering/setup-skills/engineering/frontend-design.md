@@ -11,7 +11,7 @@ Rules for UI in this repo.
 
 - **Design system:** <where components, tokens, and design docs live, e.g. "shadcn/ui in `components/ui`, tokens in `tailwind.config.ts`"; or "Not chosen yet. The first builder that picks a component library or token source records it here.">
 - **Deliberate choices:** <how the design system marks choices made on purpose, e.g. "**Deliberate.** marks in `DESIGN.md`"; or "none">. A deliberate choice is never a finding, even when a rule below flags it.
-- **Checked elsewhere:** <rules another review already checks, e.g. "colours, icons, and voice: the Guía de estilo in `docs/agents/standards.md`, checked by the Standards review"; or "none">. Reviewers of the running UI don't repeat them.
+- **Checked elsewhere:** <rules another review already checks, e.g. "colours, icons, and voice: the Guía de estilo in `docs/agents/engineering/standards.md`, checked by the Standards review"; or "none">. Reviewers of the running UI don't repeat them.
 
 ### Surfaces
 

@@ -5,7 +5,7 @@ description: Portable gh-backed helpers for GitHub Issue types, native Priority,
 
 # GitHub Tools
 
-Read the target repo's `docs/agents/issue-tracker.md` and linked Project/label conventions first. They determine targets and values; ask if missing or ambiguous. This skill supplies mechanics, not workflow decisions.
+Read the target repo's `docs/agents/specs/issue-tracker.md` and linked Project/label conventions first. They determine targets and values; ask if missing or ambiguous. This skill supplies mechanics, not workflow decisions.
 
 ## Run
 

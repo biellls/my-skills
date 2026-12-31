@@ -9,7 +9,7 @@ description: Draw Excalidraw diagrams that the user and agent co-edit live in th
 
 ## Where diagrams live
 
-Read `docs/agents/diagrams.md` to decide whether the diagram is throwaway or living, and where it goes. If the doc doesn't exist, ask the user where to put the diagram, and suggest they run `/setup-skills` to write it.
+Read `docs/agents/communication/diagrams.md` to decide whether the diagram is throwaway or living, and where it goes. If the doc doesn't exist, ask the user where to put the diagram, and suggest they run `/setup-skills` to write it.
 
 ## Drawing
 

@@ -16,8 +16,8 @@ Before the first step, read the docs that fit the topic, where the repo has them
 | --- | --- | --- |
 | Anything | `docs/agents/domain.md` | The project's terms and decisions. Follow it throughout, recording new ones as they're settled. |
 | Anything | `docs/agents/managing-complexity.md` | Whether an addition is worth its cost. |
-| Anything | `docs/agents/showing-ideas.md` | How to show an idea in text, and how it will render. |
-| A feature | `docs/agents/feature-design.md` | What the design has to cover. |
+| Anything | `docs/agents/communication/showing-ideas.md` | How to show an idea in text, and how it will render. |
+| A feature | `docs/agents/engineering/feature-design.md` | What the design has to cover. |
 
 ## The root
 

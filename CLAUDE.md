@@ -34,7 +34,7 @@ Each skill is a folder containing a `SKILL.md` plus any reference docs, scripts,
 This repo runs its own skills from source, so what we use is always what we're editing:
 
 - `.claude/skills/<name>` is a symlink to the skill's folder under `skills/`. Add one for each new skill.
-- `docs/agents/<doc>.md` is a symlink to its seed in `skills/engineering/setup-skills/`. Add one for each new seed. Don't run `/setup-skills` here: it would write through the symlinks and overwrite the seeds.
+- Each doc in `docs/agents/` is a symlink to its seed at the same path in `skills/engineering/setup-skills/`. Add one for each new seed. Don't run `/setup-skills` here: it would write through the symlinks and overwrite the seeds.
 
 ## Installing into the harness
 

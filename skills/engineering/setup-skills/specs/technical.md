@@ -6,9 +6,9 @@ The technical altitude's artifact is the **spec**. Functional value already live
 
 ## Read first
 
-- [`codebase-design.md`](./codebase-design.md): what makes a design good.
-- [`testing.md`](./testing.md): what makes a good test, and where tests go.
-- [`python.md`](./python.md): how the design principles apply in Python. _(Drop if the repo has no Python.)_
+- [`codebase-design.md`](../engineering/codebase-design.md): what makes a design good.
+- [`testing.md`](../engineering/testing.md): what makes a good test, and where tests go.
+- [`python.md`](../engineering/python.md): how the design principles apply in Python. _(Drop if the repo has no Python.)_
 
 ## Storage
 
@@ -86,7 +86,7 @@ Anything else a builder should know, including the current Complexity / Uncertai
 - **Requirements are testable and traceable.** Each requirement must be checkable by one or more acceptance/TDD tests, carry a stable ID, and cite the `US-*`/`AC-*` it derives from when it flows from the functional layer. Group by kind; omit empty groups. Vague prose that can't back a test isn't a requirement.
 - **Test modules and the feature.** Test each module at its public interface, and the feature where its caller enters. Prefer existing seams to new ones.
 - **No file paths or implementation code.** They go stale fast. Include code only where it states a decision more precisely than prose: the public interfaces agreed in shaping (endpoint and operation signatures, schemas), or a prototype snippet, trimmed to the decision-rich part and noting it came from a prototype.
-- **Write in `CONTEXT.md` terms.** Use the canonical glossary (in a multi-context repo, the `CONTEXT.md` of the context the work belongs to); a missing concept is a gap to fill, per [domain.md](./domain.md).
+- **Write in `CONTEXT.md` terms.** Use the canonical glossary (in a multi-context repo, the `CONTEXT.md` of the context the work belongs to); a missing concept is a gap to fill, per [domain.md](../domain.md).
 - **Respect ADRs.** Cross-check relevant ADRs; don't echo a pattern a later ADR replaced. If a decision contradicts an ADR, surface it.
 - **Shaping never publishes.** Producing the spec is alignment — persisting it to the tracker is a separate step.
 

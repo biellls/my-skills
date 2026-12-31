@@ -8,9 +8,9 @@ Turn what was agreed in this conversation into a spec: a functional description,
 
 ## Read first
 
-- `docs/agents/functional-issues.md`, `docs/agents/technical.md` and `docs/agents/implementation-slices.md`: what each part holds.
+- `docs/agents/specs/functional-issues.md`, `docs/agents/specs/technical.md` and `docs/agents/specs/implementation-slices.md`: what each part holds.
 - `docs/agents/domain.md`: the project's terms and decisions.
-- `docs/agents/grilling.md`: how to ask what's still open.
+- `docs/agents/communication/grilling.md`: how to ask what's still open.
 
 ## Settle what's open
 

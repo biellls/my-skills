@@ -22,22 +22,22 @@ Read what exists; don't assume:
 
 ## 2. Draft and confirm
 
-Draft each doc from its seed in this skill's folder:
+Draft each doc from its seed in this skill's folder, to the same path under `docs/agents/`:
 
 - [managing-complexity.md](./managing-complexity.md): when complexity is worth its cost. Use as-is.
-- [showing-ideas.md](./showing-ideas.md): how to show an idea in text, and how it will render. Use as-is.
-- [diagrams.md](./diagrams.md): which diagrams are kept, and where they go. Fill in its exceptions, or drop them if there are none.
-- [feature-design.md](./feature-design.md): what a feature's design has to account for. Fill its placeholders from exploration, and drop any the repo has nothing for.
-- [codebase-design.md](./codebase-design.md): what makes a design good. Use as-is.
-- [testing.md](./testing.md): what makes a good test, and where tests go. Use as-is.
-- [python.md](./python.md): how the design principles apply in Python. Use as-is, only if the repo has Python code. Otherwise, drop the links to it from the other docs and the block.
-- [frontend-design.md](./frontend-design.md): what makes a screen good. Only if the repo has a UI: fill in its project context and surfaces, and ask about what exploration doesn't show. Otherwise, drop the block's line for it.
-- [functional-issues.md](./functional-issues.md), [technical.md](./technical.md) and [implementation-slices.md](./implementation-slices.md): what each part of a spec holds. Fill in where the repo stores each one, and keep any overrides it already has.
-- [issue-tracker.md](./issue-tracker.md): how tickets are created, linked and labelled. Written for GitHub: fill in the repo's Projects, or drop that section if it has none. If the repo tracks issues somewhere else, keep the sections and rewrite the commands for that tracker. If it's unclear where, ask.
-- [grilling.md](./grilling.md): how to ask the user about open decisions. Use as-is.
+- [showing-ideas.md](./communication/showing-ideas.md): how to show an idea in text, and how it will render. Use as-is.
+- [diagrams.md](./communication/diagrams.md): which diagrams are kept, and where they go. Fill in its exceptions, or drop them if there are none.
+- [feature-design.md](./engineering/feature-design.md): what a feature's design has to account for. Fill its placeholders from exploration, and drop any the repo has nothing for.
+- [codebase-design.md](./engineering/codebase-design.md): what makes a design good. Use as-is.
+- [testing.md](./engineering/testing.md): what makes a good test, and where tests go. Use as-is.
+- [python.md](./engineering/python.md): how the design principles apply in Python. Use as-is, only if the repo has Python code. Otherwise, drop the links to it from the other docs and the block.
+- [frontend-design.md](./engineering/frontend-design.md): what makes a screen good. Only if the repo has a UI: fill in its project context and surfaces, and ask about what exploration doesn't show. Otherwise, drop the block's line for it.
+- [functional-issues.md](./specs/functional-issues.md), [technical.md](./specs/technical.md) and [implementation-slices.md](./specs/implementation-slices.md): what each part of a spec holds. Fill in where the repo stores each one, and keep any overrides it already has.
+- [issue-tracker.md](./specs/issue-tracker.md): how tickets are created, linked and labelled. Written for GitHub: fill in the repo's Projects, or drop that section if it has none. If the repo tracks issues somewhere else, keep the sections and rewrite the commands for that tracker. If it's unclear where, ask.
+- [grilling.md](./communication/grilling.md): how to ask the user about open decisions. Use as-is.
 - [domain.md](./domain.md): the project's glossary and decisions, and how to keep them current. Keep the layout the repo uses: one context unless it already has a `CONTEXT-MAP.md` or holds several products or domains. If it has several and no map, confirm them with the user and draft a root `CONTEXT-MAP.md` from [context-map.md](./context-map.md).
 
-Show the user the drafts and the `## Agent skills` block, and let them edit before you write. For a doc that already exists, show what would change and keep the user's edits.
+Show the user the drafts and the `## Agent skills` block, and let them edit before you write. For a doc that already exists, show what would change and keep the user's edits. If it's at another path, move it and update what links to it. The repo's own docs go in the folder they fit.
 
 ## 3. Write
 
@@ -47,17 +47,17 @@ Write the docs to `docs/agents/`, any drafted `CONTEXT-MAP.md` to the repo root,
 ## Agent skills
 
 - Managing complexity: when complexity is worth its cost. See `docs/agents/managing-complexity.md`.
-- Showing ideas: how to show an idea in text. Follow when explaining something to the user. See `docs/agents/showing-ideas.md`.
-- Diagrams: which diagrams are kept, and where they go. Read before creating or looking for one. See `docs/agents/diagrams.md`.
-- Feature design: what a feature's design has to account for. See `docs/agents/feature-design.md`.
-- Codebase design: what makes a design good. Read before designing, writing or reviewing code. See `docs/agents/codebase-design.md`.
-- Testing: what makes a good test, and where tests go. Read before writing or reviewing tests. See `docs/agents/testing.md`.
-- Python: how the design principles apply in Python. Read before designing, writing or reviewing Python. See `docs/agents/python.md`.
-- Frontend design: what makes a screen good. Read before building or reviewing UI. See `docs/agents/frontend-design.md`.
-- Specs: what a functional description, a technical spec and implementation slices hold. See `docs/agents/functional-issues.md`, `docs/agents/technical.md` and `docs/agents/implementation-slices.md`.
-- Issue tracker: how tickets are created, linked and labelled. Read before publishing or fetching one. See `docs/agents/issue-tracker.md`.
-- Grilling: how to ask the user about open decisions, in rounds. See `docs/agents/grilling.md`.
+- Showing ideas: how to show an idea in text. Follow when explaining something to the user. See `docs/agents/communication/showing-ideas.md`.
+- Diagrams: which diagrams are kept, and where they go. Read before creating or looking for one. See `docs/agents/communication/diagrams.md`.
+- Feature design: what a feature's design has to account for. See `docs/agents/engineering/feature-design.md`.
+- Codebase design: what makes a design good. Read before designing, writing or reviewing code. See `docs/agents/engineering/codebase-design.md`.
+- Testing: what makes a good test, and where tests go. Read before writing or reviewing tests. See `docs/agents/engineering/testing.md`.
+- Python: how the design principles apply in Python. Read before designing, writing or reviewing Python. See `docs/agents/engineering/python.md`.
+- Frontend design: what makes a screen good. Read before building or reviewing UI. See `docs/agents/engineering/frontend-design.md`.
+- Specs: what a functional description, a technical spec and implementation slices hold. See `docs/agents/specs/functional-issues.md`, `docs/agents/specs/technical.md` and `docs/agents/specs/implementation-slices.md`.
+- Issue tracker: how tickets are created, linked and labelled. Read before publishing or fetching one. See `docs/agents/specs/issue-tracker.md`.
+- Grilling: how to ask the user about open decisions, in rounds. See `docs/agents/communication/grilling.md`.
 - Domain: the project's glossary and decisions. Read before exploring; follow when a term or decision is being settled. See `docs/agents/domain.md`.
 ```
 
-Tell the user they can edit `docs/agents/*.md` directly afterwards.
+Tell the user they can edit the docs in `docs/agents/` directly afterwards.

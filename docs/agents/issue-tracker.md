@@ -1,1 +1,0 @@
-../../skills/engineering/setup-skills/issue-tracker.md

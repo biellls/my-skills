@@ -8,11 +8,11 @@ Implement the work in the spec or tickets the user points to, then review it and
 
 ## Read first
 
-- `docs/agents/codebase-design.md` and `docs/agents/testing.md`: how to build and test.
+- `docs/agents/engineering/codebase-design.md` and `docs/agents/engineering/testing.md`: how to build and test.
 - `docs/agents/domain.md`: the project's terms and decisions.
-- `docs/agents/standards.md`, if the repo has it: its code rules, and any file they name for the kind of change.
-- `docs/agents/python.md` for Python, and `docs/agents/frontend-design.md` for UI.
-- `docs/agents/issue-tracker.md`, when the work comes from tickets.
+- `docs/agents/engineering/standards.md`, if the repo has it: its code rules, and any file they name for the kind of change.
+- `docs/agents/engineering/python.md` for Python, and `docs/agents/engineering/frontend-design.md` for UI.
+- `docs/agents/specs/issue-tracker.md`, when the work comes from tickets.
 
 Tell the sub-agents that build to read the same docs.
 
@@ -48,7 +48,7 @@ Repeat with fresh reviewers until only nitpicks are left, five rounds at most. D
 If the change touches the UI, start a fresh sub-agent once the review is done. It runs the app and uses what was built as the user would, with Playwright, taking screenshots and looking at them. It reports:
 
 - what doesn't work or doesn't match the spec
-- what looks wrong, or breaks `docs/agents/frontend-design.md`
+- what looks wrong, or breaks `docs/agents/engineering/frontend-design.md`
 
 Nothing it does may reach the real world, such as sending an email.
 

@@ -41,20 +41,20 @@ Then run `/setup-skills` once in each repo where you use the skills. It writes t
 
 | File | What it holds |
 | --- | --- |
-| `docs/agents/codebase-design.md` | What makes a design good: deep modules, seams, dependencies and smells. |
-| `docs/agents/diagrams.md` | Which diagrams are kept as living docs, and where they go. |
 | `docs/agents/domain.md` | Where the glossary and ADRs live, and how to use and update them. |
-| `docs/agents/feature-design.md` | What a feature's design has to account for in this repo. |
-| `docs/agents/frontend-design.md` | What makes a screen good, and who each one is for. Only for repos with a UI. |
-| `docs/agents/functional-issues.md` | What a functional description holds. |
-| `docs/agents/grilling.md` | How to ask you about open decisions, in rounds. |
-| `docs/agents/implementation-slices.md` | How a spec is split into independently buildable slices. |
-| `docs/agents/issue-tracker.md` | Where issues live, and how to create, link and label them. |
 | `docs/agents/managing-complexity.md` | When complexity is worth its cost. |
-| `docs/agents/python.md` | How the design principles apply in Python. Only for repos with Python code. |
-| `docs/agents/showing-ideas.md` | How to show an idea in text, and how it will render. |
-| `docs/agents/technical.md` | What a technical spec holds. |
-| `docs/agents/testing.md` | What makes a good test, where tests go, and when to mock. |
+| `docs/agents/communication/diagrams.md` | Which diagrams are kept as living docs, and where they go. |
+| `docs/agents/communication/grilling.md` | How to ask you about open decisions, in rounds. |
+| `docs/agents/communication/showing-ideas.md` | How to show an idea in text, and how it will render. |
+| `docs/agents/engineering/codebase-design.md` | What makes a design good: deep modules, seams, dependencies and smells. |
+| `docs/agents/engineering/feature-design.md` | What a feature's design has to account for in this repo. |
+| `docs/agents/engineering/frontend-design.md` | What makes a screen good, and who each one is for. Only for repos with a UI. |
+| `docs/agents/engineering/python.md` | How the design principles apply in Python. Only for repos with Python code. |
+| `docs/agents/engineering/testing.md` | What makes a good test, where tests go, and when to mock. |
+| `docs/agents/specs/functional-issues.md` | What a functional description holds. |
+| `docs/agents/specs/implementation-slices.md` | How a spec is split into independently buildable slices. |
+| `docs/agents/specs/issue-tracker.md` | Where issues live, and how to create, link and label them. |
+| `docs/agents/specs/technical.md` | What a technical spec holds. |
 
 ## Skill index
 

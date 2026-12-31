@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 Publish the work agreed in this conversation, or in a reference the user passes (a draft path, an issue URL), to the issue tracker. This skill publishes; it doesn't shape. Don't interview the user or make new decisions.
 
-Read `docs/agents/issue-tracker.md` first: how this repo creates, links and labels tickets.
+Read `docs/agents/specs/issue-tracker.md` first: how this repo creates, links and labels tickets.
 
 ## Publish the branch
 
@@ -19,9 +19,9 @@ If there's no such branch, leave the reference out. Implementation then starts f
 Publish the parts that were agreed, and don't add missing ones.
 
 - **Intent only:** one **Issue** per piece of work, saying what it is and why in one to three sentences that make sense without the conversation, with any `blocked-by` edges between them.
-- **Functional description** (`docs/agents/functional-issues.md`): one **Issue** carrying it.
-- **Technical spec** (`docs/agents/technical.md`): attached to the Issue, stored where `issue-tracker.md` directs.
-- **Implementation slices** (`docs/agents/implementation-slices.md`): **Sub-issues** of the Issue, wired with the tracker's native blocking relationship.
+- **Functional description** (`docs/agents/specs/functional-issues.md`): one **Issue** carrying it.
+- **Technical spec** (`docs/agents/specs/technical.md`): attached to the Issue, stored where `issue-tracker.md` directs.
+- **Implementation slices** (`docs/agents/specs/implementation-slices.md`): **Sub-issues** of the Issue, wired with the tracker's native blocking relationship.
 
 ## How to publish
 
@@ -29,4 +29,4 @@ Publish the parts that were agreed, and don't add missing ones.
 - Label agent-grabbable work `ready-for-agent` and walkthrough slices `ready-for-human`, unless told otherwise.
 - If the project has sprints and the user hasn't said where the tickets go, put every new Issue and Sub-issue in the current sprint.
 - Don't close or modify any parent issue.
-- Avoid file paths and implementation code in issue bodies: they go stale. A spec keeps its agreed public interfaces and prototype snippets, per `docs/agents/technical.md`.
+- Avoid file paths and implementation code in issue bodies: they go stale. A spec keeps its agreed public interfaces and prototype snippets, per `docs/agents/specs/technical.md`.
