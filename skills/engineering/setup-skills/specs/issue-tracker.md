@@ -23,6 +23,7 @@ An issue is unblocked when every blocker is closed.
 
 ## Labels
 
+- `needs-definition`: agreed, but it needs a spec before anyone builds it.
 - `ready-for-agent`: an agent can pick it up as it is.
 - `ready-for-human`: only a person can do it, such as a walkthrough slice.
 - `hypothesis`: a decision worth verifying.

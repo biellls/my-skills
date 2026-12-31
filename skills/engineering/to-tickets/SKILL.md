@@ -27,7 +27,7 @@ Publish the parts that were agreed, and don't add missing ones.
 ## How to publish
 
 - Publish in dependency order, blockers first, so blocking edges can reference real identifiers.
-- Label agent-grabbable work `ready-for-agent` and walkthrough slices `ready-for-human`, unless told otherwise. An Issue with only its intent gets neither: it still needs a spec.
+- Label agent-grabbable work `ready-for-agent` and walkthrough slices `ready-for-human`, unless told otherwise. An Issue published without its technical spec gets `needs-definition` instead. Swap that for `ready-for-agent` when its spec is published.
 - If the project has sprints and the user hasn't said where the tickets go, put every new Issue and Sub-issue in the current sprint.
 - If the work already has an Issue, update it instead of creating another. Don't close it, and leave its parent alone.
 - Avoid file paths and implementation code in issue bodies: they go stale. A spec keeps its agreed public interfaces and prototype snippets, per `docs/agents/specs/technical.md`.
