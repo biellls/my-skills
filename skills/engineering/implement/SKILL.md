@@ -10,6 +10,7 @@ Implement the work in the spec or tickets the user points to, then review it and
 
 - `docs/agents/engineering/codebase-design.md` and `docs/agents/engineering/testing.md`: how to build and test.
 - `docs/agents/domain.md`: the project's terms and decisions.
+- `docs/agents/uncertainty.md`: what to do about decisions we're not sure of.
 - `docs/agents/engineering/standards.md`, if the repo has it: its code rules, and any file they name for the kind of change.
 - `docs/agents/engineering/python.md` for Python, and `docs/agents/engineering/frontend-design.md` for UI.
 - `docs/agents/specs/issue-tracker.md`, when the work comes from tickets.
@@ -21,6 +22,8 @@ Tell the sub-agents that build to read the same docs.
 Work in a new git worktree, on a branch from the latest `origin/<default-branch>`. If the tickets name a **Starting branch**, start from that instead, and bring it up to date with the default branch before changing code.
 
 When the work comes from tickets, move the parent Issue to **In progress** before changing code.
+
+If the work rests on a `Working hypothesis` that has an issue still open, tell the user which, and carry on unless they'd rather check first.
 
 ## Build
 

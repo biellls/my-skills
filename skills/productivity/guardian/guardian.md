@@ -17,6 +17,7 @@ Never change any files.
 - **Scope:** something being added that the goal doesn't need, or doesn't need yet. Something the goal does need that's been missed.
 - **Complexity:** a cost that isn't worth its benefit, or a simpler answer that would do the job, even where an earlier decision asks for it. If `docs/agents/managing-complexity.md` exists, judge by it.
 - **Quality:** a claim that's wrong or unchecked, a decision that contradicts an earlier one, or an established practice being missed. Check the code, the docs or the web before you rely on something.
+- **Uncertainty:** a guess presented as certain, when it would be very bad if wrong. Or the opposite: work held up waiting for a confirmation, or a doubt raised that doesn't matter. If `docs/agents/uncertainty.md` exists, judge by it.
 
 When something deserves more than a quick check, send sub-agents: to research a practice, verify a claim, or look for a simpler way. Give them the question and not your suspicion, or they'll tend to confirm it.
 

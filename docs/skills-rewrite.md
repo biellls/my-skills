@@ -43,15 +43,18 @@ Take one old skill or doc at a time, with `/align`:
 - `uat` came back almost as it was. Its test plan now has only what needs the user's eye, with every link checked and every credential given, and its seeded values could be real.
 - The agent docs are grouped by when they're read: `communication/`, `specs/` and `engineering/`, with `domain.md` and `managing-complexity.md` at the top because every kind of work needs them.
 - `prototype` came back almost as it was. Logic prototypes can also replay real data or cause failures, UI ones stay inside the real app, and the review tries each variant as well as judging its design. The code stays on its own branch, and the answer and screenshots go on the issue. When updating reformas-base, trim its `prototype-visual-acceptance.md` to what the skill doesn't cover.
-- `shape-work` is replaced by `align` and `to-spec`. Only breadth is left, to decide with `wayfinder`.
+- `shape-work` is replaced by `align`, `to-spec` and `split-work`, a new skill that splits agreed work into pieces at intent altitude.
+- `intent.md` came back, cut to what real issues used, plus a section linking what's already decided.
+- `uncertainty.md` is a new agent doc: decide on working hypotheses, and let how unsure we are and how bad being wrong would be say what each deserves. Those worth verifying get an issue in an epic per area, never on a map and never blocking.
+- `wayfinder` came back almost as it was. Confirming something with someone outside is never a ticket. A finished map goes to `to-spec`, or to `split-work` when it holds several pieces, with its branch merged first. Its research tickets brief a sub-agent directly until `research` is decided. When updating hospedia-suite, split its Garden epic (#412) into one hypothesis issue per doubt.
 
 ## Still to decide
 
-**Engineering skills:** `delegate`, `diagnosing-bugs`, `improve-codebase-architecture` (with `DESIGN-IT-TWICE.md` from `codebase-design`), `research`, `resolving-merge-conflicts`, `retro`, `triage`, `wayfinder` (with breadth from `shape-work`: splitting a finished map, or any other context, into intent-level issues, agreeing the pieces, what already exists and their order. Also how a finished map feeds `to-spec`: keep its branch, don't reopen its decisions)
+**Engineering skills:** `delegate`, `diagnosing-bugs`, `improve-codebase-architecture` (with `DESIGN-IT-TWICE.md` from `codebase-design`), `research`, `resolving-merge-conflicts`, `retro`, `triage`
 
 **Productivity skills:** `file-this`, `grill-me`, `handoff`, `learn-from-first-principles`, `teach`, `writing-great-skills`
 
-**Agent doc seeds** (in `skills/engineering/setup-skills/` on `main`): `filing`, `intent`, `triage-labels` (the roles `to-tickets` doesn't use)
+**Agent doc seeds** (in `skills/engineering/setup-skills/` on `main`): `filing`, `triage-labels` (the roles `to-tickets` doesn't use)
 
 **Current docs to revisit:** `feature-design` (what context does an agent designing a feature need?)
 

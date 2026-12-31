@@ -10,7 +10,7 @@ Read `docs/agents/specs/issue-tracker.md` first: how this repo creates, links an
 
 ## Publish the branch
 
-If the conversation changed domain docs (`CONTEXT.md`, `CONTEXT-MAP.md` or ADRs) on a branch, check those changes are committed, push the branch to `origin` and set its upstream before publishing the tickets. Add a **Starting branch** reference to every Issue and Sub-issue that depends on those changes, naming the remote branch and saying that implementation must start from it. Include it even when the parent Issue already links the branch: each ticket has to make sense on its own.
+If the conversation changed domain docs (`CONTEXT.md`, `CONTEXT-MAP.md` or ADRs) on a branch, or the spec names a map's branch that isn't merged yet, check the changes are committed, push the branch to `origin` and set its upstream before publishing the tickets. Add a **Starting branch** reference to every Issue and Sub-issue that depends on those changes, naming the remote branch and saying that implementation must start from it. Include it even when the parent Issue already links the branch: each ticket has to make sense on its own.
 
 If there's no such branch, leave the reference out. Implementation then starts from the latest remote default branch.
 
@@ -18,15 +18,16 @@ If there's no such branch, leave the reference out. Implementation then starts f
 
 Publish the parts that were agreed, and don't add missing ones.
 
-- **Intent only:** one **Issue** per piece of work, saying what it is and why in one to three sentences that make sense without the conversation, with any `blocked-by` edges between them.
+- **Intent only** (`docs/agents/specs/intent.md`): one **Issue** per piece of work, with any `blocked-by` edges between them.
 - **Functional description** (`docs/agents/specs/functional-issues.md`): one **Issue** carrying it.
 - **Technical spec** (`docs/agents/specs/technical.md`): attached to the Issue, stored where `issue-tracker.md` directs.
 - **Implementation slices** (`docs/agents/specs/implementation-slices.md`): **Sub-issues** of the Issue, wired with the tracker's native blocking relationship.
+- **Hypotheses worth verifying:** one hypothesis issue each, as `issue-tracker.md` describes, unless it already has one. Link it from the note in the Issue or spec.
 
 ## How to publish
 
 - Publish in dependency order, blockers first, so blocking edges can reference real identifiers.
-- Label agent-grabbable work `ready-for-agent` and walkthrough slices `ready-for-human`, unless told otherwise.
+- Label agent-grabbable work `ready-for-agent` and walkthrough slices `ready-for-human`, unless told otherwise. An Issue with only its intent gets neither: it still needs a spec.
 - If the project has sprints and the user hasn't said where the tickets go, put every new Issue and Sub-issue in the current sprint.
 - If the work already has an Issue, update it instead of creating another. Don't close it, and leave its parent alone.
 - Avoid file paths and implementation code in issue bodies: they go stale. A spec keeps its agreed public interfaces and prototype snippets, per `docs/agents/specs/technical.md`.

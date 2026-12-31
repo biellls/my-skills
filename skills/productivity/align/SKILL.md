@@ -16,6 +16,7 @@ Before the first step, read the docs that fit the topic, where the repo has them
 | --- | --- | --- |
 | Anything | `docs/agents/domain.md` | The project's terms and decisions. Follow it throughout, recording new ones as they're settled. |
 | Anything | `docs/agents/managing-complexity.md` | Whether an addition is worth its cost. |
+| Anything | `docs/agents/uncertainty.md` | What to do about decisions we're not sure of. |
 | Anything | `docs/agents/communication/showing-ideas.md` | How to show an idea in text, and how it will render. |
 | A feature | `docs/agents/engineering/feature-design.md` | What the design has to cover. |
 
@@ -39,4 +40,4 @@ Spend steps on **load-bearing** decisions, where a different choice would change
 
 ## Done
 
-The examples hold and every load-bearing decision is agreed. End with a summary of what was agreed and the details set aside.
+The examples hold and every load-bearing decision is agreed. End with a summary of what was agreed, the hypotheses worth verifying and the details set aside.
