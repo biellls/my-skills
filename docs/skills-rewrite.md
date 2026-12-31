@@ -25,7 +25,7 @@ Take one old skill or doc at a time, with `/align`:
 ## Decided
 
 - `domain-modeling` became an agent doc, `domain.md`.
-- `design-feature` became `align`, for reaching agreement on any topic. It replaces `step-by-step`.
+- `design-feature` became `align`, for reaching agreement on any topic. It replaces `step-by-step`. It researches before the first step: the agent reads the issue and glossaries itself, and sub-agents map the code and the decisions, pointing to sources it opens when a step relies on them.
 - `showing-ideas.md` is a new agent doc on showing ideas in text. It stays minimal: add a line only when real replies turn out unclear, or to state how something renders.
 - `diagrams.md` is a new agent doc on which diagrams are living docs, and where they go. The workflow for creating them and keeping them true is still to decide.
 - `guardian` is a new skill: a second Claude session in its own herdr tab that watches the conversation and steps in to protect its quality and scope. It's separate from `align`, so it can work alongside any skill.

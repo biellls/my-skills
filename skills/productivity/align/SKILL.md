@@ -20,6 +20,19 @@ Before the first step, read the docs that fit the topic, where the repo has them
 | Anything | `docs/agents/communication/showing-ideas.md` | How to show an idea in text, and how it will render. |
 | A feature | `docs/agents/engineering/feature-design.md` | What the design has to cover. |
 
+## Research
+
+Before the first step, get a solid understanding of how the area works today and what's already decided about it. Follow whatever is plausibly related, and stop when more reading no longer changes the picture.
+
+Read the topic's issue, the context map and the glossaries it touches yourself, since you need their words in every step. Unless the topic is small, send two sub-agents for the rest, in parallel:
+
+- **Code:** how the area works today, what else touches it, what's enforced and where, and what's temporary or differs from the docs.
+- **Decisions:** what's been decided that bears on it, in ADRs, related issues and their unmerged branches. Titles aren't enough to pick ADRs by: read every opening paragraph, search them all for the topic's terms, then read the plausible ones in full. Include contradictions, and what seems undecided.
+
+Give them the topic and not your theory, or they'll tend to confirm it. Ask for about a page on what exists, with no proposals: each finding in a line or two, how it bears on the topic, and where to find it.
+
+Wait for their reports instead of reading the same things meanwhile. The reports are a map, not the detail: whenever a step relies on a decision or on how something works, the first step included, open the source before proposing. When a step raises a new question that needs a wide search, send another sub-agent.
+
 ## The root
 
 Start from the root: the idea everything else follows from. If it changed, the rest would have to be rethought. Find it from first principles: what has to be true here, whatever we do today? When something needs to change, the root is usually the problem: what happens today, and why that isn't good enough.
@@ -34,7 +47,6 @@ Spend steps on **load-bearing** decisions, where a different choice would change
 
 ## In every step
 
-- Check each claim against the code and docs before relying on it.
 - When there are several options, recommend one and say why.
 - Show what you're proposing, and only what the step needs. For code, focus on interfaces.
 
