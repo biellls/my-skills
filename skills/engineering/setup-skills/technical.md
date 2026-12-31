@@ -88,7 +88,6 @@ Anything else a builder should know, including the current Complexity / Uncertai
 - **No file paths or implementation code.** They go stale fast. Include code only where it states a decision more precisely than prose: the public interfaces agreed in shaping (endpoint and operation signatures, schemas), or a prototype snippet, trimmed to the decision-rich part and noting it came from a prototype.
 - **Write in `CONTEXT.md` terms.** Use the canonical glossary (in a multi-context repo, the `CONTEXT.md` of the context the work belongs to); a missing concept is a gap to fill, per [domain.md](./domain.md).
 - **Respect ADRs.** Cross-check relevant ADRs; don't echo a pattern a later ADR replaced. If a decision contradicts an ADR, surface it.
-- **Weight decisions by the project stage.** Read `docs/agents/project-lifecycle.md` if present and use the **Project development stage** as context for how much the spec should invest in defensive handling, error handling, migration/compatibility paths, and test depth — prototype leans toward speed and isolation, stable toward compatibility and regression safety. It is context for trade-offs, not a decision rule.
 - **Shaping never publishes.** Producing the spec is alignment — persisting it to the tracker is a separate step.
 
 ## Repo-specific overrides

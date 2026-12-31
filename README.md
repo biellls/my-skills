@@ -45,6 +45,7 @@ Then run `/setup-skills` once in each repo where you use the skills. It writes t
 | `docs/agents/diagrams.md` | Which diagrams are kept as living docs, and where they go. |
 | `docs/agents/domain.md` | Where the glossary and ADRs live, and how to use and update them. |
 | `docs/agents/feature-design.md` | What a feature's design has to account for in this repo. |
+| `docs/agents/frontend-design.md` | What makes a screen good, and who each one is for. Only for repos with a UI. |
 | `docs/agents/functional-issues.md` | What a functional description holds. |
 | `docs/agents/grilling.md` | How to ask you about open decisions, in rounds. |
 | `docs/agents/implementation-slices.md` | How a spec is split into independently buildable slices. |
@@ -63,6 +64,7 @@ Then run `/setup-skills` once in each repo where you use the skills. It writes t
 
 | Skill | Use it to |
 | --- | --- |
+| [`implement`](./skills/engineering/implement/SKILL.md) | Build a spec or a set of tickets, review it with fresh agents, and try it in the browser. |
 | [`setup-skills`](./skills/engineering/setup-skills/SKILL.md) | Write the agent docs the skills read into a repo. Run once per repo. |
 | [`to-spec`](./skills/engineering/to-spec/SKILL.md) | Turn what you've agreed in a conversation into a spec an agent can implement from, asking about any detail still open. |
 | [`to-tickets`](./skills/engineering/to-tickets/SKILL.md) | Publish the work you've agreed in a conversation to the issue tracker. |
@@ -72,6 +74,7 @@ Then run `/setup-skills` once in each repo where you use the skills. It writes t
 | Skill | Use it to |
 | --- | --- |
 | [`github-tools`](./skills/engineering/github-tools/SKILL.md) | Inspect and update GitHub Issue types, native Priority, lifecycle labels, and Project single-select fields using bundled helpers. |
+| [`walkthrough`](./skills/engineering/walkthrough/SKILL.md) | Be guided live through steps only you can do, such as dashboards and credentials, with each one checked. |
 
 ### Productivity ([`skills/productivity`](./skills/productivity/README.md))
 

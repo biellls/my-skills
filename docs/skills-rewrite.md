@@ -36,14 +36,18 @@ Take one old skill or doc at a time, with `/align`:
 - `grilling` became an agent doc, `grilling.md`, almost word for word. If `to-spec` asks too much, add a line to the skill rather than relaxing the doc.
 - `codebase-design` and `tdd` became agent docs, `codebase-design.md` and `testing.md`, mostly word for word, so designing, building and reviewing all work from the same guidance. The smells from `code-review` are in `codebase-design.md`. Whichever skills build and review should read both docs.
 - `python.md` is a new agent doc with the Python guidance from `codebase-design`, only for repos with Python code.
+- `implement` came back with the review inside it: a Spec and a Standards reviewer, briefed by the skill and working from the agent docs, so `code-review` is gone. It never asks about the number of rounds. It now tries UI changes in the browser after the review, and ends by saying whether the work is ready for a PR, which the user opens or asks for.
+- `walkthrough` came back almost as it was. It now says to do every step the agent can itself, and to say what to put in each field.
+- `frontend-design.md` came back almost word for word, for the builders and the browser check. The rules for prototypes return with `prototype`, if it does.
+- `project-lifecycle.md` is cut: it rarely decided anything, and `managing-complexity.md` covers most of it. Whether an app is in use, or has to stay compatible, is a line in the project's own `CLAUDE.md`. When updating these projects, move what they added to the file before deleting it: reformas-base's security re-review goes to `docs/agents/standards.md`, and hospedia-suite's note on having one developer goes to its `CLAUDE.md`.
 
 ## Still to decide
 
-**Engineering skills:** `code-review` (its smells are already in `codebase-design.md`), `delegate`, `diagnosing-bugs`, `implement`, `improve-codebase-architecture` (with `DESIGN-IT-TWICE.md` from `codebase-design`), `prototype`, `research`, `resolving-merge-conflicts`, `retro`, `shape-work` (what's left after `align` and `to-spec`, such as breadth), `triage`, `uat`, `walkthrough`, `wayfinder`
+**Engineering skills:** `delegate`, `diagnosing-bugs`, `improve-codebase-architecture` (with `DESIGN-IT-TWICE.md` from `codebase-design`), `prototype`, `research`, `resolving-merge-conflicts`, `retro`, `shape-work` (what's left after `align` and `to-spec`, such as breadth), `triage`, `uat`, `wayfinder`
 
 **Productivity skills:** `file-this`, `grill-me`, `handoff`, `learn-from-first-principles`, `teach`, `writing-great-skills`
 
-**Agent doc seeds** (in `skills/engineering/setup-skills/` on `main`): `filing`, `frontend-design`, `intent`, `project-lifecycle` (`codebase-design` and `tdd` used to point to it), `triage-labels` (the roles `to-tickets` doesn't use)
+**Agent doc seeds** (in `skills/engineering/setup-skills/` on `main`): `filing`, `intent`, `triage-labels` (the roles `to-tickets` doesn't use)
 
 **Current docs to revisit:** `feature-design` (what context does an agent designing a feature need?)
 
