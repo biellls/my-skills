@@ -108,18 +108,15 @@ A finding is a claim to evaluate, not an instruction. Fix the findings you agree
 
 Surface the URL (and the `?variant=` keys), each variant's removed and moved-behind-disclosure lists, and any review findings you didn't fix, with your reasoning. Say what's real and what's faked: the data, the rules behind it, and any action that does nothing. The user will flip through whenever they get to it. The interesting feedback is usually **"I want the header from B with the sidebar from C"** — that's the actual design they want.
 
-### 7. Capture the answer and clean up
+### 7. Record the answer
 
-Once a variant has won, capture the answer — which variant, why, and its lists of what was removed and what was moved behind disclosure — then capture the prototype the way the [SKILL](SKILL.md) describes. Fold the winner into the real code and move the rest onto the throwaway branch, not into main:
+Once a variant has won, record the answer the way the [SKILL](SKILL.md) describes: which variant, why, and its lists of what was removed and what was moved behind disclosure.
 
-- **Sub-shape A** — fold the winner into the existing page; drop the losing variants and the switcher from main.
-- **Sub-shape B** — promote the winning variant to a real route; drop the throwaway route and the switcher from main.
-
-The full set of variants is the primary source, so it lands on the throwaway branch, not the bin — variant components and the switcher left in the main branch rot fast and confuse the next reader.
+Attach screenshots of the winner to the issue, one for each state the build has to match, with the window size and data used. Never commit them.
 
 ## Anti-patterns
 
 - **Variants that differ only in colour or copy.** That's a tweak, not a prototype. Real variants disagree about structure.
 - **Sharing too much code between variants.** A shared `<Header>` is fine; a shared `<Layout>` defeats the point. Each variant should be free to throw out the layout.
 - **Wiring variants to real mutations.** Read-only prototypes are fine. If a variant needs to mutate, point it at a stub — the question is "what should this look like", not "does the backend work".
-- **Promoting the prototype directly to production.** The variant code was written under prototype constraints (no tests, minimal error handling). Rewrite it properly when you fold it in.
+- **Promoting the prototype directly to production.** The variant code was written under prototype constraints (no tests, minimal error handling). The real version is written properly, separately.

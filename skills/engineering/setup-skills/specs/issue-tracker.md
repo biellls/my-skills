@@ -44,6 +44,13 @@ _(Delete this section if the repo doesn't track issues in GitHub Projects.)_
 Create or update a GitHub issue. Functional Issues are normal GitHub issues; implementation Sub-issues are attached to their parent.
 Specs are attached as a comment to the issue. Retain the functional definition in the issue description.
 
+## Images
+
+Attach images to the issue, never commit them.
+
+- **Attach:** `gh issue comment <number> --body-file <file> --attach '<image>#<alt text>'`, repeating `--attach` for each one.
+- **Download:** `curl -sL -H "Authorization: token $(gh auth token)" -o <file> <url>`. In a private repo, the URL gives a 404 without the token.
+
 ## When a skill says "fetch the relevant ticket"
 
 Run `gh issue view <number> --comments`.

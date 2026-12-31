@@ -48,6 +48,7 @@ Repeat with fresh reviewers until only nitpicks are left, five rounds at most. D
 If the change touches the UI, start a fresh sub-agent once the review is done. It runs the app and uses what was built as the user would, with Playwright, taking screenshots and looking at them. It reports:
 
 - what doesn't work or doesn't match the spec
+- where the layout, alignment or hierarchy differs from the prototype's screenshots, if the spec links any. Not pixels: the data will differ.
 - what looks wrong, or breaks `docs/agents/engineering/frontend-design.md`
 
 Nothing it does may reach the real world, such as sending an email.
