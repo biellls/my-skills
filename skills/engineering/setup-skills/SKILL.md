@@ -19,6 +19,7 @@ Read what exists; don't assume:
 - Diagrams already in the repo, and where they're kept.
 - Whether the repo has a UI and, for each surface, who uses it and for what, its design system, and the choices it marks as deliberate.
 - The repo's architecture overview, layers, chosen technologies, data models and modelling conventions.
+- Where errors, logs and job runs are recorded, how to query the data and run the project locally, and what's off limits.
 
 ## 2. Draft and confirm
 
@@ -31,6 +32,7 @@ Draft each doc from its seed in this skill's folder, to the same path under `doc
 - [feature-design.md](./engineering/feature-design.md): what a feature's design has to account for. Fill its placeholders from exploration, and drop any the repo has nothing for.
 - [codebase-design.md](./engineering/codebase-design.md): what makes a design good. Use as-is.
 - [testing.md](./engineering/testing.md): what makes a good test, and where tests go. Use as-is.
+- [diagnosing-bugs.md](./engineering/diagnosing-bugs.md): how to prove a bug's cause, and where to look for it. Fill in "Where to look" from the repo's operations and development docs, and ask about what they don't cover.
 - [python.md](./engineering/python.md): how the design principles apply in Python. Use as-is, only if the repo has Python code. Otherwise, drop the links to it from the other docs and the block.
 - [frontend-design.md](./engineering/frontend-design.md): what makes a screen good. Only if the repo has a UI: fill in its project context and surfaces, and ask about what exploration doesn't show. Otherwise, drop the block's line for it.
 - [intent.md](./specs/intent.md): what an issue holds before it's specified. Use as-is, keeping any overrides it already has.
@@ -55,6 +57,7 @@ Write the docs to `docs/agents/`, any drafted `CONTEXT-MAP.md` to the repo root,
 - Feature design: what a feature's design has to account for. See `docs/agents/engineering/feature-design.md`.
 - Codebase design: what makes a design good. Read before designing, writing or reviewing code. See `docs/agents/engineering/codebase-design.md`.
 - Testing: what makes a good test, and where tests go. Read before writing or reviewing tests. See `docs/agents/engineering/testing.md`.
+- Diagnosing bugs: how to prove a bug's cause, and where this project's logs and data are. Read before explaining why something is broken. See `docs/agents/engineering/diagnosing-bugs.md`.
 - Python: how the design principles apply in Python. Read before designing, writing or reviewing Python. See `docs/agents/engineering/python.md`.
 - Frontend design: what makes a screen good. Read before building or reviewing UI. See `docs/agents/engineering/frontend-design.md`.
 - Specs: what an intent, a functional description, a technical spec and implementation slices hold. See `docs/agents/specs/intent.md`, `docs/agents/specs/functional-issues.md`, `docs/agents/specs/technical.md` and `docs/agents/specs/implementation-slices.md`.

@@ -48,6 +48,7 @@ Then run `/setup-skills` once in each repo where you use the skills. It writes t
 | `docs/agents/communication/grilling.md` | How to ask you about open decisions, in rounds. |
 | `docs/agents/communication/showing-ideas.md` | How to show an idea in text, and how it will render. |
 | `docs/agents/engineering/codebase-design.md` | What makes a design good: deep modules, seams, dependencies and smells. |
+| `docs/agents/engineering/diagnosing-bugs.md` | How to prove a bug's cause, and where this repo's logs and data are. |
 | `docs/agents/engineering/feature-design.md` | What a feature's design has to account for in this repo. |
 | `docs/agents/engineering/frontend-design.md` | What makes a screen good, and who each one is for. Only for repos with a UI. |
 | `docs/agents/engineering/python.md` | How the design principles apply in Python. Only for repos with Python code. |
@@ -66,7 +67,7 @@ Then run `/setup-skills` once in each repo where you use the skills. It writes t
 
 | Skill | Use it to |
 | --- | --- |
-| [`implement`](./skills/engineering/implement/SKILL.md) | Build a spec or a set of tickets, review it with fresh agents, and try it in the browser. |
+| [`implement`](./skills/engineering/implement/SKILL.md) | Build a spec, a set of tickets or a fix agreed in the conversation, review it with fresh agents, and try it in the browser. |
 | [`setup-skills`](./skills/engineering/setup-skills/SKILL.md) | Write the agent docs the skills read into a repo. Run once per repo. |
 | [`split-work`](./skills/engineering/split-work/SKILL.md) | Split what you've agreed, or a finished map, into pieces of work. |
 | [`to-spec`](./skills/engineering/to-spec/SKILL.md) | Turn what you've agreed in a conversation into a spec an agent can implement from, asking about any detail still open. |

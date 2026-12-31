@@ -50,10 +50,11 @@ Take one old skill or doc at a time, with `/align`:
 - `research` is cut: only `wayfinder` loaded it, and its research tickets now say the same. What happens to the findings, which stay on branches that never merge, is to decide with `file-this`.
 - `needs-definition` replaces `needs-functional-definition` and `needs-technical-definition`, since `to-spec` does both in one go. When updating reformas-base, rename the first, which keeps it on its issues, and move the second's issues over.
 - `diagram` is now run by an illustrator sub-agent that reads the conversation itself, so any skill can ask for a diagram in one sentence. `align` can use it to show the whole as it takes shape. The caller can also ask it to show a part, and gets the paths of images to open. To verify in use: that it reads the conversation correctly, and that `align` updates it neither too often nor too rarely.
+- `diagnosing-bugs` became an agent doc, `diagnosing-bugs.md`, cut to what the agent wouldn't do by itself: prove the cause before a fix, and not stop until it's proven. `align` diagnoses a bug before its first step, and `implement` can build a fix agreed in the conversation. It stays minimal: add a line only when real bugs show something is missing. When updating each project, fill in its "Where to look".
 
 ## Still to decide
 
-**Engineering skills:** `delegate`, `diagnosing-bugs`, `improve-codebase-architecture` (with `DESIGN-IT-TWICE.md` from `codebase-design`), `resolving-merge-conflicts`, `retro`, `triage`
+**Engineering skills:** `delegate`, `improve-codebase-architecture` (with `DESIGN-IT-TWICE.md` from `codebase-design`), `resolving-merge-conflicts`, `retro`, `triage`
 
 **Productivity skills:** `file-this`, `grill-me`, `handoff`, `learn-from-first-principles`, `teach`, `writing-great-skills`
 

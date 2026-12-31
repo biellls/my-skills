@@ -19,8 +19,11 @@ Before the first step, read the docs that fit the topic, where the repo has them
 | Anything | `docs/agents/uncertainty.md` | What to do about decisions we're not sure of. |
 | Anything | `docs/agents/communication/showing-ideas.md` | How to show an idea in text, and how it will render. |
 | A feature | `docs/agents/engineering/feature-design.md` | What the design has to cover. |
+| A bug | `docs/agents/engineering/diagnosing-bugs.md` | How to prove the cause, and where to look for it. |
 
 ## Research
+
+For a bug, diagnose it first instead of doing the research below. Don't propose a step or ask the user anything until the cause is proven, unless that doc says to stop. The proven cause is the root.
 
 Before the first step, get a solid understanding of how the area works today and what's already decided about it. Follow whatever is plausibly related, and stop when more reading no longer changes the picture.
 

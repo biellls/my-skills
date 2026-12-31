@@ -6,7 +6,7 @@ Skills I use daily for code work.
 
 Reachable only when you type them (Claude Code: `disable-model-invocation: true`; Codex: `policy.allow_implicit_invocation: false` in `agents/openai.yaml`).
 
-- **[implement](./implement/SKILL.md)** — Build a spec or a set of tickets, review it with fresh agents, and try it in the browser.
+- **[implement](./implement/SKILL.md)** — Build a spec, a set of tickets or a fix agreed in the conversation, review it with fresh agents, and try it in the browser.
 - **[setup-skills](./setup-skills/SKILL.md)** — Write the agent docs the skills read into a repo. Run once per repo.
 - **[split-work](./split-work/SKILL.md)** — Split what we've agreed, or a finished map, into pieces of work.
 - **[to-spec](./to-spec/SKILL.md)** — Turn what we've agreed in a conversation into a spec an agent can implement from, asking about any detail still open.

@@ -1,0 +1,1 @@
+../../../skills/engineering/setup-skills/engineering/diagnosing-bugs.md

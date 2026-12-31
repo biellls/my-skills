@@ -1,10 +1,10 @@
 ---
 name: implement
-description: Implement a piece of work from a spec or a set of tickets, then review it and try it.
+description: Implement a piece of work from a spec, a set of tickets or a fix agreed in the conversation, then review it and try it.
 disable-model-invocation: true
 ---
 
-Implement the work in the spec or tickets the user points to, then review it and try it.
+Implement the work in the spec or tickets the user points to, or the fix agreed in this conversation, then review it and try it. An agreed fix is its own spec: sub-agents haven't seen the conversation, so give them the cause and what was agreed.
 
 ## Read first
 
@@ -13,6 +13,7 @@ Implement the work in the spec or tickets the user points to, then review it and
 - `docs/agents/uncertainty.md`: what to do about decisions we're not sure of.
 - `docs/agents/engineering/standards.md`, if the repo has it: its code rules, and any file they name for the kind of change.
 - `docs/agents/engineering/python.md` for Python, and `docs/agents/engineering/frontend-design.md` for UI.
+- `docs/agents/engineering/diagnosing-bugs.md`, when the work fixes a bug.
 - `docs/agents/specs/issue-tracker.md`, when the work comes from tickets.
 - `docs/agents/communication/diagrams.md`, if the repo has it: keeping its living diagrams true.
 
