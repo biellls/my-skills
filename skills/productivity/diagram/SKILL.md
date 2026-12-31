@@ -9,8 +9,9 @@ An illustrator sub-agent does all the work: it reads this conversation, and the 
 
 - **To draw, or to bring an existing diagram up to date with the system:** launch it in the background with only this prompt, filling in the subject: "Read `${CLAUDE_SKILL_DIR}/illustrator.md` and follow it. Draw <subject, in a few words>. Work in <path of the checkout or worktree you're in>."
 - **To change or update it**, including when the user has left notes on it: send the same sub-agent "Update it." If it can't be resumed, launch a new one and add the diagram's path.
+- **To see it yourself**, when the user refers to something in it or a note isn't clear without the picture: send the same sub-agent "Show me <what>." It replies with the paths of images to open.
 
-Don't brief it or describe the conversation: it reads that itself. Carry on with what you were doing, and when it finishes, tell the user in one line. If it passes on a question from the user's notes, take it up with them.
+Don't brief it or describe the conversation: it reads that itself. Carry on with what you were doing, and when it finishes, tell the user in one line. If it passes on a note, take it up with the user, looking at the image it names if the words aren't enough. Once that's settled, tell it to update.
 
 **Living diagrams**, the ones `docs/agents/communication/diagrams.md` says we keep, need two more things:
 
