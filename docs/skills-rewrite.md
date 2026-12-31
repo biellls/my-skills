@@ -46,12 +46,13 @@ Take one old skill or doc at a time, with `/align`:
 - `shape-work` is replaced by `align`, `to-spec` and `split-work`, a new skill that splits agreed work into pieces at intent altitude.
 - `intent.md` came back, cut to what real issues used, plus a section linking what's already decided.
 - `uncertainty.md` is a new agent doc: decide on working hypotheses, and let how unsure we are and how bad being wrong would be say what each deserves. Those worth verifying get an issue in an epic per area, never on a map and never blocking.
-- `wayfinder` came back almost as it was. Confirming something with someone outside is never a ticket. A finished map goes to `to-spec`, or to `split-work` when it holds several pieces, with its branch merged first. Its research tickets brief a sub-agent directly until `research` is decided. When updating hospedia-suite, split its Garden epic (#412) into one hypothesis issue per doubt.
+- `wayfinder` came back almost as it was. Confirming something with someone outside is never a ticket. A finished map goes to `to-spec`, or to `split-work` when it holds several pieces, with its branch merged first. When updating hospedia-suite, split its Garden epic (#412) into one hypothesis issue per doubt.
+- `research` is cut: only `wayfinder` loaded it, and its research tickets now say the same. What happens to the findings, which stay on branches that never merge, is to decide with `file-this`.
 - `needs-definition` replaces `needs-functional-definition` and `needs-technical-definition`, since `to-spec` does both in one go. When updating reformas-base, rename the first, which keeps it on its issues, and move the second's issues over.
 
 ## Still to decide
 
-**Engineering skills:** `delegate`, `diagnosing-bugs`, `improve-codebase-architecture` (with `DESIGN-IT-TWICE.md` from `codebase-design`), `research`, `resolving-merge-conflicts`, `retro`, `triage`
+**Engineering skills:** `delegate`, `diagnosing-bugs`, `improve-codebase-architecture` (with `DESIGN-IT-TWICE.md` from `codebase-design`), `resolving-merge-conflicts`, `retro`, `triage`
 
 **Productivity skills:** `file-this`, `grill-me`, `handoff`, `learn-from-first-principles`, `teach`, `writing-great-skills`
 
