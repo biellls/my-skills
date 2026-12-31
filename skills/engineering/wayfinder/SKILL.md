@@ -157,7 +157,7 @@ A map is **cleared** when it has no open tickets and nothing left in **Not yet s
 If its decisions change what a living diagram shows, update it on the map branch, as `docs/agents/communication/diagrams.md` says, creating the branch if there isn't one. Do it here rather than per ticket, since parallel sessions would clash over the file. Then push it, close the map, and recommend what to run next on it:
 
 - **One piece of work:** `/to-spec`, starting from the map branch if there is one.
-- **Several:** `/split-work`, then `/to-tickets`. Each piece gets its spec when it's about to be built, which may be months away, so recommend merging the map branch into the default branch first, and leave the PR to the user.
+- **Several:** `/to-tickets`, which drafts the pieces for the user to agree. Each piece gets its spec when it's about to be built, which may be months away, so recommend merging the map branch into the default branch first, and leave the PR to the user.
 
 If the map has research findings and `docs/agents/filing.md` exists, also recommend `/file-this` on the map. Findings stay on their branches unless the user files them.
 

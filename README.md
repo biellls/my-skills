@@ -70,9 +70,8 @@ Then run `/setup-skills` once in each repo where you use the skills. It writes t
 | --- | --- |
 | [`implement`](./skills/engineering/implement/SKILL.md) | Build a spec, a set of tickets or a fix agreed in the conversation, review it with fresh agents, and try it in the browser. |
 | [`setup-skills`](./skills/engineering/setup-skills/SKILL.md) | Write the agent docs the skills read into a repo. Run once per repo. |
-| [`split-work`](./skills/engineering/split-work/SKILL.md) | Split what you've agreed, or a finished map, into pieces of work. |
 | [`to-spec`](./skills/engineering/to-spec/SKILL.md) | Turn what you've agreed in a conversation into a spec an agent can implement from, asking about any detail still open. |
-| [`to-tickets`](./skills/engineering/to-tickets/SKILL.md) | Publish the work you've agreed in a conversation to the issue tracker. |
+| [`to-tickets`](./skills/engineering/to-tickets/SKILL.md) | Publish the work you've agreed to the issue tracker, or turn a finished map or a list of ideas into tickets. |
 | [`uat`](./skills/engineering/uat/SKILL.md) | Bring the app up with the feature just built, ready for you to test by hand. |
 | [`wayfinder`](./skills/engineering/wayfinder/SKILL.md) | Plan a huge, foggy effort as a map of decision tickets, resolved one at a time until the way is clear. |
 

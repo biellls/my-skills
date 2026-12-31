@@ -29,6 +29,15 @@ The issues that must come first, or "None".
 - Stop before user stories, acceptance criteria and design.
 - Use the terms in `CONTEXT.md`.
 
+## A set of pieces
+
+Each piece should deliver something on its own. Check the set as a whole:
+
+- **Missing:** is everything the user brought in a piece, or listed as left out, with the reason?
+- **Size:** is one really several, or are two really one?
+- **Overlap:** does a piece repeat another, or belong in an existing issue?
+- **Order:** which must come first, and which is worth having soonest?
+
 ## Repo-specific overrides
 
 _(Record any overrides here. Leave blank to use the default.)_

@@ -20,6 +20,9 @@ Before the first step, read the docs that fit the topic, where the repo has them
 | Anything | `docs/agents/communication/showing-ideas.md` | How to show an idea in text, and how it will render. |
 | A feature | `docs/agents/engineering/feature-design.md` | What the design has to cover. |
 | A bug | `docs/agents/engineering/diagnosing-bugs.md` | How to prove the cause, and where to look for it. |
+| What work to do | `docs/agents/specs/intent.md` | What each piece of work holds, and how to check the set. Stop there: how each piece works is for later. |
+
+Say in one line which of these you're aligning on. If the request could be either a feature or what work to do, ask before researching.
 
 ## Research
 

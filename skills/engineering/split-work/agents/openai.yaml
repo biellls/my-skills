@@ -1,5 +1,0 @@
-interface:
-  display_name: "Split Work"
-  short_description: "Split what we've agreed into pieces of work"
-policy:
-  allow_implicit_invocation: false

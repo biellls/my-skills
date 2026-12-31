@@ -8,9 +8,8 @@ Reachable only when you type them (Claude Code: `disable-model-invocation: true`
 
 - **[implement](./implement/SKILL.md)** — Build a spec, a set of tickets or a fix agreed in the conversation, review it with fresh agents, and try it in the browser.
 - **[setup-skills](./setup-skills/SKILL.md)** — Write the agent docs the skills read into a repo. Run once per repo.
-- **[split-work](./split-work/SKILL.md)** — Split what we've agreed, or a finished map, into pieces of work.
 - **[to-spec](./to-spec/SKILL.md)** — Turn what we've agreed in a conversation into a spec an agent can implement from, asking about any detail still open.
-- **[to-tickets](./to-tickets/SKILL.md)** — Publish the work we've agreed in a conversation to the issue tracker.
+- **[to-tickets](./to-tickets/SKILL.md)** — Publish the work you've agreed to the issue tracker, or turn a finished map or a list of ideas into tickets.
 - **[uat](./uat/SKILL.md)** — Bring the app up with the feature just built, ready for you to test by hand.
 - **[wayfinder](./wayfinder/SKILL.md)** — Plan a huge, foggy effort as a map of decision tickets, resolved one at a time until the way is clear.
 

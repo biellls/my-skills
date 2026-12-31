@@ -1,12 +1,20 @@
 ---
 name: to-tickets
-description: Publish the work we've agreed in this conversation to the issue tracker.
+description: Publish the work we've agreed to the issue tracker, or turn a finished map or a list of ideas into tickets.
 disable-model-invocation: true
 ---
 
-Publish the work agreed in this conversation, or in a reference the user passes (a draft path, an issue URL), to the issue tracker. This skill publishes; it doesn't shape. Don't interview the user or make new decisions.
+Publish the work agreed in this conversation, or in a reference the user passes (a draft path, an issue URL), to the issue tracker. Publish only what the user has agreed, and don't make new decisions about it. The one thing you may need to work out is which tickets there should be: if that isn't agreed yet, [draft the set](#draft-the-set) first.
 
 Read `docs/agents/specs/issue-tracker.md` first: how this repo creates, links and labels tickets.
+
+## Draft the set
+
+Skip this when it's already agreed which tickets there should be, as it is with a spec, a single piece of work or a set agreed in `/align`.
+
+Otherwise, work it out from the conversation, or from the map, issue or list of ideas the user passes. Read `docs/agents/specs/intent.md`, `docs/agents/domain.md` and `docs/agents/uncertainty.md`, and search the tracker for issues that already cover any of it. Stay at intent level: the details wait for `/to-spec`, when a piece is about to be built.
+
+Check the set as `intent.md` says, then show all of it at once, in order, saying which pieces are new and which update an existing issue. Say where you were unsure, and revise it with the user. Publish once they agree.
 
 ## Publish the branch
 
