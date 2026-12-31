@@ -44,7 +44,7 @@ Then run `/setup-skills` once in each repo where you use the skills. It writes t
 | `docs/agents/domain.md` | Where the glossary and ADRs live, and how to use and update them. |
 | `docs/agents/managing-complexity.md` | When complexity is worth its cost. |
 | `docs/agents/uncertainty.md` | What to do about decisions we're not sure of. |
-| `docs/agents/communication/diagrams.md` | Which diagrams are kept as living docs, and where they go. |
+| `docs/agents/communication/diagrams.md` | Which diagrams are kept as living docs, where they go and how they stay true. |
 | `docs/agents/communication/grilling.md` | How to ask you about open decisions, in rounds. |
 | `docs/agents/communication/showing-ideas.md` | How to show an idea in text, and how it will render. |
 | `docs/agents/engineering/codebase-design.md` | What makes a design good: deep modules, seams, dependencies and smells. |

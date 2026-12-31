@@ -27,7 +27,7 @@ Take one old skill or doc at a time, with `/align`:
 - `domain-modeling` became an agent doc, `domain.md`.
 - `design-feature` became `align`, for reaching agreement on any topic. It replaces `step-by-step`. It researches before the first step: the agent reads the issue and glossaries itself, and sub-agents map the code and the decisions, pointing to sources it opens when a step relies on them.
 - `showing-ideas.md` is a new agent doc on showing ideas in text. It stays minimal: add a line only when real replies turn out unclear, or to state how something renders.
-- `diagrams.md` is a new agent doc on which diagrams are living docs, and where they go. The workflow for creating them and keeping them true is still to decide.
+- `diagrams.md` is a new agent doc on which diagrams are living docs, and where they go. The user creates or refreshes one with `/diagram <what to show>`. After that, whichever skill changes what it shows updates it: `align` and `wayfinder` once their decisions are made, tagging what's new "planned", and `implement` when it's built. When updating hospedia-suite, move its architecture diagram to where the doc says, correct it against the code (it shows unbuilt parts as built), and decide whether its TPV diagrams are living.
 - `guardian` is a new skill: a second Claude session in its own herdr tab that watches the conversation and steps in to protect its quality and scope. It's separate from `align`, so it can work alongside any skill.
 - `to-spec` is a new skill that turns an aligned conversation into a spec: `functional-issues.md`, `technical.md` and `implementation-slices.md`, kept as they were. It leaves the slices out when there would be only one. It presents the spec without persisting it, which is left to `to-tickets`.
 - `to-tickets` came back almost as it was. It publishes whatever parts were agreed, so `altitudes.md` is gone.
@@ -49,7 +49,7 @@ Take one old skill or doc at a time, with `/align`:
 - `wayfinder` came back almost as it was. Confirming something with someone outside is never a ticket. A finished map goes to `to-spec`, or to `split-work` when it holds several pieces, with its branch merged first. When updating hospedia-suite, split its Garden epic (#412) into one hypothesis issue per doubt.
 - `research` is cut: only `wayfinder` loaded it, and its research tickets now say the same. What happens to the findings, which stay on branches that never merge, is to decide with `file-this`.
 - `needs-definition` replaces `needs-functional-definition` and `needs-technical-definition`, since `to-spec` does both in one go. When updating reformas-base, rename the first, which keeps it on its issues, and move the second's issues over.
-- `diagram` is now run by an illustrator sub-agent that reads the conversation itself, so any skill can ask for a diagram in one sentence. `align` can use it to show the whole as it takes shape. To verify in use: that it reads the conversation correctly, and that `align` updates it neither too often nor too rarely. Living diagrams of the docs and architecture come later.
+- `diagram` is now run by an illustrator sub-agent that reads the conversation itself, so any skill can ask for a diagram in one sentence. `align` can use it to show the whole as it takes shape. To verify in use: that it reads the conversation correctly, and that `align` updates it neither too often nor too rarely.
 
 ## Still to decide
 

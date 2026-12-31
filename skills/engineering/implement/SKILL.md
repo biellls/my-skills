@@ -14,12 +14,13 @@ Implement the work in the spec or tickets the user points to, then review it and
 - `docs/agents/engineering/standards.md`, if the repo has it: its code rules, and any file they name for the kind of change.
 - `docs/agents/engineering/python.md` for Python, and `docs/agents/engineering/frontend-design.md` for UI.
 - `docs/agents/specs/issue-tracker.md`, when the work comes from tickets.
+- `docs/agents/communication/diagrams.md`, if the repo has it: keeping its living diagrams true.
 
 Tell the sub-agents that build to read the same docs.
 
 ## Start
 
-Work in a new git worktree, on a branch from the latest `origin/<default-branch>`. If the tickets name a **Starting branch**, start from that instead, and bring it up to date with the default branch before changing code.
+Work in a new git worktree, on a branch from the latest `origin/<default-branch>`. If the tickets name a **Starting branch**, or this conversation agreed the work on a branch of its own, start from that instead, and bring it up to date with the default branch before changing code.
 
 When the work comes from tickets, move the parent Issue to **In progress** before changing code.
 
@@ -59,6 +60,8 @@ Nothing it does may reach the real world, such as sending an email.
 Fix what you agree with, and have the affected screens checked again.
 
 ## Finish
+
+If what you built changes what a living diagram shows, or it has "planned" parts you built, update it.
 
 Commit the fixes, with the tests passing. Tell the user where you deviated from the spec, which findings you declined, what you moved behind disclosure, and where the screenshots are.
 

@@ -54,4 +54,4 @@ Once the answer has enough parts that it's hard to picture, you can load the `di
 
 ## Done
 
-The examples hold and every load-bearing decision is agreed. End with a summary of what was agreed, the hypotheses worth verifying and the details set aside.
+The examples hold and every load-bearing decision is agreed. If they change what a living diagram shows, update it, as `docs/agents/communication/diagrams.md` says. End with a summary of what was agreed, the hypotheses worth verifying and the details set aside.

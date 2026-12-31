@@ -27,7 +27,7 @@ Draft each doc from its seed in this skill's folder, to the same path under `doc
 - [managing-complexity.md](./managing-complexity.md): when complexity is worth its cost. Use as-is.
 - [uncertainty.md](./uncertainty.md): what to do about decisions we're not sure of. Use as-is.
 - [showing-ideas.md](./communication/showing-ideas.md): how to show an idea in text, and how it will render. Use as-is.
-- [diagrams.md](./communication/diagrams.md): which diagrams are kept, and where they go. Fill in its exceptions, or drop them if there are none.
+- [diagrams.md](./communication/diagrams.md): which diagrams are kept, where they go and how they stay true. Fill in its exceptions, or drop them if there are none.
 - [feature-design.md](./engineering/feature-design.md): what a feature's design has to account for. Fill its placeholders from exploration, and drop any the repo has nothing for.
 - [codebase-design.md](./engineering/codebase-design.md): what makes a design good. Use as-is.
 - [testing.md](./engineering/testing.md): what makes a good test, and where tests go. Use as-is.
@@ -51,7 +51,7 @@ Write the docs to `docs/agents/`, any drafted `CONTEXT-MAP.md` to the repo root,
 - Managing complexity: when complexity is worth its cost. See `docs/agents/managing-complexity.md`.
 - Uncertainty: what to do about decisions we're not sure of. Read before settling one. See `docs/agents/uncertainty.md`.
 - Showing ideas: how to show an idea in text. Follow when explaining something to the user. See `docs/agents/communication/showing-ideas.md`.
-- Diagrams: which diagrams are kept, and where they go. Read before creating or looking for one. See `docs/agents/communication/diagrams.md`.
+- Diagrams: which diagrams are kept, where they go and how they stay true. Read before creating or looking for one, and when a change alters what one shows. See `docs/agents/communication/diagrams.md`.
 - Feature design: what a feature's design has to account for. See `docs/agents/engineering/feature-design.md`.
 - Codebase design: what makes a design good. Read before designing, writing or reviewing code. See `docs/agents/engineering/codebase-design.md`.
 - Testing: what makes a good test, and where tests go. Read before writing or reviewing tests. See `docs/agents/engineering/testing.md`.

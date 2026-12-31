@@ -10,7 +10,7 @@ Read `docs/agents/specs/issue-tracker.md` first: how this repo creates, links an
 
 ## Publish the branch
 
-If the conversation changed domain docs (`CONTEXT.md`, `CONTEXT-MAP.md` or ADRs) on a branch, or the spec names a map's branch that isn't merged yet, check the changes are committed, push the branch to `origin` and set its upstream before publishing the tickets. Add a **Starting branch** reference to every Issue and Sub-issue that depends on those changes, naming the remote branch and saying that implementation must start from it. Include it even when the parent Issue already links the branch: each ticket has to make sense on its own.
+If the conversation changed domain docs (`CONTEXT.md`, `CONTEXT-MAP.md` or ADRs) or living diagrams on a branch, or the spec names a map's branch that isn't merged yet, check the changes are committed, push the branch to `origin` and set its upstream before publishing the tickets. Add a **Starting branch** reference to every Issue and Sub-issue that depends on those changes, naming the remote branch and saying that implementation must start from it. Include it even when the parent Issue already links the branch: each ticket has to make sense on its own.
 
 If there's no such branch, leave the reference out. Implementation then starts from the latest remote default branch.
 
