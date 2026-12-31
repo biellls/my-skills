@@ -43,10 +43,11 @@ Take one old skill or doc at a time, with `/align`:
 - `uat` came back almost as it was. Its test plan now has only what needs the user's eye, with every link checked and every credential given, and its seeded values could be real.
 - The agent docs are grouped by when they're read: `communication/`, `specs/` and `engineering/`, with `domain.md` and `managing-complexity.md` at the top because every kind of work needs them.
 - `prototype` came back almost as it was. Logic prototypes can also replay real data or cause failures, UI ones stay inside the real app, and the review tries each variant as well as judging its design. The code stays on its own branch, and the answer and screenshots go on the issue. When updating reformas-base, trim its `prototype-visual-acceptance.md` to what the skill doesn't cover.
+- `shape-work` is replaced by `align` and `to-spec`. Only breadth is left, to decide with `wayfinder`.
 
 ## Still to decide
 
-**Engineering skills:** `delegate`, `diagnosing-bugs`, `improve-codebase-architecture` (with `DESIGN-IT-TWICE.md` from `codebase-design`), `research`, `resolving-merge-conflicts`, `retro`, `shape-work` (what's left after `align` and `to-spec`, such as breadth), `triage`, `wayfinder`
+**Engineering skills:** `delegate`, `diagnosing-bugs`, `improve-codebase-architecture` (with `DESIGN-IT-TWICE.md` from `codebase-design`), `research`, `resolving-merge-conflicts`, `retro`, `triage`, `wayfinder` (with breadth from `shape-work`: splitting a finished map, or any other context, into intent-level issues, agreeing the pieces, what already exists and their order. Also how a finished map feeds `to-spec`: keep its branch, don't reopen its decisions)
 
 **Productivity skills:** `file-this`, `grill-me`, `handoff`, `learn-from-first-principles`, `teach`, `writing-great-skills`
 
