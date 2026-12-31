@@ -61,3 +61,9 @@ Once the answer has enough parts that it's hard to picture, you can load the `di
 ## Done
 
 The examples hold and every load-bearing decision is agreed. If they change what a living diagram shows, update it, as `docs/agents/communication/diagrams.md` says. End with a summary of what was agreed, the hypotheses worth verifying and the details set aside.
+
+Then recommend the skill for the user to run next, and why:
+
+- **A feature or a bug:** `/to-spec`, or `/implement` if it's small enough that what was agreed is the spec.
+- **What work to do:** `/to-tickets`.
+- **Anything else:** nothing, unless it led to work.

@@ -17,12 +17,22 @@ Turn what was agreed in this conversation, or in an issue or finished map the us
 
 From an issue or a map, read the decisions it links and carry them over without reopening them. Work from the map branch if its Notes name one that isn't merged yet, and name it as the **Starting branch** in the spec. If something big is still open, say so rather than settling it here.
 
+## Check it against the code
+
+From what was agreed, list what the spec needs to know that this conversation doesn't already answer. Send those questions to sub-agents, in parallel when they cover separate areas, to keep the files out of your own context. Do the same for questions about outside services. Look it up yourself only when it's a few short reads.
+
+Give each one what was agreed and its questions. Ask for about a page: the answers, the exact interfaces the spec will build on, where to find each, and anything that contradicts what was agreed or that it leaves undecided.
+
+Wait for their reports instead of reading the same things meanwhile. Open a source yourself only for a detail the spec depends on, and only that part of the file.
+
 ## Settle what's open
 
-Draft the spec from what was agreed, checking the code as you go. Leave out the implementation slices when there would be only one. Drafting shows what was never settled, often details nobody has brought up yet.
+Draft the spec from what was agreed and the reports. Leave out the implementation slices when there would be only one. Drafting shows what was never settled, often details nobody has brought up yet.
 
 Grill the user on those before presenting anything. They'll rarely review the spec, so the questions are where they get their say: never bury a decision they'd want to make in the spec. If nothing is open, ask nothing.
 
 ## Present the spec
 
 Once nothing is open, present the whole spec in the conversation. Don't save or publish it. Point out anything that departs from what was agreed, and list the hypotheses worth verifying that don't have an issue yet.
+
+Then recommend the user run `/to-tickets` to publish it.

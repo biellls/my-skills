@@ -39,3 +39,10 @@ Publish the parts that were agreed, and don't add missing ones.
 - If the project has sprints and the user hasn't said where the tickets go, put every new Issue and Sub-issue in the current sprint.
 - If the work already has an Issue, update it instead of creating another. Don't close it, and leave its parent alone.
 - Avoid file paths and implementation code in issue bodies: they go stale. A spec keeps its agreed public interfaces and prototype snippets, per `docs/agents/specs/technical.md`.
+
+## Done
+
+Link what you published, then recommend what the user runs next, in a new session, since the tickets now hold everything it needs:
+
+- **With a spec:** `/implement #<issue>`.
+- **Without one:** `/align #<issue>` on the first unblocked Issue, or `/to-spec #<issue>` if how it works is already decided, as after a finished map.

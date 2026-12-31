@@ -66,4 +66,4 @@ If what you built changes what a living diagram shows, or it has "planned" parts
 
 Commit the fixes, with the tests passing. Tell the user where you deviated from the spec, which findings you declined, what you moved behind disclosure, and where the screenshots are.
 
-End by saying whether the work is ready for a PR. If it isn't, say what's left, including anything that couldn't be checked. Leave opening the PR to the user.
+End by saying whether the work is ready for a PR. If it isn't, say what's left, including anything that couldn't be checked. If it's ready and there's something to try by hand, recommend the user run `/uat` first. Leave opening the PR to the user.
