@@ -49,6 +49,7 @@ Take one old skill or doc at a time, with `/align`:
 - `wayfinder` came back almost as it was. Confirming something with someone outside is never a ticket. A finished map goes to `to-spec`, or to `split-work` when it holds several pieces, with its branch merged first. When updating hospedia-suite, split its Garden epic (#412) into one hypothesis issue per doubt.
 - `research` is cut: only `wayfinder` loaded it, and its research tickets now say the same. What happens to the findings, which stay on branches that never merge, is to decide with `file-this`.
 - `needs-definition` replaces `needs-functional-definition` and `needs-technical-definition`, since `to-spec` does both in one go. When updating reformas-base, rename the first, which keeps it on its issues, and move the second's issues over.
+- `diagram` is now run by an illustrator sub-agent that reads the conversation itself, so any skill can ask for a diagram in one sentence. `align` can use it to show the whole as it takes shape. To verify in use: that it reads the conversation correctly, and that `align` updates it neither too often nor too rarely. Living diagrams of the docs and architecture come later.
 
 ## Still to decide
 

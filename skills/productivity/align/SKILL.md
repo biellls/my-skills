@@ -45,6 +45,8 @@ Start from the simplest answer that could work and walk real examples through it
 
 Spend steps on **load-bearing** decisions, where a different choice would change the answer. Work down from the root, each step building only on what's already agreed. Set the other details aside.
 
+Once the answer has enough parts that it's hard to picture, you can load the `diagram` skill to show it. Update the diagram only when that shape has changed.
+
 ## In every step
 
 - When there are several options, recommend one and say why.

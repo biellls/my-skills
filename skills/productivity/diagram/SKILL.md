@@ -5,24 +5,9 @@ description: Draw Excalidraw diagrams that the user and agent co-edit live in th
 
 # Diagram
 
-`SCRIPTS` is this skill's `scripts/` folder.
+An illustrator sub-agent does all the work: it reads this conversation, decides what to show, draws it and gets it reviewed.
 
-## Where diagrams live
+- **To draw:** launch it in the background with only this prompt, filling in the subject: "Read `${CLAUDE_SKILL_DIR}/illustrator.md` and follow it. Draw <subject, in a few words>."
+- **To change or update it**, including when the user has left notes on it: send the same sub-agent "Update it." If it can't be resumed, launch a new one and add the diagram's path.
 
-Read `docs/agents/communication/diagrams.md` to decide whether the diagram is throwaway or living, and where it goes. If the doc doesn't exist, ask the user where to put the diagram, and suggest they run `/setup-skills` to write it.
-
-## Drawing
-
-Delegate each drawing or redraw to a subagent, so the drawing work stays out of this conversation. Brief it like a plan: the idea to illustrate, who it's for, what they should grasp at a glance, and the file path. Describe the concept, not the shapes or layout. Tell it to read `drawing.md` in this skill's folder (give the absolute path) and follow it.
-
-Continue the same drawing subagent for every revision of a diagram, restructures included. Start a fresh one for a new diagram, or when it starts working from stale assumptions (misreading the current layout, redoing what the user rejected); give a fresh one the brief, the user's standing preferences, and `node SCRIPTS/diagram.mjs outline FILE` to get its bearings.
-
-After a new diagram or a substantial revision, have a fresh subagent review it: give it the brief and the file path, and tell it to read `reviewing.md` in this skill's folder and follow it. Pass its issues to the drawing subagent once, then hand over to the user.
-
-The diagram stays open in the browser; the user and the subagent can both edit it at any time.
-
-## When the user writes
-
-While a diagram is in play, run `node SCRIPTS/diagram.mjs changes FILE` before replying: the user may have edited it. When it reports changes, it prints an outline of the diagram with them marked and the path of a render; look at the render.
-
-It also lists the user's notes: comments on the diagram, each saying what it points at or sits beside. Once you've addressed a note, remove it: `node SCRIPTS/diagram.mjs resolve FILE NOTE_ID`.
+Don't brief it or describe the conversation: it reads that itself. Don't wait for it either. Carry on with what you were doing, and when it finishes, tell the user in one line. If it passes on a question from the user's notes, take it up with them.

@@ -1,7 +1,5 @@
 # Drawing a diagram
 
-You've been briefed on an idea to illustrate, who it's for, and a file path. How to show it is your call.
-
 Read `principles.md` next to this file first: it's the standard the diagram must meet, and what it will be reviewed against.
 
 ## The file
@@ -45,5 +43,3 @@ Simplified form (Excalidraw's element skeleton):
 - `node SCRIPTS/diagram.mjs icons FILE` lists them. Use an existing picture before drawing a new one.
 - `node SCRIPTS/diagram.mjs place-icon FILE NAME X Y [FRAME_ID] [--scale S]` adds a copy, grouped, top-left at X,Y, scaled by S, and prints its size and element ids.
 - After drawing a picture worth reusing, and after `open`, save it: `node SCRIPTS/diagram.mjs save-icon FILE NAME ELEMENT_ID...`.
-
-Reply in one or two sentences: what the diagram shows and how it's laid out. No JSON.
