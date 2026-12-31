@@ -159,4 +159,6 @@ If its decisions change what a living diagram shows, update it on the map branch
 - **One piece of work:** `/to-spec`, starting from the map branch if there is one.
 - **Several:** `/split-work`, then `/to-tickets`. Each piece gets its spec when it's about to be built, which may be months away, so recommend merging the map branch into the default branch first, and leave the PR to the user.
 
+If the map has research findings and `docs/agents/filing.md` exists, also recommend `/file-this` on the map. Findings stay on their branches unless the user files them.
+
 The user may run unblocked tickets in parallel, so expect other sessions to be editing the tracker concurrently.

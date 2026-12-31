@@ -42,6 +42,7 @@ Then run `/setup-skills` once in each repo where you use the skills. It writes t
 | File | What it holds |
 | --- | --- |
 | `docs/agents/domain.md` | Where the glossary and ADRs live, and how to use and update them. |
+| `docs/agents/filing.md` | Where the information map is, which says where each kind of information lives. Only for repos that have one. |
 | `docs/agents/managing-complexity.md` | When complexity is worth its cost. |
 | `docs/agents/uncertainty.md` | What to do about decisions we're not sure of. |
 | `docs/agents/communication/diagrams.md` | Which diagrams are kept as living docs, where they go and how they stay true. |
@@ -90,6 +91,7 @@ Then run `/setup-skills` once in each repo where you use the skills. It writes t
 | Skill | Use it to |
 | --- | --- |
 | [`align`](./skills/productivity/align/SKILL.md) | Reach a shared understanding of any topic with you, one step at a time, from the simplest answer that could work. |
+| [`file-this`](./skills/productivity/file-this/SKILL.md) | File a document, a meeting, emails or research findings where the repo's information map says they belong, and follow up on what was waiting on them. |
 | [`guardian`](./skills/productivity/guardian/SKILL.md) | Have a second agent watch the conversation from its own [herdr](https://herdr.dev) tab, and step in to protect its quality and scope. |
 
 #### Model-invoked
