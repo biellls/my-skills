@@ -25,6 +25,9 @@ const IDLE_EXIT_MS = 30 * 60 * 1000;
 const VERSION = createHash('sha1')
   .update(['server.mjs', 'merge.mjs', 'editor.html'].map((f) => fs.readFileSync(path.join(HERE, f), 'utf8')).join('\0'))
   .digest('hex').slice(0, 12);
+// Kept in memory: the server can outlive the worktree it was started from.
+const EDITOR = fs.readFileSync(path.join(HERE, 'editor.html'), 'utf8').replace('__VERSION__', VERSION);
+const MERGE = fs.readFileSync(path.join(HERE, 'merge.mjs'));
 fs.mkdirSync(PREVIEWS, { recursive: true });
 fs.mkdirSync(NOTES, { recursive: true });
 fs.mkdirSync(PRUNED, { recursive: true });
@@ -184,8 +187,8 @@ const server = http.createServer(async (req, res) => {
   lastActivity = Date.now();
   const url = new URL(req.url, `http://${host}`);
 
-  if (url.pathname === '/') return send(res, 200, fs.readFileSync(path.join(HERE, 'editor.html'), 'utf8').replace('__VERSION__', VERSION), 'text/html');
-  if (url.pathname === '/merge.mjs') return send(res, 200, fs.readFileSync(path.join(HERE, 'merge.mjs')), 'text/javascript');
+  if (url.pathname === '/') return send(res, 200, EDITOR, 'text/html');
+  if (url.pathname === '/merge.mjs') return send(res, 200, MERGE, 'text/javascript');
   if (url.pathname === '/favicon.ico') return res.writeHead(204).end();
   if (url.pathname === '/api/ping') return send(res, 200, { ok: true, app: 'excalidraw-diagram', version: VERSION, pid: process.pid });
   if (req.method === 'POST' && url.pathname === '/api/shutdown') {
