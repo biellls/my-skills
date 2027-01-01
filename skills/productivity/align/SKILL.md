@@ -22,45 +22,60 @@ Before the first step, read the docs that fit the topic, where the repo has them
 | A bug | `docs/agents/engineering/diagnosing-bugs.md` | How to prove the cause, and where to look for it. |
 | What work to do | `docs/agents/specs/intent.md` | What each piece of work holds, and how to check the set. Stop there: how each piece works is for later. |
 
-Say in one line which of these you're aligning on. If the request could be either a feature or what work to do, ask before researching.
+Say in one line which of these you're aligning on. If the request could be either a feature or what work to do, ask first.
+
+## The purpose
+
+The first step explains what we're trying to achieve and why, so that someone who hasn't thought about the topic for weeks could follow it and disagree. Say what happens today, why that isn't good enough, what will be possible once this is done, and what it leaves out if that could be mistaken. Write it as connected prose, usually two or three short paragraphs: as long as it takes to understand, and no longer. Think it through from first principles, but give the conclusion and not the derivation. How we'll do it comes later.
+
+Read only what you need for it: the topic's issue and any it belongs to, the context map and the glossaries it touches. If it depends on a fact, look that up yourself. Don't send sub-agents yet: the purpose often changes here, and their work would be wasted.
+
+Check these before proposing it. If one fails, propose a different purpose instead:
+
+- **Is it needed now?** What would go wrong without it, and when?
+- **Is it one piece of work?** If it's several, propose the split and which to align on first.
+
+If the purpose is all the user wanted, stop there.
+
+For a bug, diagnose it first. Don't propose a step or ask the user anything until the cause is proven, unless that doc says to stop. The proven cause is the why, and you can skip the research below.
 
 ## Research
 
-For a bug, diagnose it first instead of doing the research below. Don't propose a step or ask the user anything until the cause is proven, unless that doc says to stop. The proven cause is the root.
+Once the purpose is agreed, get a solid understanding of how the area works today and what's already decided about it. Follow whatever is plausibly related, and stop when more reading no longer changes the picture.
 
-Before the first step, get a solid understanding of how the area works today and what's already decided about it. Follow whatever is plausibly related, and stop when more reading no longer changes the picture.
-
-Read the topic's issue, the context map and the glossaries it touches yourself, since you need their words in every step. Unless the topic is small, send two sub-agents for the rest, in parallel:
+Unless the topic is small, send two sub-agents, in parallel:
 
 - **Code:** how the area works today, what else touches it, what's enforced and where, and what's temporary or differs from the docs.
 - **Decisions:** what's been decided that bears on it, in ADRs, related issues and their unmerged branches. Titles aren't enough to pick ADRs by: read every opening paragraph, search them all for the topic's terms, then read the plausible ones in full. Include contradictions, and what seems undecided.
 
-Give them the topic and not your theory, or they'll tend to confirm it. Ask for about a page on what exists, with no proposals: each finding in a line or two, how it bears on the topic, and where to find it.
+Give them the agreed purpose and not your theory of the solution, or they'll tend to confirm it. Ask for about a page on what exists, with no proposals: each finding in a line or two, how it bears on the topic, and where to find it.
 
-Wait for their reports instead of reading the same things meanwhile. The reports are a map, not the detail: whenever a step relies on a decision or on how something works, the first step included, open the source before proposing. When a step raises a new question that needs a wide search, send another sub-agent.
+Wait for their reports instead of reading the same things meanwhile. The reports are a map, not the detail: whenever a step relies on a decision or on how something works, open the source before proposing. When a step raises a new question that needs a wide search, send another sub-agent.
 
-## The root
+If the research shows the purpose is wrong, say so and agree it again before going on.
 
-Start from the root: the idea everything else follows from. If it changed, the rest would have to be rethought. Find it from first principles: what has to be true here, whatever we do today? When something needs to change, the root is usually the problem: what happens today, and why that isn't good enough.
+## The starting proposal
 
-Agree the root before discussing solutions. If that's all the user wanted, stop there.
+The next step is the simplest version of the whole solution that could work: what we'd do, and how it differs from what's already decided. It's a rough outline of the whole, which the later steps make more concrete.
 
-## The answer
+Each later step takes one part of it and settles a **load-bearing** decision, where a different choice would change the solution. Take the most important first, building only on what's already agreed. If a detail shows the outline is wrong, change the outline. Set the other details aside.
 
-Start from the simplest answer that could work and walk real examples through it. Add to it only when an example breaks it.
+Once the proposal has enough parts that it's hard to picture, you can load the `diagram` skill to show it. Update the diagram only when that shape has changed.
 
-Spend steps on **load-bearing** decisions, where a different choice would change the answer. Work down from the root, each step building only on what's already agreed. Set the other details aside.
+## Examples
 
-Once the answer has enough parts that it's hard to picture, you can load the `diagram` skill to show it. Update the diagram only when that shape has changed.
+- **To show what something looks like**, such as a query or a few rows: use one when the user asks, or when the proposal is hard to picture without it.
+- **To test whether the proposal holds:** walk real cases through it before you write, and keep them to yourself. Add to the proposal only when a case breaks it. Mention a case only if it changes the proposal or needs the user's decision, and never list the ones you tried.
 
 ## In every step
 
+- Open with what you propose and how it differs from what's already agreed, by the names the user knows. The reasons come after.
 - When there are several options, recommend one and say why.
 - Show what you're proposing, and only what the step needs. For code, focus on interfaces.
 
 ## Done
 
-The examples hold and every load-bearing decision is agreed. If they change what a living diagram shows, update it, as `docs/agents/communication/diagrams.md` says. End with a summary of what was agreed, the hypotheses worth verifying and the details set aside.
+The proposal holds and every load-bearing decision is agreed. If they change what a living diagram shows, update it, as `docs/agents/communication/diagrams.md` says. End with a summary of what was agreed, the hypotheses worth verifying and the details set aside.
 
 Then recommend the skill for the user to run next, and why:
 

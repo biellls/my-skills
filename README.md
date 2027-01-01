@@ -115,7 +115,7 @@ Then run `/setup-skills` once in each repo where you use the skills. It writes t
 
 | Skill | Use it to |
 | --- | --- |
-| [`align`](./skills/productivity/align/SKILL.md) | Reach a shared understanding of any topic with you, one step at a time, from the simplest answer that could work. |
+| [`align`](./skills/productivity/align/SKILL.md) | Reach a shared understanding of any topic with you, one step at a time: first what you're about to do and why, then the simplest version that could work. |
 | [`file-this`](./skills/productivity/file-this/SKILL.md) | File a document, a meeting, emails or research findings where the repo's information map says they belong, and follow up on what was waiting on them. |
 | [`guardian`](./skills/productivity/guardian/SKILL.md) | Have a second agent watch the conversation from its own [herdr](https://herdr.dev) tab, and step in to protect its quality and scope. |
 
