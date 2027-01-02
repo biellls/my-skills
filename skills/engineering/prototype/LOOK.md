@@ -35,8 +35,10 @@ A look that works as a still can fall apart when it moves. Load the `hyperframes
 
 Check them as sequences of frames before showing them, and change them until the user approves.
 
+If a character speaks and has no voice yet, add 3 clearly different voices to the page, all saying the same line from the story, or one the character might say. Each is a voice plus directions for how it speaks.
+
 ## 3. Keep it
 
-Save what was approved where `docs/agents/animation.md` says, in the series or in the one video that uses it: the sheets, the notes and the example code. Write in the notes what the user reacted to, because that's often what makes it recognisable. Look at the finished sheets and show them to the user, since they're what every later video is compared with. Once they're approved, commit everything.
+Save what was approved where `docs/agents/animation.md` says, in the series or in the one video that uses it: the sheets, the notes, the example code and the voice. Write in the notes what the user reacted to, because that's often what makes it recognisable. Look at the finished sheets and show them to the user, since they're what every later video is compared with. Once they're approved, commit everything.
 
 Delete the mockups once it's saved.

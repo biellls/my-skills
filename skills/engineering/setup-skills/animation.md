@@ -23,6 +23,8 @@ videos/<name>/           one video
 - **`notes.md`**: the few things that make it recognisable and never change, such as proportions, colours or the way someone hesitates before moving. Everything else is free.
 - **`examples/`**: working code for how it's drawn and how it moves, with one line in each file saying what it shows.
 
+A character who speaks also has a voice, which stays as fixed as its look: `voice.wav`, a short recording the user approved, and in its notes, the model and voice that made it and the directions for how it speaks. A narrator is a character, even if it's never seen.
+
 **Examples are there to copy and change, not a fixed kit.** A scene can do anything the examples don't show, as long as the result still fits the sheets and notes. Nothing imports them, so changing one never changes a finished video.
 
 - **Start from the series' folders, never from the last video's code.** Small changes would build up from copy to copy.
@@ -35,6 +37,7 @@ Settle these, and write them in `SERIES.md`:
 
 1. **What it is:** what the videos are about, who watches them, what they should feel or understand, and the usual length and shape.
 2. **The look:** the style, and the characters and places it starts with, if it has any. Choose them from mockups, by loading the `prototype` skill. More can be added with any video.
+3. **Voices**, if anyone speaks: the model the series uses, and a voice for each character. Agree any cost here, once for the series.
 
 Only put in `SERIES.md` what the sheets, notes and examples don't say. It describes the series as it is now, so edit it when something changes.
 
@@ -55,7 +58,8 @@ Write what was agreed in `videos/<name>/story.md`, so that someone who wasn't th
 HyperFrames has its own skills for building, checking and rendering. Follow them for that, with these rules on top:
 
 - **Animate in code.** No AI video, avatars or generated footage.
-- **Use free, local tools** for voices, music and sound. Ask before anything that costs money or needs an account.
+- **Voices:** use the model named in `SERIES.md`. We suggest Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`), which takes directions on how to say each line, costs a few cents a minute and needs `GEMINI_API_KEY` in the environment. Kokoro is free and works offline, but can't be directed. This is already settled, so skip its sign-in step.
+- **Music and sound:** use free, local tools. Ask before anything else that costs money or needs an account.
 - **Send it nothing.** The answer to its usage notes, feedback and search reports is no, unless the user says otherwise.
 - **Set `HYPERFRAMES_NO_TELEMETRY=1` and `HYPERFRAMES_SKIP_SKILLS=1`** when running its commands. The second stops it from suggesting or installing its skills for the whole machine.
 

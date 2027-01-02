@@ -26,7 +26,7 @@ Load the `hyperframes` skill at every step below, and follow it for how to build
 
 ## 1. Storyboard
 
-If something that matters to the story has no agreed look, load the `prototype` skill and agree it first.
+If something that matters to the story has no agreed look, or someone who speaks has no agreed voice, load the `prototype` skill and agree it first.
 
 Load the `hyperframes` skill. Pose the key moment of every scene, compare the stills with the sheets yourself, and show them to the user as a storyboard. Say what you added that the story doesn't mention.
 
@@ -34,7 +34,9 @@ Wait for the user to approve the storyboard, and change only the frames they com
 
 ## 2. Animate
 
-Load the `hyperframes` skill and animate from the approved stills. Movement is where videos most often go wrong while every still looks right, so check each important movement as a sequence of frames: contact with the ground and with props, what moves first, the pauses, and the frames on either side of each cut.
+Load the `hyperframes` skill. Record any speech first, with each character's voice and directions, because it sets the timing. Check from a transcript that every line says what `story.md` says.
+
+Then animate from the approved stills. Movement is where videos most often go wrong while every still looks right, so check each important movement as a sequence of frames: contact with the ground and with props, what moves first, the pauses, and the frames on either side of each cut.
 
 ## 3. Review
 
@@ -56,4 +58,4 @@ Give the user the preview, and mention any finding you didn't fix. Change what t
 2. Update the series as `docs/agents/animation.md` says. Render the sheets again if they changed, and look at them.
 3. Commit the video's source and the series' changes, but not the rendered file.
 
-Tell the user where the rendered file is, and that it's only in this worktree. Say what you added to the series, and that the branch has to be merged for the next video to have it. Mention anything you couldn't check.
+Tell the user where the rendered file is, and that it's only in this worktree. Nobody has heard the sound but them, so ask them to listen to it. Say what you added to the series, and that the branch has to be merged for the next video to have it. Mention anything you couldn't check.
