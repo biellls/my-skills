@@ -32,7 +32,7 @@ You run a skill for each step, and each builds on what the last one left. Betwee
 
 It depends on what you start with. Start with `/align` for most things, `/to-tickets` for a list of ideas, and `/wayfinder` when it's too big and unclear for one session.
 
-![Which skills to run, in order, for a small fix, one piece of work, several pieces, a list of ideas, and something too big and unclear for one session](./assets/diagrams/routes.png)
+![Which skills to run, in order, for a small fix, one piece of work, several pieces, a list of ideas, something too big and unclear for one session, and a series of animated videos](./assets/diagrams/routes.png)
 
 ### Animated videos
 
@@ -42,7 +42,7 @@ A repo can also hold a series of animated videos that clearly belong together. R
 
 Skills are short. How to work in a repo is in its **agent docs**, in `docs/agents/`, which `/setup-skills` writes and you can edit. The rest is in places you already use: the conversation, the issue tracker, the glossary and ADRs, and the code.
 
-![Which skills write to and read from the conversation, issue tracker, glossary and ADRs, code, and agent docs](./assets/diagrams/reads-and-writes.png)
+![Which skills write to and read from the conversation, issue tracker, glossary and ADRs, code, video series, and agent docs](./assets/diagrams/reads-and-writes.png)
 
 The full diagram, including which skill reads which agent doc, is [`docs/diagrams/architecture.excalidraw`](./docs/diagrams/architecture.excalidraw). Open it at [excalidraw.com](https://excalidraw.com).
 

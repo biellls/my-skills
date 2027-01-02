@@ -7,7 +7,7 @@ Everything is animated in code, with HyperFrames.
 ## What a series keeps
 
 ```text
-SERIES.md                what the series is, who it's for, its tone, and and why it looks the way it does
+SERIES.md                what the series is, who it's for, its tone, and why it looks the way it does
 style/                   the look: palette, lettering, backgrounds, transitions
 characters/<name>/       a character who comes back
 places/<name>/           a place that comes back
