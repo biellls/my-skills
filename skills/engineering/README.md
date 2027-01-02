@@ -18,5 +18,5 @@ Reachable only when you type them (Claude Code: `disable-model-invocation: true`
 Reachable by the model or by you.
 
 - **[github-tools](./github-tools/SKILL.md)** — Portable helpers for GitHub Issue types, native Priority, lifecycle labels, and Project single-select fields.
-- **[prototype](./prototype/SKILL.md)** — Build a throwaway prototype to answer a design question: a small program that tests the logic, or several UI variations inside the real app, reviewed and tried before you see them.
+- **[prototype](./prototype/SKILL.md)** — Build a throwaway prototype to answer a design question: a small program that tests the logic, several UI variations inside the real app, reviewed and tried before you see them, or several looks for a style, character or place in a video.
 - **[walkthrough](./walkthrough/SKILL.md)** — Guide you live through steps only you can do, such as dashboards and credentials, checking each one.

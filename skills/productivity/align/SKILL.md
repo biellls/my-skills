@@ -20,6 +20,7 @@ Before the first step, read the docs that fit the topic, where the repo has them
 | Anything | `docs/agents/communication/showing-ideas.md` | How to show an idea in text, and how it will render. |
 | A feature | `docs/agents/engineering/feature-design.md` | What the design has to cover. |
 | A bug | `docs/agents/engineering/diagnosing-bugs.md` | How to prove the cause, and where to look for it. |
+| A series of animated videos, or one video | `docs/agents/animation.md` | What to settle, in what order, and where to write it. |
 | What work to do | `docs/agents/specs/intent.md` | What each piece of work holds, and how to check the set. Stop there: how each piece works is for later. |
 
 Say in one line which of these you're aligning on. If the request could be either a feature or what work to do, ask first.
@@ -43,7 +44,7 @@ For a bug, diagnose it first. Don't propose a step or ask the user anything unti
 
 Once the purpose is agreed, get a solid understanding of how the area works today and what's already decided about it. Follow whatever is plausibly related, and stop when more reading no longer changes the picture.
 
-Unless the topic is small, send two sub-agents, in parallel:
+For a video or a series, read `SERIES.md`, the sheets and notes it would use, and the stories of past videos yourself, and skip the sub-agents. Otherwise, unless the topic is small, send two sub-agents, in parallel:
 
 - **Code:** how the area works today, what else touches it, what's enforced and where, and what's temporary or differs from the docs.
 - **Decisions:** what's been decided that bears on it, in ADRs, related issues and their unmerged branches. Titles aren't enough to pick ADRs by: read every opening paragraph, search them all for the topic's terms, then read the plausible ones in full. Include contradictions, and what seems undecided.
@@ -81,4 +82,6 @@ Then recommend the skill for the user to run next, and why:
 
 - **A feature or a bug:** `/to-spec`, or `/implement` if it's small enough that what was agreed is the spec.
 - **What work to do:** `/to-tickets`.
+- **A video:** `/animate`, in this conversation or a new one, once its `story.md` is written and committed.
+- **A series:** `/align` on its first video, once `SERIES.md` and its looks are committed.
 - **Anything else:** nothing, unless it led to work.

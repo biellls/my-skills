@@ -1,0 +1,1 @@
+../../skills/engineering/setup-skills/animation.md

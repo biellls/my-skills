@@ -20,9 +20,12 @@ Read what exists; don't assume:
 - Any information map: a doc that says where each kind of information lives.
 - Whether the repo has a UI and, for each surface, who uses it and for what, its design system, and the choices it marks as deliberate.
 - The repo's architecture overview, layers, chosen technologies, data models and modelling conventions.
+- Whether it already makes animated videos: a `SERIES.md`, or HyperFrames projects.
 - Where errors, logs and job runs are recorded, how to query the data and run the project locally, and what's off limits.
 
 ## 2. Draft and confirm
+
+Ask the user whether they'll make animated videos in this repo, unless it already does. The default is no: without a clear yes, leave out everything about animation. If the repo is only for videos, draft none of the docs in `engineering/` and `specs/` except `issue-tracker.md`, and drop their lines from the block.
 
 Draft each doc from its seed in this skill's folder, to the same path under `docs/agents/`:
 
@@ -41,6 +44,7 @@ Draft each doc from its seed in this skill's folder, to the same path under `doc
 - [issue-tracker.md](./specs/issue-tracker.md): how tickets are created, linked and labelled. Written for GitHub: fill in the repo's Projects, or drop that section if it has none. If the repo tracks issues somewhere else, keep the sections and rewrite the commands for that tracker. If it's unclear where, ask.
 - [grilling.md](./communication/grilling.md): how to ask the user about open decisions. Use as-is.
 - [domain.md](./domain.md): the project's glossary and decisions, and how to keep them current. Keep the layout the repo uses: one context unless it already has a `CONTEXT-MAP.md` or holds several products or domains. If it has several and no map, confirm them with the user and draft a root `CONTEXT-MAP.md` from [context-map.md](./context-map.md).
+- [animation.md](./animation.md): what a series of animated videos keeps, and what to agree before making one. Only if the user said they'll make them: use as-is, keeping any overrides it already has. Otherwise, drop the block's line for it.
 - [filing.md](./filing.md): where the repo's information map is, for `/file-this`. Only if it has one: fill in where it is and how to read it. The map and its guides are the user's to write. Otherwise, drop the block's line for it.
 
 Show the user the drafts and the `## Agent skills` block, and let them edit before you write. For a doc that already exists, show what would change and keep the user's edits. If it's at another path, move it and update what links to it. The repo's own docs go in the folder they fit.
@@ -48,6 +52,14 @@ Show the user the drafts and the `## Agent skills` block, and let them edit befo
 ## 3. Write
 
 Write the docs to `docs/agents/`, any drafted `CONTEXT-MAP.md` to the repo root, and add the block to `CLAUDE.md` if it exists, else `AGENTS.md`. If neither exists, ask the user which to create. Update an existing block in place, leaving the surrounding sections alone. Add the throwaway diagrams folder, `docs/diagrams/scratch/`, to `.gitignore`.
+
+If the repo will make animated videos, also add `.scratch/`, `.hyperframes/` and `videos/*/renders/` to `.gitignore`, and offer to install HyperFrames' skills, which `/animate` and `prototype` use:
+
+```bash
+npx skills@latest add heygen-com/hyperframes --skill hyperframes hyperframes-cli hyperframes-registry media-use --agent <the user's agents> -y
+```
+
+That installs them in this repo only. Don't use `npx hyperframes skills update`, which installs them for every project and agent on the machine.
 
 ```markdown
 ## Agent skills
@@ -67,6 +79,7 @@ Write the docs to `docs/agents/`, any drafted `CONTEXT-MAP.md` to the repo root,
 - Grilling: how to ask the user about open decisions, in rounds. See `docs/agents/communication/grilling.md`.
 - Domain: the project's glossary and decisions. Read before exploring; follow when a term or decision is being settled. See `docs/agents/domain.md`.
 - Filing: where the information map is, which says where each kind of information lives. Read before filing any. See `docs/agents/filing.md`.
+- Animation: what the series keeps so its videos belong together, and what to agree before making one. Read before working on a video, a character or the look. See `docs/agents/animation.md`.
 ```
 
 Tell the user they can edit the docs in `docs/agents/` directly afterwards.

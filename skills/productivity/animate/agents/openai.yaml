@@ -1,0 +1,5 @@
+interface:
+  display_name: "Animate"
+  short_description: "Make an agreed video in the look of its series"
+policy:
+  allow_implicit_invocation: false

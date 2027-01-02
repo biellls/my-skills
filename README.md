@@ -34,6 +34,10 @@ It depends on what you start with. Start with `/align` for most things, `/to-tic
 
 ![Which skills to run, in order, for a small fix, one piece of work, several pieces, a list of ideas, and something too big and unclear for one session](./assets/diagrams/routes.png)
 
+### Animated videos
+
+A repo can also hold a series of animated videos that clearly belong together. Run `/align` on the series to agree what it is and how it looks, then `/align` and `/animate` for each video. The series keeps the looks you approved, with notes and example code, so a later session starts from them. `/setup-skills` asks whether you want this.
+
 ### What they read and write
 
 Skills are short. How to work in a repo is in its **agent docs**, in `docs/agents/`, which `/setup-skills` writes and you can edit. The rest is in places you already use: the conversation, the issue tracker, the glossary and ADRs, and the code.
@@ -68,6 +72,7 @@ Then run `/setup-skills` once in each repo where you use the skills. It writes t
 | File | What it holds |
 | --- | --- |
 | `docs/agents/domain.md` | Where the glossary and ADRs live, and how to use and update them. |
+| `docs/agents/animation.md` | What a series of animated videos keeps, and what to agree before making one. Only if you say you'll make them. |
 | `docs/agents/filing.md` | Where the information map is, which says where each kind of information lives. Only for repos that have one. |
 | `docs/agents/managing-complexity.md` | When complexity is worth its cost. |
 | `docs/agents/uncertainty.md` | What to do about decisions we're not sure of. |
@@ -106,7 +111,7 @@ Then run `/setup-skills` once in each repo where you use the skills. It writes t
 | Skill | Use it to |
 | --- | --- |
 | [`github-tools`](./skills/engineering/github-tools/SKILL.md) | Inspect and update GitHub Issue types, native Priority, lifecycle labels, and Project single-select fields using bundled helpers. |
-| [`prototype`](./skills/engineering/prototype/SKILL.md) | Build a throwaway prototype to answer a design question about logic or UI. |
+| [`prototype`](./skills/engineering/prototype/SKILL.md) | Build a throwaway prototype to answer a design question about logic, UI, or how a video's style, characters and places look. |
 | [`walkthrough`](./skills/engineering/walkthrough/SKILL.md) | Be guided live through steps only you can do, such as dashboards and credentials, with each one checked. |
 
 ### Productivity ([`skills/productivity`](./skills/productivity/README.md))
@@ -116,6 +121,7 @@ Then run `/setup-skills` once in each repo where you use the skills. It writes t
 | Skill | Use it to |
 | --- | --- |
 | [`align`](./skills/productivity/align/SKILL.md) | Reach a shared understanding of any topic with you, one step at a time: first what you're about to do and why, then the simplest version that could work. |
+| [`animate`](./skills/productivity/animate/SKILL.md) | Make an agreed video in the look of its series, with a storyboard and a preview to approve. Needs [HyperFrames](https://github.com/heygen-com/hyperframes)' skills. |
 | [`file-this`](./skills/productivity/file-this/SKILL.md) | File a document, a meeting, emails or research findings where the repo's information map says they belong, and follow up on what was waiting on them. |
 | [`guardian`](./skills/productivity/guardian/SKILL.md) | Have a second agent watch the conversation from its own [herdr](https://herdr.dev) tab, and step in to protect its quality and scope. |
 
