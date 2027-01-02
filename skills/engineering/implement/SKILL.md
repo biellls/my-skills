@@ -32,7 +32,7 @@ If the work rests on a `Working hypothesis` that has an issue still open, tell t
 With several slices, give each to a background sub-agent, blockers first, to keep your own context clear. Point it to its ticket, the spec and the docs instead of repeating them.
 
 - **The spec's design is a guide.** Where part of it doesn't make sense in the code, do what does and keep going. Have sub-agents report where they deviated and why.
-- **Close each Sub-issue as soon as you've verified its slice**, never for failed or partial work. Leave the parent open.
+- **Close each Sub-issue as soon as its slice is committed with its tests passing**, never for failed or partial work. Don't wait for the review or for checks by hand: note any check still to do on the parent, which stays open.
 - **When a step needs something only the user can do** (sign-ups, dashboards, credentials), load the `walkthrough` skill. Sub-agents can't talk to the user, so have them report the step for you to walk. Close a walkthrough Sub-issue only once its checks pass.
 
 Run typechecking and the affected tests as you go, and the full suite once at the end. Commit the work before the review.
