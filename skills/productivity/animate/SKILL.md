@@ -18,15 +18,16 @@ Work in the worktree and branch that hold the story. If it's already on the defa
 
 ## Using HyperFrames
 
-Load the `hyperframes` skill at every step below, and follow it for how to build, check and render. The project goes in the video's `film/` folder. If the skill isn't installed, recommend the user run `/setup-skills`, which installs it in this repo. It's written to run a whole film by itself, so where they differ, these win:
+Load the `hyperframes` skill at every step below, and follow it for how to build, check and render. The project goes in the video's `film/` folder. Delete the `CLAUDE.md` and `AGENTS.md` that `init` adds there, since they send agents straight to HyperFrames. If the skill isn't installed, recommend the user run `/setup-skills`, which installs it in this repo. It's written to run a whole film by itself, so where they differ, these win:
 
 - **The story is settled.** Skip its storylines and work from `story.md`.
 - **The look is the series'.** Write its `SPEC.md` from the series' style, sheets and notes. What the series does on purpose is never a default to avoid.
+- **Skip its `REVIEW.md`.** What's worth keeping goes in the series.
 - **The user approves the storyboard and the preview.** Don't stop for anything else the skill would ask about approach or style.
 
 ## 1. Storyboard
 
-If something that matters to the story has no agreed look, or someone who speaks has no agreed voice, load the `prototype` skill and agree it first.
+If something that matters to the story has never been shown to the user, or someone who speaks has no agreed voice, load the `prototype` skill and agree it first.
 
 Load the `hyperframes` skill. Pose the key moment of every scene, compare the stills with the sheets yourself, and show them to the user as a storyboard. Say what you added that the story doesn't mention.
 

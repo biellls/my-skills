@@ -19,9 +19,9 @@ videos/<name>/           one video
 
 `style/` and each character and place hold the same three things:
 
-- **Sheets** (`sheet*.png`): the look the user approved. For a character, that's its angles, expressions and poses, and frames from its movements in order.
+- **Sheets** (`sheet*.png`): the look the user approved. For a character, that's its angles, expressions and poses, and frames from its movements in order. They're committed, so keep each under about 1 MB.
 - **`notes.md`**: the few things that make it recognisable and never change, such as proportions, colours or the way someone hesitates before moving. Everything else is free.
-- **`examples/`**: working code for how it's drawn and how it moves, with one line in each file saying what it shows.
+- **`examples/`**: working code for how it's drawn and how it moves, with a few lines in each file saying what it shows and how to use it. They include what draws the sheets, so the sheets can be rendered again. If one needs code from another folder, such as the style's, it says so.
 
 A character who speaks also has a voice, which stays as fixed as its look: `voice.wav`, a short recording the user approved, and in its notes, the model and voice that made it and the directions for how it speaks. A narrator is a character, even if it's never seen.
 
@@ -46,7 +46,7 @@ Only put in `SERIES.md` what the sheets, notes and examples don't say. It descri
 Settle these in order, proposing each one whole. They take the place of a separate purpose and starting proposal:
 
 1. **Story:** what happens, why the viewer cares and how it ends, with the length and shape (widescreen, vertical). For an explainer, it's the one idea the viewer should understand, and the example that carries it.
-2. **Scenes:** for each one, where it is, who's in it, what happens, what has changed by the end, and what we hear. Write any dialogue or narration in full, because it sets the timing.
+2. **Scenes:** for each one, where it is, who's in it, what happens, what has changed by the end, and what we hear, or that it's silent. Write any dialogue or narration in full, because it sets the timing.
 3. **New scenery and characters:** how each one looks and moves, chosen from mockups by loading the `prototype` skill. Reuse what the series has without asking again.
 
 A very short video may need only one step. Framing and composition can wait for the storyboard, where they're easier to judge.
