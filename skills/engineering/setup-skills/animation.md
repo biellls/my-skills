@@ -61,8 +61,8 @@ HyperFrames has its own skills for building, checking and rendering. Follow them
 - **Voices:** use the model named in `SERIES.md`. We suggest Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`), which takes directions on how to say each line, costs a few cents a minute and needs `GEMINI_API_KEY` in the environment. Kokoro is free and works offline, but can't be directed.
   - If the key is missing, ask the user to set it. Never replace an agreed voice with another.
   - For Gemini, load the `media-use` skill and use its audio engine with `"provider": "gemini"`, not `hyperframes tts`, which is only Kokoro.
-  - The engine takes one voice per run. Run it once for each voice, with its own `--out` and line ids, or a run overwrites the last one. A line's `style` replaces the character's directions, so repeat them in it.
-- **Music and sound:** use free tools that need no account, and keep any credits they ask for. Make music in a run with `GEMINI_API_KEY` and `GOOGLE_API_KEY` set to empty, or it uses a paid model with that key. Ask before anything else that costs money.
+  - The engine takes one voice per run. Run it once for each voice, with `--only tts`, or it may make paid music too, and with its own `--out` and line ids, or it overwrites the last run. A line's `style` replaces the character's directions, so repeat them in it.
+- **Music and sound:** use free tools that need no account, and keep any credits they ask for. Make music in a run with `GEMINI_API_KEY` and `GOOGLE_API_KEY` set to empty, or it uses a paid model with that key. Ask before anything else that costs money, and before downloading a music model.
 - **Skip its HeyGen sign-in**, which it offers for voices and music.
 - **Send it nothing.** The answer to its usage notes, feedback and search reports is no, unless the user says otherwise.
 - **Set `HYPERFRAMES_NO_TELEMETRY=1` and `HYPERFRAMES_SKIP_SKILLS=1`** when running its commands. The second stops it from suggesting or installing its skills for the whole machine.

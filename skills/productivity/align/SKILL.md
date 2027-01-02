@@ -10,7 +10,7 @@ The checkout you start in is often far behind. Before reading any code or docs, 
 
 ## What to read
 
-Before the first step, read the docs that fit the topic, where the repo has them. If the topic turns into another kind, read that kind's docs then. Where a doc gives its own order of what to settle, it replaces the purpose and the starting proposal below.
+Before the first step, read the docs that fit the topic, where the repo has them. If the topic turns into another kind, read that kind's docs then. Where a doc says its steps take the place of the purpose and the starting proposal, follow those instead.
 
 | Aligning on | Read | For |
 | --- | --- | --- |

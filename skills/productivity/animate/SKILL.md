@@ -41,7 +41,7 @@ Then animate from the approved stills. Movement is where videos most often go wr
 
 ## 3. Review
 
-Load the `hyperframes` skill and do its review of a film. Then start a fresh sub-agent with the path of the story, `SERIES.md`, the sheets and notes, and the commands to see any moment of the film. It only reports:
+Load the `hyperframes` skill and do its review of a film. Then start a fresh sub-agent with the path of the story, `SERIES.md`, the sheets and notes, and the commands to see any moment of the film, with the settings `docs/agents/animation.md` asks for. It only reports:
 
 - **Does it belong to the series?** Anything that looks or moves unlike its sheet or notes.
 - **Does it tell the story?** It writes down what happens in the film before opening `story.md`, then compares them.
