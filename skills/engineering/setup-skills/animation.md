@@ -23,7 +23,7 @@ videos/<name>/           one video
 - **`notes.md`**: the few things that make it recognisable and never change, such as proportions, colours or the way someone hesitates before moving. Everything else is free.
 - **`examples/`**: working code for how it's drawn and how it moves, with a few lines in each file saying what it shows and how to use it. They include what draws the sheets, so the sheets can be rendered again. If one needs code from another folder, such as the style's, it says so.
 
-A character who speaks also has a voice, which stays as fixed as its look: `voice.wav`, a short recording the user approved, and in its notes, the model and voice that made it and the directions for how it speaks. A narrator is a character, even if it's never seen.
+A character who speaks also has a voice, which stays as fixed as its look: `voice.wav`, a short recording the user approved, and in its notes, the model and voice that made it and the directions for how it speaks. A narrator is a character too. If it's never seen, its folder holds only the voice and the notes.
 
 **Examples are there to copy and change, not a fixed kit.** A scene can do anything the examples don't show, as long as the result still fits the sheets and notes. Nothing imports them, so changing one never changes a finished video.
 
@@ -33,17 +33,17 @@ A character who speaks also has a voice, which stays as fixed as its look: `voic
 
 ## Agreeing a series
 
-Settle these, and write them in `SERIES.md`:
+Settle these in order. They take the place of a separate purpose and starting proposal:
 
 1. **What it is:** what the videos are about, who watches them, what they should feel or understand, and the usual length and shape.
-2. **The look:** the style, and the characters and places it starts with, if it has any. Choose them from mockups, by loading the `prototype` skill. More can be added with any video.
-3. **Voices**, if anyone speaks: the model the series uses, and a voice for each character. Agree any cost here, once for the series.
+2. **The voice model**, if anyone speaks, and its cost. Agree it here, once for the series.
+3. **The look and voices:** the style, and the characters and places it starts with, if it has any. Choose them from mockups, by loading the `prototype` skill. More can be added with any video.
 
-Only put in `SERIES.md` what the sheets, notes and examples don't say. It describes the series as it is now, so edit it when something changes.
+Looks and voices go in their own folders. The rest goes in `SERIES.md`, which describes the series as it is now, so edit it when something changes.
 
 ## Agreeing a video
 
-Settle these in order, proposing each one whole. They take the place of a separate purpose and starting proposal:
+First read `SERIES.md`, the sheets and notes, and the stories of past videos. Then settle these in order, proposing each one whole. They take the place of a separate purpose and starting proposal:
 
 1. **Story:** what happens, why the viewer cares and how it ends, with the length and shape (widescreen, vertical). For an explainer, it's the one idea the viewer should understand, and the example that carries it.
 2. **Scenes:** for each one, where it is, who's in it, what happens, what has changed by the end, and what we hear, or that it's silent. Write any dialogue or narration in full, because it sets the timing.
@@ -57,9 +57,13 @@ Write what was agreed in `videos/<name>/story.md`, so that someone who wasn't th
 
 HyperFrames has its own skills for building, checking and rendering. Follow them for that, with these rules on top:
 
-- **Animate in code.** No AI video, avatars or generated footage.
-- **Voices:** use the model named in `SERIES.md`. We suggest Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`), which takes directions on how to say each line, costs a few cents a minute and needs `GEMINI_API_KEY` in the environment. Kokoro is free and works offline, but can't be directed. This is already settled, so skip its sign-in step.
-- **Music and sound:** use free, local tools. Ask before anything else that costs money or needs an account.
+- **No AI video**, avatars or generated footage.
+- **Voices:** use the model named in `SERIES.md`. We suggest Gemini 3.8 Flash TTS (`gemini-3.8-flash-tts`), which takes directions on how to say each line, costs a few cents a minute and needs `GEMINI_API_KEY` in the environment. Kokoro is free and works offline, but can't be directed.
+  - If the key is missing, ask the user to set it. Never replace an agreed voice with another.
+  - For Gemini, load the `media-use` skill and use its audio engine with `"provider": "gemini"`, not `hyperframes tts`, which is only Kokoro.
+  - The engine takes one voice per run. Run it once for each voice, with its own `--out` and line ids, or a run overwrites the last one. A line's `style` replaces the character's directions, so repeat them in it.
+- **Music and sound:** use free tools that need no account, and keep any credits they ask for. Make music in a run with `GEMINI_API_KEY` and `GOOGLE_API_KEY` set to empty, or it uses a paid model with that key. Ask before anything else that costs money.
+- **Skip its HeyGen sign-in**, which it offers for voices and music.
 - **Send it nothing.** The answer to its usage notes, feedback and search reports is no, unless the user says otherwise.
 - **Set `HYPERFRAMES_NO_TELEMETRY=1` and `HYPERFRAMES_SKIP_SKILLS=1`** when running its commands. The second stops it from suggesting or installing its skills for the whole machine.
 

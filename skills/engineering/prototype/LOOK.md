@@ -6,7 +6,7 @@ Read `docs/agents/animation.md` for what a series keeps and the rules for using 
 
 ## How this differs from the other prototypes
 
-The mockups are throwaway, but the look that wins is kept. So, instead of the shared rules on where the code goes and where the answer is recorded:
+The mockups are throwaway, but the look that wins is kept. So these replace the shared rules 1, 6 and 7:
 
 - Build the mockups in `.scratch/looks/<topic>/`, on the branch you're on, or a new one if that's the default branch. Make sure `.scratch/` is gitignored.
 - Record the answer in the series' folders, not on an issue.
@@ -19,7 +19,7 @@ Load the `hyperframes` skill. Make **3 variants**, 5 at most. They have to disag
 
 - **A style** is judged on a real moment: the same scene in each, with a character in it if the series has any. In a new series, choose the style and its main character together.
 - **A character** is shown whole, close up, and with two expressions that are far apart, such as calm and terrified.
-- **A place** is shown with a character in it, at the size they'd appear.
+- **A place** is shown with a character in it, at the size they'd appear, if the series has any.
 
 Look at the stills yourself and fix what's broken. Then put them on one page, labelled A, B, C, open it for the user, and say in a line each what makes them different.
 
@@ -35,8 +35,12 @@ A look that works as a still can fall apart when it moves. Load the `hyperframes
 
 Check them as sequences of frames before showing them, and change them until the user approves.
 
-If a character speaks and has no voice yet, add 3 clearly different voices to the page, all saying the same line from the story, or one the character might say. Each is a voice plus directions for how it speaks.
+## 3. Voice
 
-## 3. Keep it
+Only if a character speaks and has no voice yet. If the voice is all that's open, such as for a narrator who's never seen, do just this step.
+
+If `SERIES.md` doesn't name a voice model, agree the model and its cost first. Then add 3 clearly different voices to the page, all saying the same line from the story, or one the character might say. Each is a voice plus directions for how it speaks.
+
+## 4. Keep it
 
 Save what was approved where `docs/agents/animation.md` says, in the series or in the one video that uses it: the sheets, the notes, the example code and the voice. Write in the notes what the user reacted to, because that's often what makes it recognisable. Look at the finished sheets and show them to the user, since they're what every later video is compared with. Once they're approved, commit everything except the mockups.

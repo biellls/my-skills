@@ -10,7 +10,7 @@ The checkout you start in is often far behind. Before reading any code or docs, 
 
 ## What to read
 
-Before the first step, read the docs that fit the topic, where the repo has them. If the topic turns into another kind, read that kind's docs then. Where a doc gives its own order of what to settle, follow that instead of the steps below.
+Before the first step, read the docs that fit the topic, where the repo has them. If the topic turns into another kind, read that kind's docs then. Where a doc gives its own order of what to settle, it replaces the purpose and the starting proposal below.
 
 | Aligning on | Read | For |
 | --- | --- | --- |
@@ -44,7 +44,7 @@ For a bug, diagnose it first. Don't propose a step or ask the user anything unti
 
 Once the purpose is agreed, get a solid understanding of how the area works today and what's already decided about it. Follow whatever is plausibly related, and stop when more reading no longer changes the picture.
 
-For a video or a series, read `SERIES.md`, the sheets and notes it would use, and the stories of past videos yourself, and skip the sub-agents. Otherwise, unless the topic is small, send two sub-agents, in parallel:
+For a video or a series, skip the sub-agents: that doc says what to read. Otherwise, unless the topic is small, send two sub-agents, in parallel:
 
 - **Code:** how the area works today, what else touches it, what's enforced and where, and what's temporary or differs from the docs.
 - **Decisions:** what's been decided that bears on it, in ADRs, related issues and their unmerged branches. Titles aren't enough to pick ADRs by: read every opening paragraph, search them all for the topic's terms, then read the plausible ones in full. Include contradictions, and what seems undecided.
@@ -82,6 +82,6 @@ Then recommend the skill for the user to run next, and why:
 
 - **A feature or a bug:** `/to-spec`, or `/implement` if it's small enough that what was agreed is the spec.
 - **What work to do:** `/to-tickets`.
-- **A video:** write and commit its `story.md`, then recommend `/animate`, in this conversation or a new one.
+- **A video:** write and commit its `story.md`, then recommend `/animate`, in this conversation or a new one. Say which branch it's on.
 - **A series:** write and commit `SERIES.md`, then recommend `/align` on its first video. Say the branch has to be merged first, unless they carry on from it.
 - **Anything else:** nothing, unless it led to work.

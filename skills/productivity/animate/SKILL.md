@@ -18,10 +18,10 @@ Work in the worktree and branch that hold the story. If it's already on the defa
 
 ## Using HyperFrames
 
-Load the `hyperframes` skill at every step below, and follow it for how to build, check and render. The project goes in the video's `film/` folder. Delete the `CLAUDE.md` and `AGENTS.md` that `init` adds there, since they send agents straight to HyperFrames. If the skill isn't installed, recommend the user run `/setup-skills`, which installs it in this repo. It's written to run a whole film by itself, so where they differ, these win:
+Follow the `hyperframes` skill for how to build, check and render. The project goes in the video's `film/` folder. Delete the `CLAUDE.md` and `AGENTS.md` that `init` adds there, since they send agents straight to HyperFrames. If the skill isn't installed, recommend the user run `/setup-skills`. It's written to run a whole film by itself, so where they differ, these win:
 
 - **The story is settled.** Skip its storylines and work from `story.md`.
-- **The look is the series'.** Write its `SPEC.md` from the series' style, sheets and notes. What the series does on purpose is never a default to avoid.
+- **The look is the series'.** Write its `SPEC.md` from the series' style, sheets and notes. Its list of looks to ban doesn't apply to what the series does on purpose.
 - **Skip its `REVIEW.md`.** What's worth keeping goes in the series.
 - **The user approves the storyboard and the preview.** Don't stop for anything else the skill would ask about approach or style.
 
@@ -31,7 +31,7 @@ If something that matters to the story has never been shown to the user, or some
 
 Load the `hyperframes` skill. Pose the key moment of every scene, compare the stills with the sheets yourself, and show them to the user as a storyboard. Say what you added that the story doesn't mention.
 
-Wait for the user to approve the storyboard, and change only the frames they comment on. If the story changes, here or later, update `story.md`.
+Wait for the user to approve the storyboard, and change only the frames they comment on.
 
 ## 2. Animate
 
@@ -51,12 +51,12 @@ A finding is a claim to evaluate, not an order. Fix what you agree with, and hav
 
 ## 4. Preview
 
-Give the user the preview, and mention any finding you didn't fix. Change what they ask for until they approve it. If a comment is about the series and not only this video, such as how a character should react, it belongs in the series' notes too.
+Give the user the preview, and mention any finding you didn't fix. Load the `hyperframes` skill and change what they ask for until they approve it. If a comment is about the series and not only this video, such as how a character should react, it belongs in the series' notes too.
 
 ## 5. Finish
 
-1. Load the `hyperframes` skill, render the final file and check it: its length, size, sound, and a few frames.
+1. Load the `hyperframes` skill, render the final file to `film/renders/` and check it: its length, size, sound, and a few frames.
 2. Update the series as `docs/agents/animation.md` says. Render the sheets again if they changed, and look at them.
 3. Commit the video's source and the series' changes, but not the rendered file.
 
-Tell the user where the rendered file is, and that it's only in this worktree. Nobody has heard the sound but them, so ask them to listen to it. Say what you added to the series, and that the branch has to be merged for the next video to have it. Mention anything you couldn't check.
+Tell the user where the rendered file is, and that it's only in this worktree. You can't hear the sound, so ask them to listen to it. Say what you added to the series, and that the branch has to be merged for the next video to have it. Mention anything you couldn't check.

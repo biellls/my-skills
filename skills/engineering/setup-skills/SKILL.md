@@ -24,7 +24,7 @@ Read what exists; don't assume:
 
 ## 2. Draft and confirm
 
-Ask the user whether this repo is for making animated videos. The default is no. If it's only for videos, skip the docs in `engineering/` and `specs/`, except `intent.md` and `issue-tracker.md`, and trim the block to match.
+Ask the user whether this repo is for making animated videos. The default is no, unless it already has `animation.md`. If it's only for videos, skip the docs in `engineering/` and `specs/`, except `intent.md` and `issue-tracker.md`, and trim the block to match.
 
 Draft each doc from its seed in this skill's folder, to the same path under `docs/agents/`:
 
@@ -80,5 +80,7 @@ That installs them in this repo only. Don't use `npx hyperframes skills update`,
 - Filing: where the information map is, which says where each kind of information lives. Read before filing any. See `docs/agents/filing.md`.
 - Animation: what the series keeps so its videos belong together, and what to agree before making one. Read before working on a video, a character or the look. See `docs/agents/animation.md`.
 ```
+
+Offer to commit everything you added, including any skills you installed. Say it has to be on the default branch on `origin` before they run another skill, since those work in new worktrees from there.
 
 Tell the user they can edit the docs in `docs/agents/` directly afterwards.
