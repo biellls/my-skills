@@ -25,6 +25,8 @@ videos/<name>/           one video
 
 A character who speaks also has a voice, which stays as fixed as its look: `voice.wav`, a short recording the user approved, and in its notes, the model and voice that made it and the directions for how it speaks. A narrator is a character too. If it's never seen, its folder holds only the voice and the notes.
 
+Any of these folders can also have **`sounds/`**: effects the user approved and a later video would want, such as a character's gasp, a place's background or a transition's swish. A `CREDITS.md` beside them says where each came from and its licence.
+
 **Examples are there to copy and change, not a fixed kit.** A scene can do anything the examples don't show, as long as the result still fits the sheets and notes. Nothing imports them, so changing one never changes a finished video.
 
 - **Start from the series' folders, never from the last video's code.** Small changes would build up from copy to copy.
@@ -62,7 +64,8 @@ HyperFrames has its own skills for building, checking and rendering. Follow them
   - If the key is missing, ask the user to set it. Never replace an agreed voice with another.
   - For Gemini, load the `media-use` skill and use its audio engine with `"provider": "gemini"`, not `hyperframes tts`, which is only Kokoro.
   - The engine takes one voice per run. Run it once for each voice, with `--only tts`, or it may make paid music too, and with its own `--out` and line ids, or it overwrites the last run. A line's `style` replaces the character's directions, so repeat them in it.
-- **Music and sound:** use free tools that need no account, and keep any credits they ask for. Make music in a run with `GEMINI_API_KEY` and `GOOGLE_API_KEY` set to empty, or it uses a paid model with that key. Ask before anything else that costs money, and before downloading a music model.
+- **Sound effects:** use the series' own first. Then look for real recordings on Openverse, which needs no account but limits searches per day. HyperFrames' bundled effects are mostly interface clicks and whooshes. Keep any credits they ask for.
+- **Music:** use free tools that need no account. Make it in a run with `GEMINI_API_KEY` and `GOOGLE_API_KEY` set to empty, or it uses a paid model with that key. Ask before anything else that costs money, and before downloading a music model.
 - **Skip its HeyGen sign-in**, which it offers for voices and music.
 - **Send it nothing.** The answer to its usage notes, feedback and search reports is no, unless the user says otherwise.
 - **Set `HYPERFRAMES_NO_TELEMETRY=1` and `HYPERFRAMES_SKIP_SKILLS=1`** when running its commands. The second stops it from suggesting or installing its skills for the whole machine.

@@ -39,6 +39,8 @@ Load the `hyperframes` skill. Record any speech first, with each character's voi
 
 Then animate from the approved stills. Movement is where videos most often go wrong while every still looks right, so check each important movement as a sequence of frames: contact with the ground and with props, what moves first, the pauses, and the frames on either side of each cut.
 
+Once the movement is final, add the sounds `story.md` asks for, with few effects and each one caused by something on screen. You can't hear them, so measure the rendered sound: each effect starts on its frame, and even the quietest stands clear of the background.
+
 ## 3. Review
 
 Load the `hyperframes` skill and do its review of a film. Then start a fresh sub-agent with the path of the story, `SERIES.md`, the sheets and notes, and the commands to see any moment of the film, with the settings `docs/agents/animation.md` asks for. It only reports:
@@ -51,7 +53,7 @@ A finding is a claim to evaluate, not an order. Fix what you agree with, and hav
 
 ## 4. Preview
 
-Give the user the preview, and mention any finding you didn't fix. Load the `hyperframes` skill and change what they ask for until they approve it. If a comment is about the series and not only this video, such as how a character should react, it belongs in the series' notes too.
+Give the user the preview, and mention any finding you didn't fix. If it has sound, list what plays when, and ask them to listen to it. Load the `hyperframes` skill and change what they ask for until they approve it. If a comment is about the series and not only this video, such as how a character should react, it belongs in the series' notes too.
 
 ## 5. Finish
 
@@ -59,4 +61,4 @@ Give the user the preview, and mention any finding you didn't fix. Load the `hyp
 2. Update the series as `docs/agents/animation.md` says. Render the sheets again if they changed, and look at them.
 3. Commit the video's source and the series' changes, but not the rendered file.
 
-Tell the user where the rendered file is, and that it's only in this worktree. You can't hear the sound, so ask them to listen to it. Say what you added to the series, and that the branch has to be merged for the next video to have it. Mention anything you couldn't check.
+Tell the user where the rendered file is, and that it's only in this worktree. Say what you added to the series, and that the branch has to be merged for the next video to have it. Mention anything you couldn't check.
