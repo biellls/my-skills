@@ -1,0 +1,5 @@
+interface:
+  display_name: "Triage Inbox"
+  short_description: "Plan, approve and apply a pass over your inbox"
+policy:
+  allow_implicit_invocation: false

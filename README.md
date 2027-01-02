@@ -154,7 +154,7 @@ Model- or user-reachable when the situation calls for them.
 
 ### Productivity ([`skills/productivity`](./skills/productivity/README.md))
 
-Daily non-code workflows: pressure-testing decisions, handing work off, filing information, learning, and writing better skills.
+Daily non-code workflows: pressure-testing decisions, handing work off, going through email, filing information, learning, and writing better skills.
 
 #### User-invoked
 
@@ -165,6 +165,7 @@ Reachable only when explicitly requested.
 | [`file-this`](./skills/productivity/file-this/SKILL.md) | File a research finding, meeting or document where the repo's information map says it belongs, linked back to its source. Needs the filing section of `/setup-skills`. |
 | [`grill-me`](./skills/productivity/grill-me/SKILL.md) | Get relentlessly interviewed about a plan or design until every branch is resolved. |
 | [`handoff`](./skills/productivity/handoff/SKILL.md) | Compact the current conversation into a handoff document for another agent. |
+| [`triage-inbox`](./skills/productivity/triage-inbox/SKILL.md) | Go through your inbox: a plan sorts every email by how much of your attention it needs, and only what you approve is applied. |
 | [`learn-from-first-principles`](./skills/productivity/learn-from-first-principles/SKILL.md) | Learn any topic through guided conversation, growing understanding one branch at a time from its root insight. |
 | [`step-by-step`](./skills/productivity/step-by-step/SKILL.md) | Turn a grilling session into step-by-step alignment, one step at a time from the root. |
 | [`teach`](./skills/productivity/teach/SKILL.md) | Learn a new skill or concept over multiple sessions in a stateful workspace. |
