@@ -24,11 +24,17 @@ Before the first step, read the docs that fit the topic, where the repo has them
 
 Say in one line which of these you're aligning on. If the request could be either a feature or what work to do, ask first.
 
+## Your context
+
+Keep your context for the conversation: what the user said, what was agreed, and the facts it rests on. Look something up yourself when it takes a few short reads. Send anything bigger to a sub-agent, preferably one that has already researched the area. Ask it for the answer, the evidence and where to find it, and don't tell it which answer you expect.
+
+When the answer could change what we agree, don't argue it, prototype it. Always give it to a sub-agent, with one question and just enough building to answer it. If the design holds either way, leave the choice to the implementer.
+
 ## The purpose
 
 The first step explains what we're trying to achieve and why, so that someone who hasn't thought about the topic for weeks could follow it and disagree. Say what happens today, why that isn't good enough, what will be possible once this is done, and what it leaves out if that could be mistaken. Write it as connected prose, usually two or three short paragraphs: as long as it takes to understand, and no longer. Think it through from first principles, but give the conclusion and not the derivation. How we'll do it comes later.
 
-Read only what you need for it: the topic's issue and any it belongs to, the context map and the glossaries it touches. If it depends on a fact, look that up yourself. Don't send sub-agents yet: the purpose often changes here, and their work would be wasted.
+Read only the topic's issue and any it belongs to, with their comments, the context map and the glossaries it touches. Leave ADRs, the data model, other issues and the code for the research, unless the purpose depends on a fact in them. Don't send sub-agents yet: the purpose often changes here, and their work would be wasted.
 
 Check these before proposing it. If one fails, propose a different purpose instead:
 
@@ -50,7 +56,7 @@ Unless the topic is small, send two sub-agents, in parallel:
 
 Give them the agreed purpose and not your theory of the solution, or they'll tend to confirm it. Ask for about a page on what exists, with no proposals: each finding in a line or two, how it bears on the topic, and where to find it.
 
-Wait for their reports instead of reading the same things meanwhile. The reports are a map, not the detail: whenever a step relies on a decision or on how something works, open the source before proposing. When a step raises a new question that needs a wide search, send another sub-agent.
+Wait for their reports instead of reading the same things meanwhile. The reports are a map, not the detail: whenever a step relies on a decision or on how something works, open the passage it cites before proposing.
 
 If the research shows the purpose is wrong, say so and agree it again before going on.
 
