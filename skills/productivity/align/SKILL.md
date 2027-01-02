@@ -10,7 +10,7 @@ The checkout you start in is often far behind. Before reading any code or docs, 
 
 ## What to read
 
-Before the first step, read the docs that fit the topic, where the repo has them. If the topic turns into another kind, read that kind's docs then.
+Before the first step, read the docs that fit the topic, where the repo has them. If the topic turns into another kind, read that kind's docs then. Where a doc gives its own order of what to settle, follow that instead of the steps below.
 
 | Aligning on | Read | For |
 | --- | --- | --- |
@@ -82,6 +82,6 @@ Then recommend the skill for the user to run next, and why:
 
 - **A feature or a bug:** `/to-spec`, or `/implement` if it's small enough that what was agreed is the spec.
 - **What work to do:** `/to-tickets`.
-- **A video:** `/animate`, in this conversation or a new one, once its `story.md` is written and committed.
-- **A series:** `/align` on its first video, once `SERIES.md` and its looks are committed.
+- **A video:** write and commit its `story.md`, then recommend `/animate`, in this conversation or a new one.
+- **A series:** write and commit `SERIES.md`, then recommend `/align` on its first video. Say the branch has to be merged first, unless they carry on from it.
 - **Anything else:** nothing, unless it led to work.

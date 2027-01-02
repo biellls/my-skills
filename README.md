@@ -71,8 +71,8 @@ Then run `/setup-skills` once in each repo where you use the skills. It writes t
 
 | File | What it holds |
 | --- | --- |
-| `docs/agents/domain.md` | Where the glossary and ADRs live, and how to use and update them. |
 | `docs/agents/animation.md` | What a series of animated videos keeps, and what to agree before making one. Only if you say you'll make them. |
+| `docs/agents/domain.md` | Where the glossary and ADRs live, and how to use and update them. |
 | `docs/agents/filing.md` | Where the information map is, which says where each kind of information lives. Only for repos that have one. |
 | `docs/agents/managing-complexity.md` | When complexity is worth its cost. |
 | `docs/agents/uncertainty.md` | What to do about decisions we're not sure of. |

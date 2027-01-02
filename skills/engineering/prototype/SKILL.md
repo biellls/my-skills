@@ -19,7 +19,7 @@ The branches produce very different artifacts — getting this wrong wastes the 
 
 ## Rules
 
-They apply to logic and UI. For a look, 1 to 5 apply where they make sense, and [LOOK.md](LOOK.md) replaces 6 and 7.
+For a look, [LOOK.md](LOOK.md) says which of them it replaces.
 
 1. **Throwaway from day one, and clearly marked as such.** Locate the prototype code close to where it will actually be used (next to the module or page it's prototyping for) so context is obvious — but name it so a casual reader can see it's a prototype, not production. For throwaway UI routes, obey whatever routing convention the project already uses; don't invent a new top-level structure.
 2. **One command to run.** Whatever the project's existing task runner supports — `pnpm <name>`, `python <path>`, `bun <path>`, etc. The user must be able to start it without thinking.
